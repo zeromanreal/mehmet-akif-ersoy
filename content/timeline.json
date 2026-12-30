@@ -166,13 +166,15 @@
     "period": "mucadele"
   },
   {
-    "date": "1920-11",
+    "date": "1920-11-19",
     "title": "Nasrullah Camii vaazı",
     "place": "Kastamonu",
     "text": "Sevr Antlaşması'na karşı direniş çağrısı yaptığı vaaz Sebîlürreşâd'da basıldı ve cepheye dağıtıldı.",
     "sources": [
       "tdv-akif",
-      "vaazlar"
+      "vaazlar",
+      "sahin",
+      "vikikaynak-vaaz"
     ],
     "media": [
       "kastamonu-vaazi",

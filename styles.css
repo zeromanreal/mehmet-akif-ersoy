@@ -314,6 +314,19 @@ dialog img{max-height:78vh;width:auto;margin:.8rem auto}
   .siir{--b:min(1.22rem,4.05cqw)}
   .dize .ic1{margin-left:1.5em}.dize .ic2{margin-left:3em}.dize .ic3{margin-left:5em}
 }
+.siir .duz,.siir-ust .duz{font-size:calc(1.22rem*var(--olcek,1));line-height:1.68;max-width:36em;margin-bottom:1em}
+.siir:has(.duz){padding-bottom:1.6rem}
+.uyari{background:var(--sis);border-left:.7rem solid var(--al);padding:1.1rem 1.4rem;max-width:44rem;margin-bottom:2rem;font-size:1.1rem;line-height:1.5}
+.vaaz-belge{max-width:20rem;margin-top:1rem}
+.vaaz-kart{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;max-width:60rem}
+.vaaz-kart a{display:grid;gap:.5rem;align-content:start;background:var(--alaca);color:#fff;padding:1.6rem;text-decoration:none;transition:background .2s}
+.vaaz-kart a:hover{background:var(--al)}
+.vaaz-kart b{font-size:1.9rem;line-height:1.1;font-weight:600}
+.dizi{max-width:60rem;border-top:2px solid}
+.dizi div{display:grid;grid-template-columns:minmax(0,18rem) minmax(0,1fr);gap:.2rem 2rem;padding:.85rem 0;border-bottom:1px solid #a9bfbf}
+.dizi dt{font-weight:600}
+.ic .on+.metin{margin-top:1.4rem}
+@container(max-width:699px){.dizi div{grid-template-columns:minmax(0,1fr)}}
 html:has(.okuma){scroll-behavior:auto}
 .ic .boy button{background:var(--ak)}
 @media(min-width:1200px) and (max-height:960px){.dugme{min-height:2.28rem;padding-block:.1rem}.katalog h2{padding-top:.65rem}.kimlik{padding:.9rem 1.2rem .5rem}.katalog-son{height:.5rem}}

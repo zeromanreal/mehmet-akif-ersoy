@@ -55,7 +55,7 @@ Bu dosya `tools/build_catalog.py` ile üretilir; değişiklikler JSON dosyaları
 | 1920-01-23 | Balıkesir vaazı | Balıkesir | Zağanos Paşa Camii'nde cuma namazının ardından Millî Mücadele'ye destek çağrısı yaptı. | kirmit, vaazlar |
 | 1920-04-24 | Ankara'ya varış | Ankara | 10 Nisan'da gizlice ayrıldığı İstanbul'dan oğlu Emin'le birlikte Ankara'ya ulaştı. | tdv-akif, atam |
 | 1920-06-05 | Burdur mebusluğu | Ankara | Birinci Büyük Millet Meclisi'ne Burdur mebusu olarak katıldı. | tdv-akif |
-| 1920-11 | Nasrullah Camii vaazı | Kastamonu | Sevr Antlaşması'na karşı direniş çağrısı yaptığı vaaz Sebîlürreşâd'da basıldı ve cepheye dağıtıldı. | tdv-akif, vaazlar |
+| 1920-11-19 | Nasrullah Camii vaazı | Kastamonu | Sevr Antlaşması'na karşı direniş çağrısı yaptığı vaaz Sebîlürreşâd'da basıldı ve cepheye dağıtıldı. | tdv-akif, vaazlar, sahin, vikikaynak-vaaz |
 | 1921-02-17 | İstiklâl Marşı yayımlandı | Ankara | “Kahraman Ordumuza” ithaf edilen şiir Sebîlürreşâd ve Hâkimiyet-i Milliye'de çıktı. | tdv-mars |
 | 1921-03-12 | Millî marş olarak kabul | Ankara | Meclis şiiri millî marş olarak kabul etti. Âkif para ödülünü Dârü'l-mesâî adlı hayır kurumuna bıraktı. | tdv-mars, tdv-akif |
 | 1923-10 | Mısır'a gidiş | Kahire | Abbas Halim Paşa'nın davetiyle Mısır'a gitti; 1925 sonunda oraya yerleşti. | tdv-akif |
@@ -118,9 +118,11 @@ Kaynak: tdv-akif, tdv-safahat, tbmm-akif, turkedebiyati
 | Evlilik yılı | 1898 yaygın; MEB 1893 verir. | 1898 kullanıldı. | turkgun, meb |
 | Çocuk sayısı | Kaynaklarda beş veya altı; altıncının bebekken öldüğü belirtiliyor. | Metne sayı yazılmadı. | ntv, turkgun |
 | Balıkesir vaazı | Akademik makaleler 23 Ocak 1920 der; TDV özeti Şubat 1920 verir. | 23 Ocak 1920 kullanıldı. | kirmit, vaazlar, tdv-akif |
-| Kastamonu vaazının günü | Commons künyesi 19 Kasım 1920; makale yalnız Kasım 1920 verir. | Yalnız ay kullanıldı. | commons, vaazlar |
+| Kastamonu vaazının günü | Vikikaynak ve Commons 19 Kasım 1920 der; bir makale yalnız ayı verir. Âkif vaazda “Bugün cuma” diyor ve 19 Kasım 1920 cumaya denk geliyor. | 19 Kasım 1920 kullanıldı. | vikikaynak-vaaz, sahin, vaazlar |
 | Çağatay bestesinin seçimi | 12 Temmuz 1923, 19 Temmuz 1923 ve 1924 tarihleri var. | Temmuz 1923 kullanıldı. | tdv-mars, beste |
 | Kur'an mealinin akıbeti | 1961'de Kahire'de yakıldığı aktarılıyor; bir bölümü 2012'de yayımlandı. Yakılma öyküsü tartışmalı. | Çizelgede yakılmadan söz edilmedi; ayrı bölümde iki görüş verilebilir. | eskin, emanetler, tdv-akif |
+| Sebîlürreşâd'ın kapanışı | Ahmet Öz Mart 1925 der (641. sayı); TBMM yayını Mart 1926 yazar. | Takrir-i Sükûn Kanunu'yla uyumlu olduğu için 1925 kullanıldı. | oz-tefsir, tbmm-akif |
+| Suad Hanım'a mektupların sayısı | Makale toplamı 43 verir; yıllara göre dökümü 39'a yakındır. | “Kırka yakın” yazıldı. | mektup-gurbet |
 
 ## Kaynaklar
 
@@ -145,3 +147,16 @@ Kaynak: tdv-akif, tdv-safahat, tbmm-akif, turkedebiyati
 - `turkgun` (ikincil): [Mehmet Akif Ersoy'un Evliliği ve Ailesi (yazı dizisi)](https://www.turkgun.com/kose-yazisi/114032/omru-hep-memleket-meseleleriyle-gecti)
 - `ntv` (ikincil): [NTV, Mehmet Akif Ersoy biyografisi](https://www.ntv.com.tr/sanat/turk-milletinin-bagimsizlik-mucadelesinin-simgesi-mehmet-akif-ersoy,4TGQrbyLVk-g_CnDBkiCdg)
 - `commons` (görsel arşivi): [Wikimedia Commons, Mehmet Âkif Ersoy kategorisi (belge künyeleri)](https://commons.wikimedia.org/wiki/Category:Mehmet_Âkif_Ersoy)
+- `vikikaynak-vaaz` (resmî yayın): [Vikikaynak: Kastamonu ve Balıkesir vaazları (TBMM Basımevi 2021 tıpkıbasımından çevriyazı)](https://tr.wikisource.org/wiki/Kastamonu_Vaaz%C4%B1)
+- `sahin` (akademik): [Sinan Şahin, "Milli Mücadele Döneminde Mehmet Akif Ersoy'un Kastamonu Vaazı Üzerine Bir İnceleme", AKÜ Sosyal Bilimler Dergisi 19/2 (2017)](https://dergipark.org.tr/tr/download/article-file/403953)
+- `oz-tefsir` (akademik): [Ahmet Öz, Sırât-ı Müstakîm ve Sebîlürreşâd'daki "Tefsir-i Şerif" yazıları üzerine makale](https://dergipark.org.tr/en/download/article-file/2387083)
+- `bayezid-kursu` (akademik): [Beyazıt vaazının künyesini veren makale (Sebîlürreşâd 9/230)](https://dergipark.org.tr/tr/download/article-file/3293532)
+- `mektup-asim` (akademik): ["Âkif'in Mektuplarında Âsım'ın Nesli", Düşünce Dünyasında Türkiz 58 (2021)](https://dergipark.org.tr/en/download/article-file/3173448)
+- `mektup-gurbet` (akademik): ["Mehmet Âkif Ersoy'un Gurbetten Seslenen Mektupları"](https://dergipark.org.tr/en/download/article-file/2544182)
+- `mektup-mizah` (akademik): [Ali Kurt, "Mehmet Âkif Ersoy'un Mektuplarında Mizah"](https://dergipark.org.tr/en/download/article-file/2159941)
+- `akifname` (akademik): [Hasan Basri Çantay'ın Âkifnâme'si üzerine makale](https://dergipark.org.tr/en/download/article-file/2669014)
+- `meb-kitap` (resmî yayın): [Millî Eğitim Bakanlığı, Mehmet Akif Ersoy kaynakçası: kitaplar](https://www.meb.gov.tr/istiklalmarsi/MehmetAkifErsoy/Kaynakca/Kitaplar)
+- `tdv-sebil` (ansiklopedi): ["Sebîlürreşâd", TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/sebilurresad)
+- `biyografya` (ikincil): [Biyografya, Mehmet Akif Ersoy maddesi](https://biyografya.com/en/biographies/mehmet-akif-ersoy-d5b4ad45)
+- `vefat-basin` (akademik): [Salim Gökçen, "Mehmet Akif Ersoy'un Vefat Haberinin Türk Basınında Yansımaları", Türkiz 59 (2021)](https://dergipark.org.tr/en/download/article-file/3174306)
+- `tbmm-ses` (resmî yayın): [TBMM, Safahat ses dosyaları](https://www.tbmm.gov.tr/safahat-ses-dosyalari)

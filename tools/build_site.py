@@ -265,10 +265,48 @@ yaz("kaynakca.html", "Kaynakça ve künyeler", "Bu sitede kullanılan kaynaklar 
        + "<li>Açılıştaki portre: Mehmet Âkif Ersoy, arka planı kaldırılmıştır</li><li>Harita: Natural Earth, kamu malı</li>"
          "<li>Yazı tipleri: Brygada 1918 ve Instrument Sans, SIL Open Font License</li></ul>"))
 
+# Vaazlar: tam metinler
+vaazlar = load("vaazlar")
+for v in vaazlar:
+    metin, icindekiler = "", ""
+    for n, z in enumerate(v["blocks"]):
+        if z.get("ad"):
+            icindekiler += f'<li><a href="#p{n}">{e(z["ad"], quote=False)}</a></li>'
+            metin += f'<div class="siir" id="p{n}">' if "siir" not in metin else f'</div><div class="siir" id="p{n}">'
+        metin += blok(z) if z["k"] == "kita" else f'<p class="duz">{e(z["l"][0], quote=False)}</p>'
+    yaz(f"vaazlar/{v['id']}.html", f"{v['title']}: tam metin", v["lead"],
+        f'<main><header class="kitap-bas" style="--r:#28535c"><h1>{e(v["title"])}</h1><p>{e(v["lead"], quote=False)}</p><p>{e(v["place"])}, {tarih(v["date"])}</p></header>'
+        f'<div class="okuma"><details class="icindekiler" open><summary>Bu metinde</summary><ol>{icindekiler}</ol></details>'
+        f'<div>{BOY}<p class="uyari">{e(v["note"], quote=False)}</p><div class="siir-ust">{metin}</div></div>{figure(v["media"], "vaaz-belge")}'
+        f'<p class="kaynak-not">Metin: <a href="{e(v["source"])}">Vikikaynak</a>. Dayanağı, TBMM Basımevi\'nin 2021 tarihli belge kitabındaki Sebîlürreşâd sayfalarıdır. {e(v["check"], quote=False)} '
+        '“Bu metinde” listesindeki başlıklar bize aittir.</p><p><a href="../vaazlar.html">Bütün vaazlar</a></p></div></div></main>', ["safahat.js"])
+
+
 # content/pages.json: "body" doldurulunca "Yakında" etiketi kalkar
+def parca(x):
+    if isinstance(x, str):
+        return f'<p class="metin">{e(x, quote=False)}</p>'
+    if "h" in x:
+        return f'<h2>{e(x["h"], quote=False)}</h2>'
+    if "vaaz" in x:
+        return '<div class="vaaz-kart">' + "".join(
+            f'<a href="vaazlar/{v["id"]}.html"><b>{e(v["title"])}</b><span>{e(v["place"])}, {tarih(v["date"])}</span><span>{e(v["lead"], quote=False)}</span></a>' for v in vaazlar) + "</div>"
+    if "eserler" in x:
+        x = {"kayit": [dict(b=p["title"], t=(p.get("author", "") + ", " if p.get("author") else "") + p["kind"] + f". Eski takvimle {p['year_as_printed']}")
+                       for p in works["prose_and_translations"]["items"] if "check" not in p]}
+    if "ses" in x:
+        return f'<audio controls preload="none" src="{e(media["ses-ungor"]["web"])}" aria-label="İstiklâl Marşı, enstrümantal"></audio>'
+    return '<dl class="dizi">' + "".join(
+        f'<div><dt>{e(r["b"], quote=False)}</dt><dd>' + (f'<a href="{e(r["u"])}">{e(r["t"], quote=False)}</a>' if r.get("u") else e(r["t"], quote=False)) + "</dd></div>"
+        for r in x["kayit"]) + "</dl>"
+
+
 for p in sayfalar.values():
-    icerik = "".join(f'<p class="metin">{e(x)}</p>' for x in p["body"]) or (
-        '<div class="hazir"><h3>Bu bölüm hazırlanıyor</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["plan"])
-        + '</ul><a href="safahat/index.html">Bu arada Safahat\'ı okuyun</a></div>')
-    yaz(f"{p['id']}.html", f"{p['title']} | Mehmet Âkif Ersoy", p["intro"], ic(p["title"], e(p["intro"]), icerik))
-print(f"OK: {len(yazilan)} pages, {sum(len(k['poems']) for k in kitaplar.values())} poems, {len(used)} media")
+    if p["body"]:
+        icerik = "".join(map(parca, p["body"])) + '<h2>Kaynaklar</h2><ul class="kayit">' + "".join(
+            f'<li><a href="{e(sources[s]["url"])}">{e(sources[s]["title"])}</a></li>' for s in p["sources"]) + "</ul>"
+    else:
+        icerik = ('<div class="hazir"><h3>Bu bölüm hazırlanıyor</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["plan"])
+                  + '</ul><a href="safahat/index.html">Bu arada Safahat\'ı okuyun</a></div>')
+    yaz(f"{p['id']}.html", f"{p['title']} | Mehmet Âkif Ersoy", p["intro"], ic(p["title"], e(p["intro"], quote=False), icerik))
+print(f"OK: {len(yazilan)} pages, {sum(len(k['poems']) for k in kitaplar.values())} poems, {len(vaazlar)} sermons, {len(used)} media")

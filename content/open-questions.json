@@ -55,10 +55,11 @@
   },
   {
     "topic": "Kastamonu vaazının günü",
-    "finding": "Commons künyesi 19 Kasım 1920; makale yalnız Kasım 1920 verir.",
-    "decision": "Yalnız ay kullanıldı.",
+    "finding": "Vikikaynak ve Commons 19 Kasım 1920 der; bir makale yalnız ayı verir. Âkif vaazda “Bugün cuma” diyor ve 19 Kasım 1920 cumaya denk geliyor.",
+    "decision": "19 Kasım 1920 kullanıldı.",
     "sources": [
-      "commons",
+      "vikikaynak-vaaz",
+      "sahin",
       "vaazlar"
     ]
   },
@@ -79,6 +80,23 @@
       "eskin",
       "emanetler",
       "tdv-akif"
+    ]
+  },
+  {
+    "topic": "Sebîlürreşâd'ın kapanışı",
+    "finding": "Ahmet Öz Mart 1925 der (641. sayı); TBMM yayını Mart 1926 yazar.",
+    "decision": "Takrir-i Sükûn Kanunu'yla uyumlu olduğu için 1925 kullanıldı.",
+    "sources": [
+      "oz-tefsir",
+      "tbmm-akif"
+    ]
+  },
+  {
+    "topic": "Suad Hanım'a mektupların sayısı",
+    "finding": "Makale toplamı 43 verir; yıllara göre dökümü 39'a yakındır.",
+    "decision": "“Kırka yakın” yazıldı.",
+    "sources": [
+      "mektup-gurbet"
     ]
   }
 ]

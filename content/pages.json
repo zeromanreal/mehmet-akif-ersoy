@@ -1,90 +1,438 @@
 [
-  {
-    "id": "duzyazilar",
-    "title": "Düzyazıları ve çevirileri",
-    "intro": "Âkif yalnız şiir yazmadı. Dergi yazıları ve Arapçadan, Fransızcadan çevirileri de geniş bir yer tutar.",
-    "plan": [
-      "Sırât-ı Müstakîm ve Sebîlürreşâd yazıları",
-      "Kitaplaşmış çevirileri",
-      "Konularına göre dizin"
-    ],
-    "body": []
-  },
-  {
-    "id": "vaazlar",
-    "title": "Vaazları",
-    "intro": "İstanbul'dan Balıkesir'e, Kastamonu'ya uzanan kürsü konuşmaları.",
-    "plan": [
-      "Vaazların yer ve tarih listesi",
-      "Balıkesir ve Kastamonu vaazlarının metinleri",
-      "Dönemin olaylarıyla bağlantıları"
-    ],
-    "body": []
-  },
-  {
-    "id": "mektuplar",
-    "title": "Mektupları",
-    "intro": "Dostlarına ve ailesine yazdığı mektuplar.",
-    "plan": [
-      "Mektupların kime ve ne zaman yazıldığı",
-      "Mısır yıllarından mektuplar",
-      "Kaynak gösterilen alıntılar"
-    ],
-    "body": []
-  },
-  {
-    "id": "fotograflar",
-    "title": "Fotoğraflar",
-    "intro": "Farklı dönemlerinden fotoğraflar.",
-    "plan": [
-      "Portreler",
-      "Dârülfünun ve Meclis yılları",
-      "Mısır yılları",
-      "Her karenin tarihi, kaynağı ve hak bilgisi"
-    ],
-    "body": []
-  },
-  {
-    "id": "ses-video",
-    "title": "Ses ve video",
-    "intro": "Şiir seslendirmeleri, besteler ve belgeseller.",
-    "plan": [
-      "Safahat'tan okumalar",
-      "İstiklâl Marşı'nın besteleri",
-      "Belgesel ve söyleşiler"
-    ],
-    "body": []
-  },
-  {
-    "id": "hakkinda-yazilanlar",
-    "title": "Hakkında yazılanlar",
-    "intro": "Âkif üzerine kitaplar, makaleler ve anılar.",
-    "plan": [
-      "Temel biyografiler",
-      "Akademik makaleler",
-      "Onu tanıyanların anıları"
-    ],
-    "body": []
-  },
-  {
-    "id": "etkinlikler",
-    "title": "Haberler ve etkinlikler",
-    "intro": "Anma günleri, sergiler ve yayın haberleri.",
-    "plan": [
-      "12 Mart ve 20–27 Aralık anma programları",
-      "Sergi ve söyleşi duyuruları"
-    ],
-    "body": []
-  },
-  {
-    "id": "iletisim",
-    "title": "İletişim",
-    "intro": "Katkı, düzeltme ve önerileriniz için.",
-    "plan": [
-      "İletişim bilgisi",
-      "Hata bildirme yolu",
-      "Siteyi hazırlayanlar"
-    ],
-    "body": []
-  }
+ {
+  "id": "duzyazilar",
+  "title": "Düzyazıları ve çevirileri",
+  "intro": "Âkif'in düzyazıları kitaplardan önce dergi sayfalarında yaşadı. On yedi yıla yayılan bu yazılar tefsir, edebiyat, toplum eleştirisi ve çeviriden oluşur.",
+  "plan": [
+   "Sırât-ı Müstakîm ve Sebîlürreşâd yazıları",
+   "Kitaplaşmış çevirileri",
+   "Konularına göre dizin"
+  ],
+  "body": [
+   {
+    "h": "“Tefsir-i Şerif” yazıları"
+   },
+   "8 Mart 1912'de, derginin Sebîlürreşâd adıyla çıkan ilk sayısında başladı ve 448. sayıya kadar aralıklarla sürdü. Elliyi aşkın yazıda bir âyetten yola çıkıp güncel bir soruna varır: din kardeşliği, yanlış anlaşılan sabır, atalara körü körüne bağlılık, bilim ve düşünmek.",
+   {
+    "h": "Çeviriler"
+   },
+   "Aynı başlık altında Muhammed Abduh ile Ferîd Vecdî'den çevirdiği tefsirleri de yayımladı. Said Halim Paşa'nın Fransızca yazdığı İslâmlaşmak'ı Türkçeye o kazandırdı.",
+   {
+    "h": "Kitap olarak basılanlar"
+   },
+   {
+    "eserler": true
+   },
+   {
+    "h": "Ölümünden sonra derlenenler"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Kur'an'dan Âyetler",
+      "t": "İstanbul, 1944"
+     },
+     {
+      "b": "Makaleler",
+      "t": "Hazırlayanlar Abdülkerim ve Nuran Abdülkadiroğlu, Ankara, 1987"
+     },
+     {
+      "b": "Külliyat",
+      "t": "Hazırlayan İsmail Hakkı Şengüler, on cilt, 1990–1992"
+     }
+    ]
+   },
+   {
+    "h": "Yazdığı dergi"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Sırât-ı Müstakîm",
+      "t": "27 Ağustos 1908 – 1912, 182 sayı"
+     },
+     {
+      "b": "Sebîlürreşâd",
+      "t": "8 Mart 1912'den başlayarak 183–641. sayılar; Mart 1925'te kapatıldı"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "oz-tefsir",
+   "tdv-akif",
+   "tdv-sebil",
+   "turkedebiyati"
+  ]
+ },
+ {
+  "id": "vaazlar",
+  "title": "Vaazları",
+  "intro": "Âkif halka yalnız şiirleriyle seslenmedi. Balkan Savaşı'nda İstanbul'da, Millî Mücadele'de Anadolu'da kürsüye çıkıp savaşın ne anlama geldiğini halkın diliyle anlattı.",
+  "plan": [
+   "Vaazların yer ve tarih listesi",
+   "Balıkesir ve Kastamonu vaazlarının metinleri",
+   "Dönemin olaylarıyla bağlantıları"
+  ],
+  "body": [
+   "Yayımlanmış dokuz sohbeti ve vaazı biliniyor. Konuşmaları, dergi arkadaşı Eşref Edib kaleme aldı ve çoğu Sırât-ı Müstakîm ile Sebîlürreşâd'da basıldı.",
+   {
+    "h": "Tam metinler"
+   },
+   {
+    "vaaz": true
+   },
+   {
+    "h": "Bilinen dokuz konuşma"
+   },
+   {
+    "kayit": [
+     {
+      "b": "1910",
+      "t": "Şehzadebaşı'ndaki kulüpte sohbet"
+     },
+     {
+      "b": "2 Şubat 1913, pazar",
+      "t": "Beyazıt Camii. Sebîlürreşâd'ın 230. sayısında yayımlandı"
+     },
+     {
+      "b": "7 Şubat 1913, cuma",
+      "t": "Fatih Camii"
+     },
+     {
+      "b": "14 Şubat 1913, cuma",
+      "t": "Süleymaniye Camii"
+     },
+     {
+      "b": "23 Ocak 1920, cuma",
+      "t": "Zağanos Paşa Camii, Balıkesir. Sebîlürreşâd'ın 458. sayısında yayımlandı"
+     },
+     {
+      "b": "19 Kasım 1920, cuma",
+      "t": "Nasrullah Camii, Kastamonu. Sebîlürreşâd'ın Kastamonu'da basılan 464. sayısında yayımlandı"
+     },
+     {
+      "b": "Kasım 1920",
+      "t": "Kastamonu'nun kazalarında iki vaaz"
+     },
+     {
+      "b": "Aralık 1920",
+      "t": "Kastamonu çevresinde bir vaaz"
+     }
+    ]
+   },
+   {
+    "h": "Nasrullah vaazı nasıl yayıldı?"
+   },
+   "Dergi, vaazın yer aldığı sayıyı Anadolu'daki valilere, kaymakamlara ve müftülere gönderdi; camilerde ve toplantılarda okunmasını istedi. Diyarbakır'da Elcezire Cephesi Komutanı Nihad Paşa da metni vilayet matbaasında çoğaltıp cepheye dağıttırdı."
+  ],
+  "sources": [
+   "vaazlar",
+   "sahin",
+   "kirmit",
+   "bayezid-kursu",
+   "vikikaynak-vaaz"
+  ]
+ },
+ {
+  "id": "mektuplar",
+  "title": "Mektupları",
+  "intro": "Şiirlerinde topluma seslenen Âkif, mektuplarında baba, dede ve dost olarak konuşur. Günümüze ulaşanların önemli bölümü Mısır yıllarından kalmadır.",
+  "plan": [
+   "Mektupların kime ve ne zaman yazıldığı",
+   "Mısır yıllarından mektuplar",
+   "Kaynak gösterilen alıntılar"
+  ],
+  "body": [
+   {
+    "h": "Kimlere yazdı?"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Ailesine",
+      "t": "Kızlarına, damatlarına ve oğulları Emin ile Tahir'e"
+     },
+     {
+      "b": "Dava ve dergi arkadaşlarına",
+      "t": "Eşref Edib, Babanzade Ahmed Naim, Kuşçubaşı Eşref"
+     },
+     {
+      "b": "Dostlarına ve öğrencilerine",
+      "t": "Mahir İz, Fuad Şemsi İnan, Şerif Muhiddin Targan, Şefik Kolaylı, Asım Şakir Gören"
+     },
+     {
+      "b": "Abbas Halim Paşa ailesine",
+      "t": "Prenses Emine Abbas Halim"
+     }
+    ]
+   },
+   {
+    "h": "Hilvan'dan kızına"
+   },
+   "Mart 1928 ile Mart 1936 arasında Hilvan'dan kızı Suad Hanım'a ve damadı Ahmed Bey'e kırka yakın mektup gönderdi. Mektuplar Milas, Erciş ve Beytüşşebab'a, yani damadının görev yerlerine gidiyordu. Torunlarını sorar, ev ve para işlerinde öğüt verir, sıtmadan söz eder; bir yandan da Kur'an meali ile yedinci Safahat'ın ilerleyişini anlatır.",
+   {
+    "h": "Neler anlatır?"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Özlem",
+      "t": "Aileden ve vatandan uzak kalmanın ağırlığı"
+     },
+     {
+      "b": "Çalışmak",
+      "t": "Sabır, azim ve yabancı dil öğrenmek üzerine öğütler"
+     },
+     {
+      "b": "Edebiyat",
+      "t": "Hece ve aruz, yazmakta olduğu şiirler"
+     },
+     {
+      "b": "Mizah",
+      "t": "Kendisiyle de dalga geçen, takılmayı seven bir ses"
+     }
+    ]
+   },
+   {
+    "h": "Mektupları nerede okuyabilirsiniz?"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Mehmet Âkif Ersoy'un Aile Mektupları",
+      "t": "Hazırlayan Ömer Hakan Özalp, Burdur, 2010"
+     },
+     {
+      "b": "Firaklı Nâmeler: Âkif'in Gurbet Mektupları",
+      "t": "Hazırlayan Ömer Hakan Özalp, Timaş, 2011"
+     },
+     {
+      "b": "Mehmet Âkif Ersoy: Mektuplar",
+      "t": "Hazırlayan Yusuf Turan Günaydın, Atlas, 2016"
+     },
+     {
+      "b": "Mektuplar",
+      "t": "TBMM Yayınları, ücretsiz PDF",
+      "u": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/dd40c039-8b6b-448e-b276-54a5ea002e16.pdf"
+     }
+    ]
+   },
+   "Mektupların çoğu ölümünden sonra basıldığı için burada metinlerini değil, içeriklerini ve yayın bilgilerini veriyoruz."
+  ],
+  "sources": [
+   "mektup-asim",
+   "mektup-gurbet",
+   "mektup-mizah",
+   "tbmm-mektup"
+  ]
+ },
+ {
+  "id": "fotograflar",
+  "title": "Fotoğraflar",
+  "intro": "Farklı dönemlerinden fotoğraflar.",
+  "plan": [
+   "Portreler",
+   "Dârülfünun ve Meclis yılları",
+   "Mısır yılları",
+   "Her karenin tarihi, kaynağı ve hak bilgisi"
+  ],
+  "body": []
+ },
+ {
+  "id": "ses-video",
+  "title": "Ses ve video",
+  "intro": "Şiirleri kulakla da tanıyın: resmî kurumların seslendirmeleri ve marşın enstrümantal kaydı.",
+  "plan": [
+   "Safahat'tan okumalar",
+   "İstiklâl Marşı'nın besteleri",
+   "Belgesel ve söyleşiler"
+  ],
+  "body": [
+   {
+    "h": "İstiklâl Marşı"
+   },
+   {
+    "ses": true
+   },
+   "Osman Zeki Üngör'ün 1930'dan beri kullanılan bestesi.",
+   {
+    "h": "Safahat'ı dinleyin"
+   },
+   {
+    "kayit": [
+     {
+      "b": "TBMM",
+      "t": "Safahat'taki şiirlerin ses dosyaları",
+      "u": "https://www.tbmm.gov.tr/safahat-ses-dosyalari"
+     },
+     {
+      "b": "Diyanet İşleri Başkanlığı",
+      "t": "Dijital Safahat; eserin tamamını Hayri Küçükdeniz seslendirdi",
+      "u": "https://safahat.diyanet.gov.tr/"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "tbmm-ses",
+   "diyanet-safahat",
+   "beste"
+  ]
+ },
+ {
+  "id": "hakkinda-yazilanlar",
+  "title": "Hakkında yazılanlar",
+  "intro": "Âkif'i anlatan ilk kitap o hayattayken basıldı. Bugün elimizdeki bilginin büyük bölümü, onu tanıyan dört yazarın tanıklığına dayanır.",
+  "plan": [
+   "Temel biyografiler",
+   "Akademik makaleler",
+   "Onu tanıyanların anıları"
+  ],
+  "body": [
+   {
+    "h": "Onu tanıyanlar"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Süleyman Nazif, 1924",
+      "t": "Mehmed Âkif: Şairin Zâtı ve Âsârı Hakkında Bazı Malûmat ve Tetkikat. Hayattayken yazılan ilk kitap"
+     },
+     {
+      "b": "Eşref Edib, 1938",
+      "t": "Mehmed Âkif: Hayatı, Eserleri ve Yetmiş Muharririn Yazıları. Dergi arkadaşının iki ciltlik derlemesi"
+     },
+     {
+      "b": "Mithat Cemal Kuntay, 1939",
+      "t": "Mehmet Âkif. Şair dostunun kaleminden bir portre"
+     },
+     {
+      "b": "Hasan Basri Çantay, 1966",
+      "t": "Âkifnâme. 1937'de gazetede çıkan anılarından derlendi"
+     }
+    ]
+   },
+   {
+    "h": "Araştırmalar"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Fevziye Abdullah Tansel, 1945",
+      "t": "Mehmed Âkif: Hayatı ve Eserleri"
+     },
+     {
+      "b": "M. Ertuğrul Düzdağ, 1979",
+      "t": "Safahat Tetkikleri"
+     },
+     {
+      "b": "Dücane Cündioğlu, 2004",
+      "t": "Bir Kur'an Şairi: Mehmed Âkif Ersoy ve Kur'an Meali"
+     },
+     {
+      "b": "Fazıl Gökçek, 2013",
+      "t": "Bir Medeniyet Şairi: Mehmet Akif, Türk Dil Kurumu"
+     },
+     {
+      "b": "Orhan Okay",
+      "t": "Mehmed Âkif: Bir Karakter Heykelinin Anatomisi"
+     }
+    ]
+   },
+   {
+    "h": "Hemen okuyabilecekleriniz"
+   },
+   {
+    "kayit": [
+     {
+      "b": "TDV İslâm Ansiklopedisi",
+      "t": "Orhan Okay ve Ertuğrul Düzdağ'ın kapsamlı maddesi",
+      "u": "https://islamansiklopedisi.org.tr/mehmed-akif-ersoy"
+     },
+     {
+      "b": "Altmış Üç Yıllık Bir Ömür",
+      "t": "Âlim Kahraman'ın ayrıntılı kronolojisi",
+      "u": "https://dergipark.org.tr/en/download/article-file/2160337"
+     },
+     {
+      "b": "Kastamonu vaazı",
+      "t": "Sinan Şahin'in incelemesi",
+      "u": "https://dergipark.org.tr/tr/download/article-file/403953"
+     },
+     {
+      "b": "Vefat haberinin basındaki yankısı",
+      "t": "Salim Gökçen'in makalesi",
+      "u": "https://dergipark.org.tr/en/download/article-file/3174306"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "akifname",
+   "meb-kitap",
+   "biyografya",
+   "turkedebiyati",
+   "vefat-basin",
+   "tdv-akif"
+  ]
+ },
+ {
+  "id": "etkinlikler",
+  "title": "Haberler ve etkinlikler",
+  "intro": "Âkif her yıl iki tarihte anılıyor. Yılın geri kalanında da onu anlatan iki sürekli mekân var.",
+  "plan": [
+   "12 Mart ve 20–27 Aralık anma programları",
+   "Sergi ve söyleşi duyuruları"
+  ],
+  "body": [
+   {
+    "h": "Her yıl"
+   },
+   {
+    "kayit": [
+     {
+      "b": "12 Mart",
+      "t": "İstiklâl Marşı'nın kabulü. 1921'de Meclis şiiri millî marş olarak benimsedi"
+     },
+     {
+      "b": "20–27 Aralık",
+      "t": "Anma haftası. Doğum ve vefat yıl dönümlerini birleştirir"
+     }
+    ]
+   },
+   {
+    "h": "Sürekli mekânlar"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Mehmet Akif Ersoy Hatıra Evi",
+      "t": "Mısır Apartmanı, Beyoğlu, İstanbul",
+      "u": "https://istanbul.ktb.gov.tr/EN-307576/mehmet-akif-ersoy-hatira-evi.html"
+     },
+     {
+      "b": "Mehmet Âkif Ersoy Edebiyat Müze Kütüphanesi",
+      "t": "Hamamönü, Ankara. 12 Mart 2011'de açıldı"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "ntv",
+   "ktb-ev",
+   "tdv-mars"
+  ]
+ },
+ {
+  "id": "iletisim",
+  "title": "İletişim",
+  "intro": "Katkı, düzeltme ve önerileriniz için.",
+  "plan": [
+   "İletişim bilgisi",
+   "Hata bildirme yolu",
+   "Siteyi hazırlayanlar"
+  ],
+  "body": []
+ }
 ]

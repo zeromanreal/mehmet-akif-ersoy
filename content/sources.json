@@ -124,5 +124,83 @@
     "title": "Wikimedia Commons, Mehmet Âkif Ersoy kategorisi (belge künyeleri)",
     "url": "https://commons.wikimedia.org/wiki/Category:Mehmet_Âkif_Ersoy",
     "type": "görsel arşivi"
+  },
+  {
+    "id": "vikikaynak-vaaz",
+    "title": "Vikikaynak: Kastamonu ve Balıkesir vaazları (TBMM Basımevi 2021 tıpkıbasımından çevriyazı)",
+    "url": "https://tr.wikisource.org/wiki/Kastamonu_Vaaz%C4%B1",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "sahin",
+    "title": "Sinan Şahin, \"Milli Mücadele Döneminde Mehmet Akif Ersoy'un Kastamonu Vaazı Üzerine Bir İnceleme\", AKÜ Sosyal Bilimler Dergisi 19/2 (2017)",
+    "url": "https://dergipark.org.tr/tr/download/article-file/403953",
+    "type": "akademik"
+  },
+  {
+    "id": "oz-tefsir",
+    "title": "Ahmet Öz, Sırât-ı Müstakîm ve Sebîlürreşâd'daki \"Tefsir-i Şerif\" yazıları üzerine makale",
+    "url": "https://dergipark.org.tr/en/download/article-file/2387083",
+    "type": "akademik"
+  },
+  {
+    "id": "bayezid-kursu",
+    "title": "Beyazıt vaazının künyesini veren makale (Sebîlürreşâd 9/230)",
+    "url": "https://dergipark.org.tr/tr/download/article-file/3293532",
+    "type": "akademik"
+  },
+  {
+    "id": "mektup-asim",
+    "title": "\"Âkif'in Mektuplarında Âsım'ın Nesli\", Düşünce Dünyasında Türkiz 58 (2021)",
+    "url": "https://dergipark.org.tr/en/download/article-file/3173448",
+    "type": "akademik"
+  },
+  {
+    "id": "mektup-gurbet",
+    "title": "\"Mehmet Âkif Ersoy'un Gurbetten Seslenen Mektupları\"",
+    "url": "https://dergipark.org.tr/en/download/article-file/2544182",
+    "type": "akademik"
+  },
+  {
+    "id": "mektup-mizah",
+    "title": "Ali Kurt, \"Mehmet Âkif Ersoy'un Mektuplarında Mizah\"",
+    "url": "https://dergipark.org.tr/en/download/article-file/2159941",
+    "type": "akademik"
+  },
+  {
+    "id": "akifname",
+    "title": "Hasan Basri Çantay'ın Âkifnâme'si üzerine makale",
+    "url": "https://dergipark.org.tr/en/download/article-file/2669014",
+    "type": "akademik"
+  },
+  {
+    "id": "meb-kitap",
+    "title": "Millî Eğitim Bakanlığı, Mehmet Akif Ersoy kaynakçası: kitaplar",
+    "url": "https://www.meb.gov.tr/istiklalmarsi/MehmetAkifErsoy/Kaynakca/Kitaplar",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "tdv-sebil",
+    "title": "\"Sebîlürreşâd\", TDV İslâm Ansiklopedisi",
+    "url": "https://islamansiklopedisi.org.tr/sebilurresad",
+    "type": "ansiklopedi"
+  },
+  {
+    "id": "biyografya",
+    "title": "Biyografya, Mehmet Akif Ersoy maddesi",
+    "url": "https://biyografya.com/en/biographies/mehmet-akif-ersoy-d5b4ad45",
+    "type": "ikincil"
+  },
+  {
+    "id": "vefat-basin",
+    "title": "Salim Gökçen, \"Mehmet Akif Ersoy'un Vefat Haberinin Türk Basınında Yansımaları\", Türkiz 59 (2021)",
+    "url": "https://dergipark.org.tr/en/download/article-file/3174306",
+    "type": "akademik"
+  },
+  {
+    "id": "tbmm-ses",
+    "title": "TBMM, Safahat ses dosyaları",
+    "url": "https://www.tbmm.gov.tr/safahat-ses-dosyalari",
+    "type": "resmî yayın"
   }
 ]

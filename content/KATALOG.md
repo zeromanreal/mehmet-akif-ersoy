@@ -127,6 +127,7 @@ Kaynak: tdv-akif, tdv-safahat, tbmm-akif, turkedebiyati
 - `tdv-akif` (ansiklopedi): [M. Orhan Okay, M. Ertuğrul Düzdağ, "Mehmed Âkif Ersoy", TDV İslâm Ansiklopedisi (2003)](https://islamansiklopedisi.org.tr/mehmed-akif-ersoy)
 - `tdv-mars` (ansiklopedi): [M. Orhan Okay, "İstiklâl Marşı", TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/istiklal-marsi)
 - `tdv-safahat` (ansiklopedi): ["Safahat", TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/safahat)
+- `diyanet-safahat` (resmî yayın): [Dijital Safahat, Diyanet İşleri Başkanlığı](https://safahat.diyanet.gov.tr/)
 - `tbmm-akif` (resmî yayın): [TBMM Yayınları, Mehmet Akif Ersoy kitabı (PDF)](https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/c5277907-5874-4840-896e-fb46609e142a.pdf)
 - `tbmm-mektup` (resmî yayın): [TBMM Yayınları, Mehmet Akif'in mektupları (PDF)](https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/dd40c039-8b6b-448e-b276-54a5ea002e16.pdf)
 - `meb` (resmî yayın): [Millî Eğitim Bakanlığı, İstiklal Marşı ve Mehmet Akif Ersoy sayfaları](https://www.meb.gov.tr/istiklalmarsi/MehmetAkifErsoy/Hayati/Cocuklulugu)

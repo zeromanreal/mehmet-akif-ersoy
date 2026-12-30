@@ -1,0 +1,953 @@
+{
+"no": 7,
+"slug": "golgeler",
+"title": "Gölgeler",
+"source": "https://safahat.diyanet.gov.tr/PoemList.aspx?bID=12",
+"poems": [
+{
+"id": "husran",
+"title": "Hüsran",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=78",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"Şark’ın tek dâhî-i san’ati Şerif Muhyiddin Beyefendi’ye hâtıra-i ta’zîm"
+]
+},
+{
+"k": "kita",
+"l": [
+"Ben böyle bakıp durmayacaktım, dili bağlı,",
+"İslâm’ı uyandırmak için haykıracaktım.",
+"Gür hisli, gür îmanlı beyinler, coşar ancak,",
+"Ben zâten uzun boylu düşünmekten uzaktım!",
+"Haykır! Kime, lâkin? Hani sâhipleri yurdun?",
+"Ellerdi yatanlar, sağa baktım, sola baktım;",
+"Feryâdımı artık boğarak, na’şını, tuttum,",
+"Bin parça edip şi’rime gömdüm de bıraktım.",
+"Seller gibi vâdîyi enînim saracakken,",
+"Hiç çağlamadan, gizli inen yaş gibi aktım.",
+"Yoktur elemimden şu sağır kubbede bir iz;",
+"İnler “Safahât”ımdaki hüsran bile sessiz!"
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, Teşrînievvel 1335",
+"(Ekim 1919)"
+]
+}
+]
+},
+{
+"id": "sark",
+"title": "Şark",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=79",
+"blocks": [
+{
+"k": "kita",
+"l": [
+"Musallat, hiç göz açtırmaz da Garb’ın kanlı kâbûsu,",
+"Asırlar var ki, İslâm’ın muattal, beyni, bâzûsu.",
+"“Ne gördün, Şark’ı çok gezdin?” diyorlar. Gördüğüm: Yer yer",
+"Harâb iller; serilmiş hânümanlar; başsız ümmetler;",
+"Yıkılmış köprüler; çökmüş kanallar; yolcusuz yollar;",
+"Buruşmuş çehreler; tersiz alınlar; işlemez kollar;",
+"Bükülmüş beller; incelmiş boyunlar; kaynamaz kanlar;",
+"Düşünmez başlar; aldırmaz yürekler; paslı vicdanlar;",
+"Tegallübler, esâretler; tehakkümler, mezelletler;",
+"Riyâlar; türlü iğrenç ibtilâlar; türlü illetler;",
+"Örümcek bağlamış, tütmez ocaklar; yanmış ormanlar;",
+"Ekinsiz tarlalar; ot basmış evler; küflü harmanlar;",
+"Cemâ’atsiz imamlar; kirli yüzler; secdesiz başlar;",
+"“Gazâ” nâmıyle dindaş öldüren bîçâre dindaşlar;",
+"Ipıssız âşiyanlar; kimsesiz köyler; çökük damlar;",
+"Emek mahrûmu günler, fikr-i ferdâ bilmez akşamlar!.."
+]
+},
+{
+"k": "kita",
+"l": [
+"Geçerken, ağladım geçtim; dururken, ağladım durdum;",
+"Duyan yok, ses veren yok, bin perîşan yurda başvurdum.",
+"Mezarlar, âhiretler, yükselen karşında dûrâdûr;",
+"Ne topraktan güler bir yüz, ne göklerden güler bir nûr!",
+"Derinlerden gelir feryâdı yüz binlerce âlâmın;",
+"Ufuklar bir kızıl çember, bükük boynunda İslâm’ın!",
+"Göğüsler hırlayıp durmakta, zincirler daralmakta;",
+"Bunalmış kalmış üç yüz elli milyon cansa gırtlakta!"
+]
+},
+{
+"k": "ayrac",
+"l": [
+"* * *"
+]
+},
+{
+"k": "kita",
+"l": [
+"İlâhî! Gördüğüm âlem mi insâniyyetin mehdi?",
+"Bütün umrânı târîhin bu çöllerden mi yükseldi?",
+"Şu zâirsiz bucaklar mıydı vahdâniyyetin yurdu?",
+"Bu kumlardan mı, Allah’ım, nebîler fışkırıp durdu?",
+"Henüz tek berk-ı îman çakmadan cevvinde dünyânın,",
+"Bu göklerden mi, yâ Rab, coştu, sağnak sağnak, edyânın?",
+"Serendib’ler şu sâhiller mi? Cûdî’ler bu dağlar mı?",
+"Bu iklîmin mi İbrâhîm’e yol gösterdi ecrâmı?",
+"Harem’ler, Beyt-i Makdis’ler bu topraktan mı yoğruldu?",
+"Bu vâdîler mi dem tuttukça bîhûş etti Dâvûd’u?",
+"Hirâ’lar, Tûr-i Sînâ’lar bu âfâkın mı şehkârı?",
+"Bu taşlardan mı, yer yer, taştı Rûhullah’ın esrârı?"
+]
+},
+{
+"k": "ayrac",
+"l": [
+"* * *"
+]
+},
+{
+"k": "kita",
+"l": [
+"Cihânın Garb’ı vahşet-zâr iken, Şark’ında Karnak’lar",
+"Harem’ler, Sedd-i Çin’ler, Tâk-ı Kisrâ’lar, Havernak’lar,",
+"İrem’ler, Sûr-i Bâbil’ler semâ-peymâ değil miydi?",
+"O mâzîler, İlâhî, bir yıkık rü’yâ mıdır şimdi?",
+"Ne yapsın, nâ-ümîd olsun mu Şark’ın intibâhından,",
+"Perîşan ruhûmuz, hâib, dönerken bâr-gâhından?",
+"Bu haybetten usandık biz, bu hüsrân artık elversin!",
+"İlâhî! Nerde bir nefhan ki, donmuş hisler ürpersin,",
+"Serilmiş sîneler, kâbûsu artık silkip üstünden,",
+"“Hayat elbette hakkımdır!” desin, dünyâ “değil!” derken?"
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, 19 Eylül 1334 (1918)"
+]
+}
+]
+},
+{
+"id": "alinlar-terlemeli",
+"title": "Alınlar Terlemeli",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=80",
+"blocks": [
+{
+"k": "kita",
+"l": [
+"Cihan altüst olurken, seyre baktın, öyle durdun da,",
+"Bugün bir serserî, bir derbedersin kendi yurdunda!",
+"Hayat elbette hakkın, lâkin ettir haykırıp ihkâk;",
+"Sağırdır kubbeler, bir ses duyar: Da’vâ-yı istihkâk.",
+"Bu milyarlarca da’vâdan ki inler dağlar, enginler;",
+"Oturmuş, ağlayan âvâre bir mazlûmu kim dinler?",
+"Emeklerken, sabî tavrıyle, topraklarda sen hâlâ,",
+"Beşer doğrulmuş, etmiş, bir de baktın, cevvi istîlâ!",
+"Yanar dağlar uçurmuş, gezdirir beyninde dünyânın;",
+"Cehennemler batırmış, yüzdürür kalbinde deryânın;",
+"Eşer a’mâkı, izler keşfeder edvâr-ı hilkatten;",
+"Deşer âfâkı, bir şeyler sezer esrâr-ı kudretten;",
+"Zemin mahkûmu olmuştur, zaman mahkûmu olmakta;",
+"O, heyhât, istiyor hâkim kesilmek bu’d-i mutlakta!"
+]
+},
+{
+"k": "ayrac",
+"l": [
+"* * *"
+]
+},
+{
+"k": "kita",
+"l": [
+"Tabîat bin çelik bâzûya sahipken, cılız bir kol,",
+"Ne kâhir saltanat sürmekte, gel bir bak da, hayrân ol!",
+"Hayır, bir kol değil, binlerce, milyonlarca kollardır,",
+"Yek-âheng olmuş, işler, çünkü birleşmekte muztardır:",
+"Bugün ferdî mesâînin nedir mahsûlü? Hep hüsran;",
+"Birer beyhûde yaştır damlayan tek tek alınlardan!",
+"Cihan artık değişmiş, infirâdın var mı imkânı,",
+"Göçüp ma’mûrelerden boylasan hattâ beyâbânı?..",
+"Yaşanmaz böyle tek tek, devr-i hâzır: Devr-i cem’iyyet."
+]
+},
+{
+"k": "kita",
+"l": [
+"Gebermek istemezsen, yoksa izmihlâl için niyyet,",
+"“Şu vahdet târumâr olsun!” deyip saldırma İslâm’a;",
+"Uzaklaşsan da îmandan, cemâ’atten uzaklaşma.",
+"İşit, bir hükm-i kat’î var ki istinâfa yok meydan:",
+"“Cemâ’atten uzaklaşmak, uzaklaşmaktır Allah’tan.”",
+"Nedir îman kadar yükselterek bir alçak ilhâdı,",
+"Perîşân eylemek zâten perîşân olmuş âhâdı?",
+"Nasıl yekpâre milletler var etrâfında bir seyret?",
+"Nasıl tevhîd-i âheng eyliyorlar, ibret al, ibret!"
+]
+},
+{
+"k": "kita",
+"l": [
+"Gebermek istiyorsan, başka! Lâkin, korkarım, yandın;",
+"Ya sen mahkûm iken, sağlık, ölüm hakkın mıdır sandın?",
+"Zimâmın hangi ellerdeyse, artık, onlarınsın sen;",
+"Behîmî bir tahammül, varlığından hisse istersen!",
+"Ezilmek, inlemek, yatmak, sürünmek var ki, âdettir;",
+"Ölüm dünyâda mahkûmîne en son bir sa’âdettir;",
+"Desen bin kerre “İnsânım!” kanan kim? Hem niçin kansın?",
+"Hayır, hürriyyetin, hakkın masûn oldukça insansın.",
+"Bu hürriyyet, bu hak bizden bugün âheng-i sa’y ister:",
+"Nedir üç dört alın? Bir yurdun alnından boşansın ter."
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, 3 Teşrînievvel 1334",
+"(3 Ekim 1918)"
+]
+}
+]
+},
+{
+"id": "umar-miydin",
+"title": "Umar Mıydın?",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=81",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"“Odama girdim; kapıyı kapadım; ağlamaya başladım;",
+"O gün akşama kadar İslâm’ın garibliğine, müslümanların inhitâtına ağladım, ağladım...”",
+"Şimal müslümanlarından Atâullah Behâeddin",
+"Sebîlürreşâd"
+]
+},
+{
+"k": "kita",
+"l": [
+"Görünmez âşinâ bir çehre olsun rehgüzârında;",
+"Ne gurbettir çöken İslâm’a İslâm’ın diyârında?",
+"Umar mıydın ki: Ma’bedler, ibâdetler yetîm olsun?",
+"Ezanlar arkasından ağlasın bir nesl-i me’yûsun?",
+"Umar mıydın: Cemâ’at bekleyip durdukça minberler,",
+"Dikilmiş dört direk görsün, serilmiş bir yığın mermer?",
+"Umar mıydın: Tavanlar yerde yatsın, rahneden bîtâb?",
+"Eşiklerden yosun bitsin, örümcek bağlasın mihrâb?",
+"Umar mıydın: O, taş taş devrilen, bünyân-ı mersûsun,",
+"Şu vîran kubbelerden böyle son feryâdı dem tutsun?"
+]
+},
+{
+"k": "kita",
+"l": [
+"İşit: On dört asırlık bir cihânın inhidâmından,",
+"Kopan ra’dın, ufuklar inliyor, hâlâ devâmından!",
+"Civârın, manzarın, cevvin, muhîtin, her yerin mâtem;",
+"Kulak ver: Çarpıyor bir mâtemin kalbinde bin âlem!",
+"Ne hüsrandır ki: Doldursun bugün tevhîdin enkâzı,",
+"O, hâkinden nebîler fışkıran, iklîm-i feyyâzı!",
+"Gezerken tavr-ı istilâ alıp meydanda bin münker,",
+"Şu milyonlarca îman “Nehye kalkışsam” demez, ürker!",
+"Ömürlerdir bir alçak zulme miskin inkıyâdından,",
+"Silinmiş emr-i bi’l-ma’rûfun artık ismi yâdından.",
+"Hayâ sıyrılmış, inmiş: Öyle yüzsüzlük ki her yerde...",
+"Ne çirkin yüzler örtermiş meğer bir incecik perde!",
+"Vefâ yok, ahde hürmet hiç, emânet lâfz-ı bî-medlûl;",
+"Yalan râic, hıyânet mültezem her yerde, hak meçhûl.",
+"Yürekler merhametsiz, duygular süflî, emeller hâr;",
+"Nazarlardan taşan ma’nâ ibâdullâhı istihkâr.",
+"Beyinler ürperir, yâ Rab, ne korkunç inkılâb olmuş:",
+"Ne din kalmış, ne îman; din harâb, îman türâb olmuş!",
+"Mefâhir kaynasın gitsin de, vicdanlar kesilsin lâl...",
+"Bu izmihlâl-i ahlâkî yürürken, durmaz istiklâl!"
+]
+},
+{
+"k": "ayrac",
+"l": [
+"* * *"
+]
+},
+{
+"k": "kita",
+"l": [
+"Sen ey bîçâre dindaş, sanki, bizden hayr ümîd ettin;",
+"Nihâyet, ye’se düştün, ağladın, ağlattın, inlettin.",
+"Samîmî yaşlarından coştu rûhum, hercümerc oldu;",
+"Fakat, mâtem halâs etmez cehennemler saran yurdu.",
+"Cemâ’at intibâh ister, uyanmaz gizli yaşlarla!",
+"Çalışmak!.. Başka yol yok, hem nasıl? Canlarla, başlarla.",
+"Alınlar terlesin, derhal iner mev’ûd olan rahmet,",
+"Nasıl hâsir kalır “Tevfîki hak ettim” diyen millet?",
+"İlâhî! Bir müeyyed, bir kerîm el yok mu, tutsun da,",
+"Çıkarsın Şark’ı zulmetten, götürsün fecr-i maksûda?"
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, 24 Teşrînievvel 1334",
+"(24 Ekim 1918)"
+]
+}
+]
+},
+{
+"id": "ayet-meali-enfal-46",
+"title": "Âyet Meâli (Enfâl, 46)",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=83",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"“Birbirinize de girmeyin ki, ma’neviyâtınız sarsılmasın, devletiniz gitmesin...” (Kur’an, Enfâl, 46)"
+]
+},
+{
+"k": "epigraf",
+"l": [
+"HÂLÂ MI BOĞUŞMAK?"
+]
+},
+{
+"k": "kita",
+"l": [
+"Sen! Ben! desin efrâd, aradan vahdeti kaldır;",
+"Milletler için işte kıyâmet o zamandır.",
+"Mâzîlere in; mahşer-i edvârı bütün gez:",
+"Kânûn-i İlâhî, göreceksin ki, değişmez."
+]
+},
+{
+"k": "kita",
+"l": [
+"Târîh, o bizim eştiğimiz kanlı harâbe,",
+"Saklar sayısız lâhd ile milyonla kitâbe.",
+"Taşlar ki biner parçadır üstünde zemînin,",
+"Ma’nâ-yı perîşânı birer nakş-ı cebînin!",
+"Eczâsını birleştirebildinse elinle,",
+"Gel, şimdi o elfâz-ı perâkendeyi dinle:",
+"“Her hufre bir ümmet, şu yatanlar bütün akvâm,",
+"Encâma bu âhengi veren aynı serencâm!”"
+]
+},
+{
+"k": "kita",
+"l": [
+"Ey zâir-i âvâre, işittin ya! Demek ki:",
+"Birmiş bütün ümmetlerin esbâb-ı helâki."
+]
+},
+{
+"k": "kita",
+"l": [
+"Lâkin, bilemem, doğru mudur eylemek işhâd,",
+"Mâzîleri, mâzîdeki milletleri? Heyhât!",
+"Bir nesle ki, eyyâmı asırlarca vekâyi’,",
+"Etmek ne demek, vaktini târîh ile zâyi’?",
+"Boştur, hele ibret diye a’mâkı, tecessüs,",
+"Âyât-ı İlâhî dolu âfâk ile enfüs.",
+"Bunlarda tecellî eden esrâra bakanlar,",
+"Ümmetler için rûh-i bekâ nerdedir, anlar.",
+"Bilmem neye bel bağlayarak hayr umuyorduk,",
+"Bizler ki o âyâta bütün göz yumuyorduk?",
+"Dünyâda nasîhat mi olur Şark’a müessir?",
+"Binlerce musîbet, yine hâib, yine hâsir!"
+]
+},
+{
+"k": "kita",
+"l": [
+"Ey millet-i merhûme, güneş battı... Uyansan!",
+"Hâlâ mı, hükûmetleri, dünyâları sarsan,",
+"Seylâbelerin sesleri, âfâkın enîni,",
+"A’sâra süren uykun için gelmede ninni?",
+"Efrâdı hemen milyar olur bir sürü akvâm,",
+"Te’mîn-i bekâ nâmına eyler durur ikdâm.",
+"Bambaşka iken her birinin ırkı, lisânı,",
+"Ahlâkı, telâkkileri, iklîmi, cihanı,",
+"Yekpâre kesilmiş tutulan gâye için de,",
+"Vahdetten eser yok bir avuç halkın içinde!",
+"Post üstüne hem kavgaların hepsi nihâyet;",
+"Hâlâ mı boğuşmak? Bu ne gaflet, ne rezâlet!"
+]
+},
+{
+"k": "kita",
+"l": [
+"“Hürriyyeti aldık! “ dediler, gaybe inandık;",
+"“Eyvâh, bu bâzîçede bizler yine yandık!”",
+"Cem’iyyete bir fırka dedik, tefrika çıktı:",
+"Sapsağlam iken milletin erkânını yıktı.",
+"“Tûran İli” nâmıyle bir efsâne edindik;",
+"“Efsâne, fakat, gâye!” deyip az mı didindik?",
+"Kaç yurda vedâ etmedik artık bu uğurda?",
+"Elverdi gidenler, acıyın eldeki yurda!"
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, Kânûnievvel 1334",
+"(Aralık 1918)"
+]
+}
+]
+},
+{
+"id": "ayet-meali-hicr-56",
+"title": "Âyet Meâli (Hicr, 56)",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=84",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"“Dalâle düşmüşlerden başka kim, Tanrı’sının rahmetinden ümîdini keser?”",
+"(Kur’an, Hicr, 56)"
+]
+},
+{
+"k": "kita",
+"l": [
+"Lâkin, hani bir nefhası yok sende ümîdin!",
+"“Ölmüş” mü dedin? Âh onu öldürmeli miydin?",
+"Hakkın ezelî fecri boğulmazdı, a zâlim,",
+"Ferdâların artık göreceksin ki ne muzlim!",
+"Onsuz yürürüm dersen, emîn ol ki yürünmez;",
+"Yıllarca bakınsan, bir ufak lem’a görünmez.",
+"Beyninde uğuldar durur emvâcı leyâlin;",
+"Girdâba vurur alnını koştukça hayâlin!",
+"Hüsran sarar âfâkını, yırtıp geçemezsin.",
+"Arkanda mı, karşında mı sâhil, seçemezsin.",
+"Ey, yolda kalan, yolcusu yeldâ-yı hayâtın!",
+"Göklerde değil, yerde değil, sende necâtın:",
+"Ölmüş dediğin rûhu alevlendiriver de,",
+"Bir parça açılsın şu muhîtindeki perde.",
+"Bir parça açılsın, diyorum, çünkü bunaldın;",
+"Nevmîd olarak nûr-i ezelden donakaldın!"
+]
+},
+{
+"k": "kita",
+"l": [
+"Ey, Hakk’a taparken şaşıran, kalb-i muvahhid!",
+"Bir sîne emelsiz yaşar ancak, o da: Mülhid.",
+"Birleşmesi kâbil mi ya tevhîd ile ye’sin?",
+"Hâşâ! Bunun imkânı yok, elbette bilirsin.",
+"Öyleyse neden boynunu bükmüş, duruyorsun?",
+"Hiç merhametin yok mudur evlâdına olsun?"
+]
+},
+{
+"k": "kita",
+"l": [
+"Doğduk, “Yaşamak yok size!” derlerdi beşikten;",
+"Dünyâyı mezarlık bilerek indik eşikten!",
+"Telkîn-i hayât etmedi asla bize bir ses;",
+"Yurdun ezelî yasçısı baykuş gibi herkes,",
+"Ye’sin bulanık rûhunu zerk etmeye baktı;",
+"Mel’un aşı bir nesli uyuşturdu, bıraktı!",
+"“Devlet batacak!” çığlığı beyninde öter de,",
+"Millette bekâ hissi ezilmez mi ki? Nerde!",
+"“Devlet batacak!” İşte bu öldürdü şebâbı;",
+"Git yokla da bak, var mı kımıldanmaya tâbı?",
+"Âfâkına yüklense de binlerce mehâlik,",
+"Batmazdı bu devlet, “Batacaktır!” demeyeydik.",
+"Batmazdı, hayır batmadı, hem batmayacaktır;",
+"Tek sen uluyan ye’si gebert, azmi uyandır.",
+"Kâfî ona can vermeye bir nefha-i îman;",
+"Davransın ümîdin, bu ne heybet, bu ne hirman?",
+"Mâzîdeki hicranları susturmaya başla;",
+"Evlâdına sağlam bir emel mâyesi aşla,",
+"Allah’a dayan, sa’ye sarıl, hikmete râm ol...",
+"Yol varsa budur, bilmiyorum başka çıkar yol."
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, 30 Teşrînievvel 1335",
+"(30 Ekim 1919)"
+]
+}
+]
+},
+{
+"id": "ayet-meali-al-i-imran-159",
+"title": "Âyet Meâli (Âl-i İmrân, 159)",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=85",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"“Bir kerre de azmettin mi, artık Allah’a dayan...”",
+"(Kur’an, Âl-i İmrân, 159)"
+]
+},
+{
+"k": "kita",
+"l": [
+"– “Allâh’a dayanmak mı? Asırlarca dayandık!",
+"Düştükse bu hüsrâna, onun nârına yandık!",
+"Yetmez mi çocukluktaki efsâneye hürmet?",
+"Hâlâ mı reşîd olmadı, hâlâ mı bu ümmet?",
+"Dersen ki: Ufuklarda bir aydınlık uyansın;",
+"Mâzîye ateş vermeli, baştan başa yansın!",
+"Şaşkınlık olur köhne telâkkileri ihyâ;",
+"Şeydâ-yı terâkkî, koşuyor baksana dünyâ.",
+"Elverdi masal dinlediğim bunca zamandır;",
+"Ben kanmıyorum, git de sen aptalları kandır!”",
+"– Allah’a değil, taptığın evhâma dayandın;"
+]
+},
+{
+"k": "kita",
+"l": [
+"Yandınsa eğer, hakk-ı sarîhindi ki yandın.",
+"Meflûc ederek azmini bir felc-i irâdî,",
+"Yattın, kötürümler gibi, yattın mütemâdî!",
+"Mâdem ki didinmez, edemez, uğraşamazsın;",
+"İksîr-i bekâ içsen, emîn ol, yaşamazsın.",
+"Mevcûd ise bir hakk-ı hayat ortada, şâyed,",
+"Mutlak değil elbette, vazîfeyle mukayyed.",
+"Takyîd-i İlâhî ki: Bilâ-kayd ona münkâd,",
+"Kalbinde cihanlar daraban eyleyen eb’âd.",
+"Lâ-kayd olamazdın, biraz insâfın olaydı,",
+"Duydukça bütün sîne-i hilkatten o kaydı."
+]
+},
+{
+"k": "kita",
+"l": [
+"“Allah’a dayandım!” diye sen çıkma yataktan...",
+"Ma’nâ-yı tevekkül bu mudur? Hey gidi nâdan!",
+"Ecdâdını, zannetme, asırlarca uyurdu;",
+"Nerden bulacaktın o zaman eldeki yurdu?",
+"Üç kıt’ada, yer yer, kanayan izleri şâhid:",
+"Dinlenmedi bir gün o büyük nesl-i mücâhid.",
+"Âlemde “tevekkül” demek olsaydı “atâlet”,",
+"Mîrâs-ı diyânetle yaşar mıydı bu millet?",
+"Çoktan kürenin meş’al-i tevhîdi sönerdi;",
+"Kur’an duramaz, nezd-i İlâhî’ye dönerdi."
+]
+},
+{
+"k": "kita",
+"l": [
+"“Dünyâ koşuyor” söz mü? Berâber koşacaktın;",
+"Heyhât, bütün azmi sen arkanda bıraktın!",
+"Mâdem ki uyandın o medîd uykularından,",
+"Bir parçacık olsun, hadi, hiç yoksa, kımıldan.",
+"Ensendekiler “leş” diye çiğner seni sonra;",
+"Ba’sin de kalır tâ gelecek nefha-i Sûr’a!",
+"Çiğner ya, tabî’î, ne düşünsün de bıraksın?",
+"Bir parça kımıldan, diyorum, mahvolacaksın!",
+"Dünyâ koşuyorken yolun üstünde yatılmaz;",
+"Davranmayacak kimse bu meydâna atılmaz.",
+"Müstakbeli bul, sen de koşanlarla bir ol da;",
+"Mâzîyi, fakat, yıkmaya kalkışma bu yolda.",
+"Ahlâfa döner, korkarım, eslâfa hücûmu:",
+"Mâzîsi yıkık milletin âtîsi olur mu?"
+]
+},
+{
+"k": "kita",
+"l": [
+"Ey yolcu, uyan! Yoksa çıkarsın ki sabâha:",
+"Bir kupkuru çöl var; ne ışık var, ne de vâha!"
+]
+},
+{
+"k": "tarih",
+"l": [
+"İstanbul, 13 Teşrînisânî 1335",
+"(13 Kasım 1919)"
+]
+}
+]
+},
+{
+"id": "suleyman-nazife",
+"title": "Süleyman Nazîf’e",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=86",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"“Rûhum benim oldukça bu îmanla berâber",
+"Üç yüz sene, dört yüz sene, beş yüz sene bekler.”",
+"Malta - Süleyman Nazîf"
+]
+},
+{
+"k": "kita",
+"l": [
+"Beş yüz sene bekler mi? Nasıl bekleyeceksin?",
+"Rûhun da asırlarca bu hüsrânı mı çeksin?",
+"Karşımda duran dehşet-i -gûyâ- edip îmâ,",
+"“Hüsran” deyiverdim, hani, birdenbire, amma,",
+"Mahşer gibi âfâkımı sarmış zulümâtın,",
+"Teşrîhine kâmûsu yetişmez kelimâtın!",
+"Kaç yüz senedir bekliyoruz, doğmadı ferdâ;",
+"Artık yetişir çektiğimiz leyle-i yeldâ.",
+"Bir nefha-i rahmet de mi esmez? diye, sînem;",
+"Yandıkça, semâdan boşanıp durdu cehennem!",
+"Lâkin, bu alev selleri artık dinecektir;",
+"Artık bize nâr inmeyecek, nûr inecektir."
+]
+},
+{
+"k": "kita",
+"l": [
+"Ey, tek karagün dostu, bu hicran-zede yurdun!",
+"Sen milletin âlâmını dünyâya duyurdun,",
+"En korkulu günlerde o müdhiş kaleminle... *",
+"Takdîs ederiz nâmını... Lâkin, beni dinle:",
+"Azmin, emelin heykel-i zî-rûhu iken, dün,",
+"Bilmem ki, bugün, ye’se nasıl oldu da düştün?",
+"Çoktan beridir bekledi... Bekler... diye millet,",
+"A’sâra mı sürsün bu sefâlet, bu mezellet?",
+"İslâm ilinin sâde esaret mi nasîbi,",
+"Sen, yoksa, unuttun mu o mâzî-yi mehîbi?",
+"Etrâfa bakıp sarsılacak yerde ümîdin,",
+"Vicdânını, îmânını bir dinlemeliydin.",
+"Garb’ın ebedî gayzı ederken seni me’yûs,",
+"“İslâm’a göz açtırmayacak, dersen, o kâbûs;”",
+"Mâdâm ki Hakk’ın bize va’dettiği haktır,",
+"Şark’ın ezelî fecri yakındır, doğacaktır.",
+"Hiç bunca şehîdin yatarak gövdesi yerde,",
+"Deryâ gibi kan sîne-i hilkatte tüter de,",
+"Yakmaz mı bu tûfan, bu duman, gitgide Arş’ı?",
+"Hissiz mi kalır lücce-i rahmet buna karşı?",
+"İsyan bize râci’se de, bir böyle temâşâ,",
+"Sığmaz sanırım, adl-i İlâhî’sine, hâşâ!"
+]
+},
+{
+"k": "kita",
+"l": [
+"İslâm’ı, evet, tefrikalar kastı, kavurdu;",
+"Kardeş, bilerek, bilmeyerek, kardeşi vurdu.",
+"Can gitti., vatan gitti, bıçak dîne dayandı;",
+"Lâkin, o zaman silkinerek birden uyandı.",
+"Bir gör ki: Bugün can da onun, kan da onundur;",
+"Dünyâ da onun, din de onun, şan da onundur.",
+"Bin parça olan vahdeti bağlarken uhuvvet,",
+"Görsen, ezelî rabıta bir buldu ki kuvvet:",
+"Saldırsa da kırk Ehl-i Salîb ordusu, kol kol,",
+"Dört yüz bu kadar milyon esîr olmaz, emîn ol."
+]
+},
+{
+"k": "tarih",
+"l": [
+"Ankara - Tâceddin Dergâhı",
+"15 Nisan 1337 (1921)"
+]
+},
+{
+"k": "not",
+"l": [
+"* Nazîf, kahraman bir vatanperverdi. Bu hakîkat kendisinin birkaç def’a hayâtını istihkârıyle sâbittir."
+]
+}
+]
+},
+{
+"id": "bulbul",
+"title": "Bülbül",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=87",
+"blocks": [
+{
+"k": "epigraf",
+"l": [
+"- Basri Bey oğlumuza -"
+]
+},
+{
+"k": "kita",
+"l": [
+"Bütün dünyâya küskündüm, dün akşam pek bunalmıştım;",
+"Nihâyet, bir zaman kırlarda gezmiş, köyde kalmıştım.",
+"Şehirden kaçmak isterken sular zâten kararmıştı;",
+"Pek ıssız bir karanlık sonradan vâdîyi sarmıştı.",
+"Işık yok, yolcu yok, ses yok, bütün hilkat kesilmiş lâl...",
+"Bu istiğrâkı tek bir nefha olsun etmiyor ihlâl.",
+"Muhîtin hâli “insâniyyet”in timsâlidir sandım;",
+"Dönüp mâzîye tırmandım, ne hicranlar, neler andım!",
+"Taşarken haşrolup beynimden artık bin müselsel yâd,",
+"Zalâmın sînesinden fışkıran memdûd bir feryâd,",
+"O müstağrak, o durgun vecdi nâgâh öyle coşturdu:",
+"Ki vâdîden bütün, yer yer, eninler çağlayıp durdu.",
+"Ne muhrik nağmeler, yâ Rab, ne mevcâmevc demlerdi:",
+"Ağaçlar, taşlar ürpermişti, gûyâ Sûr-i Mahşerdi!"
+]
+},
+{
+"k": "kita",
+"l": [
+"– Eşin var, âşiyânın var, bahârın var, ki beklerdin;",
+"Kıyâmetler koparmak neydi, ey bülbül nedir derdin?",
+"O zümrüd tahta kondun, bir semâvî saltanat kurdun;",
+"Cihânın yurdu hep çiğnense, çiğnenmez senin yurdun.",
+"Bugün bir yemyeşil vâdî, yarın bir kıpkızıl gülşen,",
+"Gezersin, hânümânın şen, için şen, kâinâtın şen.",
+"Hazansız bir zemîn isterse, şâyed rûh-i ser-bâzın,",
+"Ufuklar, bu’d-i mutlaklar bütün mahkûm-i pervâzın.",
+"Değil bir kayda; sığmazsın -kanatlandın mı- eb’âda;",
+"Hayâtın en muhayyel gâyedir ahrâra dünyâda.",
+"Neden öyleyse mâtemlerle eyyâmın perîşandır?",
+"Niçin bir damlacık göğsünde bir umman hurûşandır?",
+"Hayır, mâtem senin hakkın değil... Mâtem benim hakkım:",
+"Asırlar var ki, aydınlık nedir, hiç bilmez âfâkım!",
+"Tesellîden nasîbim yok, hazân ağlar bahârımda;",
+"Bugün bir hânümansız serserîyim öz diyârımda!",
+"Ne hüsrandır ki: Şark’ın ben vefâsız, kansız evlâdı,",
+"Serâpâ Garb’a çiğnettim de çıktım hâk-i ecdâdı!",
+"Hayâlimden geçerken şimdi, fikrim hercümerc oldu,",
+"Salâhaddîn-i Eyyûbî’lerin Fâtih’lerin yurdu.",
+"Ne zillettir ki: Nâkûs inlesin beyni’nde Osman’ın;",
+"Ezan sussun, fezâlardan silinsin yâdı Mevlâ’nın!",
+"Ne hicrandır ki: En şevketli bir mâzî serâb olsun;",
+"O kudretler, o satvetler harâb olsun, türâb olsun!",
+"Çökük bir kubbe kalsın ma’bedinden Yıldırım Hân’ın;",
+"Şenâ’atleri çiğnensin muazzam kabri Orhan’ın!",
+"Ne haybettir ki: Vahdet-gâhı dînin devrilip, taş taş,",
+"Sürünsün şimdi milyonlarca me’vâsız kalan dindaş!",
+"Yıkılmış hânümanlar yerde işkenceyle kıvransın;",
+"Serilmiş gövdeler, binlerce, yüzbinlerce doğransın!",
+"Dolaşsın, sonra, İslâm’ın harem-gâhında nâ-mahrem...",
+"Benim hakkım, sus ey bülbül, senin hakkın değil mâtem! *"
+]
+},
+{
+"k": "tarih",
+"l": [
+"Ankara - Tâceddin Dergâhı",
+"7 Mayıs 1337 (1921)"
+]
+},
+{
+"k": "not",
+"l": [
+"* Bu manzûme yazılırken Yunan istîlâsı altındaki topraklarımıza, husûsiyle Bursa’ya dâir elîm haberler geliyordu; tedkîkine de imkân yoktu."
+]
+}
+]
+},
+{
+"id": "leyla",
+"title": "Leylâ",
+"source": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=88",
+"blocks": [
+{
+"k": "kita",
+"l": [
+"“Barındırmaz mısın koynunda; ey toprak?” derim, “yer pek”,",
+"Döner, imdâdı gökten beklerim, heyhât, “gök yüksek”. *",
+"Bunaldım kendi kendimden, zamân ıssız, mekân ıssız;",
+"Ne vahşetlerde bir yoldaş, ne zulmetlerde tek yıldız!",
+"Cihet yok: Sermedî bir seddi var karşında yeldânın;",
+"Düşer, hüsrâna, kalkar, ye’se çarpar serserî alnın!",
+"Ocaksız vâhalar, çöller; sağır vâdîler, enginler;",
+"Aran: Beynin döner boşlukta; haykır: Ses veren cinler!",
+"Şu vîran kubbe, yıllardır, sadâdan dûr, ışıktan dûr;",
+"İlâhî, yok mu âfâkında bir ferdâya benzer nûr?",
+"Ne bitmez bir geceymiş? Nerden etmiş Şark’ı istîlâ?",
+"Değil canlar, cihanlar göçtü hilkatten, bunun, hâlâ,",
+"Ezer kâbûsu, üç yüz elli, dört yüz milyon îmânı;",
+"Boğar girdâbı her devrinde milyarlarca sâmânı!",
+"Asırlardır ki, İslâm’ın bu her gün çiğnenen yurdu,",
+"Asırlar geçti, hâlâ bekliyor ferdâ-yı mev’ûdu!",
+"O ferdâ, istemem, hiç doğmasın “ferdâ-yı mahşer”se...",
+"Hayır, kudretli bir varlıkla mü’minler mübeşşerse;",
+"Bu kat kat perdeler, bilmem, neden sıyrılmasın artık?",
+"Niçin serpilmesin, hâlâ ufuklardan bir aydınlık?",
+"O “aydınlık” ki, sönmek bilmeyen ümmîd-i işrâkı,",
+"“Vücûdundan peşîman, ölmek ister” sandığın Şark’ı,",
+"Füsünkâr iltimâ’âtiyle döndürmüş de şeydâya;",
+"Sürükler, bunca yıllardır, o sevdâdan bu sevdâya."
+]
+},
+{
+"k": "kita",
+"l": [
+"Hayır! Şark’ın, o hodgâm olmayan Mecnûn-i nâ-kâmın,",
+"Bütün dünyâda bir Leylâ’sı var: Âtîsi İslâm’ın.",
+"Nasıldır mâsivâ, bilmez; onun fânîsidir ancak;",
+"Bugün, yâdiyle müstağrak; yarın, yâdında müstağrak!",
+"Gel ey Leylâ, gel ey candan yakın cânan, uzaklaşma!",
+"Senin derdinle canlardan geçen Mecnûn’la uğraşma!",
+"Düşün: Bîçârenin en kahraman, en gürbüz evlâdı,",
+"Kimin uğrunda kurbandır ki, doğrandıkça doğrandı?",
+"Şu yüz binlerce sönmüş yurda yangınlar veren kimdi?",
+"Şu milyonlarca öksüz, dul kimin boynundadır şimdi?",
+"Kimin boynundadır serden geçip berdâr olan canlar?",
+"Kimin uğrundadır, Leylâ, o makteller, o zindanlar?",
+"Helâl olsun o kurbanlar, o kanlar, tek sen ey Leylâ,",
+"Görün bir kerrecik, ye’s etmeden Mecnûn’u istîlâ."
+]
+},
+{
+"k": "kita",
+"l": [
+"Niçin hilkat zemîninden henüz yüksekte pervâzın?",
+"Şu topraklarda, şâyed, yoksa hiç imkân-ı i’zâzın,",
+"Şafaklar ferş-i râhın, fecr-i sâdıklar çerâğındır;",
+"Hilâlim, göklerin kalbinde yer tutmuş, otâğındır;",
+"Ezanlar nevbetindir: İnletir eb’âdı haşyetten;",
+"Cihâzındır alemler, kubbeler, inmiş meşiyyetten;",
+"Cemâ’atler kölendir. Kâ’be’ler haclen... Gel ey Leylâ,",
+"Gel ey candan yakın cânan ki gâiblerdesin, hâlâ!",
+"Bu nâzın elverir, Leylâ, in artık in ki bâlâdan,",
+"Müebbed bir bahâr insin şu yanmış yurda Mevlâ’dan."
+]
+},
+{
+"k": "tarih",
+"l": [
+"Ankara - Nisan 1338 (1922)"
+]
+},
+{
+"k": "not",
+"l": [
+"* Muztar kaldığımız anlarda mürâca’at ettiğimiz bir meselimiz vardır: Yer pek, gök yüksek."
+]
+}
+]
+}
+],
+"external": [
+{
+"title": "Mehmed Ali’ye",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=82"
+},
+{
+"title": "Fir’avun İle Yüz Yüze",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=89"
+},
+{
+"title": "Şehidler Âbidesi İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=90"
+},
+{
+"title": "Vahdet",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=91"
+},
+{
+"title": "Gece",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=92"
+},
+{
+"title": "Hicran",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=93"
+},
+{
+"title": "Secde",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=94"
+},
+{
+"title": "Hüsâm Efendi Hoca",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=95"
+},
+{
+"title": "Kıssadan Hisse",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=96"
+},
+{
+"title": "Resmim İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=97"
+},
+{
+"title": "Resmim İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=98"
+},
+{
+"title": "Tebrik",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=99"
+},
+{
+"title": "Tebrik",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=100"
+},
+{
+"title": "Safahat İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=101"
+},
+{
+"title": "Resmim İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=102"
+},
+{
+"title": "Sa’dî’den Tercüme",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=103"
+},
+{
+"title": "Mevlid-i Nebî",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=104"
+},
+{
+"title": "Çocuklara",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=105"
+},
+{
+"title": "Bir Arîza",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=106"
+},
+{
+"title": "Bir Gece",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=107"
+},
+{
+"title": "Ne Eser Ne De Semer",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=108"
+},
+{
+"title": "Derviş Ahmed",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=109"
+},
+{
+"title": "Said Paşa İmâmı",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=110"
+},
+{
+"title": "Resim İçin",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=111"
+},
+{
+"title": "Nefs-i Nefîs",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=112"
+},
+{
+"title": "Yaş Altmış!",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=113"
+},
+{
+"title": "Nevruz’a",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=114"
+},
+{
+"title": "Nerdesin?",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=115"
+},
+{
+"title": "Tek Hakîkat",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=116"
+},
+{
+"title": "Hayat Arkadaşıma",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=117"
+},
+{
+"title": "San’atkâr",
+"url": "https://safahat.diyanet.gov.tr/PoemDetail.aspx?bID=12&pID=118"
+}
+]
+}

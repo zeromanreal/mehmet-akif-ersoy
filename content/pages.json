@@ -1,0 +1,90 @@
+[
+  {
+    "id": "duzyazilar",
+    "title": "Düzyazıları ve çevirileri",
+    "intro": "Âkif yalnız şiir yazmadı. Dergi yazıları ve Arapçadan, Fransızcadan çevirileri de geniş bir yer tutar.",
+    "plan": [
+      "Sırât-ı Müstakîm ve Sebîlürreşâd yazıları",
+      "Kitaplaşmış çevirileri",
+      "Konularına göre dizin"
+    ],
+    "body": []
+  },
+  {
+    "id": "vaazlar",
+    "title": "Vaazları",
+    "intro": "İstanbul'dan Balıkesir'e, Kastamonu'ya uzanan kürsü konuşmaları.",
+    "plan": [
+      "Vaazların yer ve tarih listesi",
+      "Balıkesir ve Kastamonu vaazlarının metinleri",
+      "Dönemin olaylarıyla bağlantıları"
+    ],
+    "body": []
+  },
+  {
+    "id": "mektuplar",
+    "title": "Mektupları",
+    "intro": "Dostlarına ve ailesine yazdığı mektuplar.",
+    "plan": [
+      "Mektupların kime ve ne zaman yazıldığı",
+      "Mısır yıllarından mektuplar",
+      "Kaynak gösterilen alıntılar"
+    ],
+    "body": []
+  },
+  {
+    "id": "fotograflar",
+    "title": "Fotoğraflar",
+    "intro": "Farklı dönemlerinden fotoğraflar.",
+    "plan": [
+      "Portreler",
+      "Dârülfünun ve Meclis yılları",
+      "Mısır yılları",
+      "Her karenin tarihi, kaynağı ve hak bilgisi"
+    ],
+    "body": []
+  },
+  {
+    "id": "ses-video",
+    "title": "Ses ve video",
+    "intro": "Şiir seslendirmeleri, besteler ve belgeseller.",
+    "plan": [
+      "Safahat'tan okumalar",
+      "İstiklâl Marşı'nın besteleri",
+      "Belgesel ve söyleşiler"
+    ],
+    "body": []
+  },
+  {
+    "id": "hakkinda-yazilanlar",
+    "title": "Hakkında yazılanlar",
+    "intro": "Âkif üzerine kitaplar, makaleler ve anılar.",
+    "plan": [
+      "Temel biyografiler",
+      "Akademik makaleler",
+      "Onu tanıyanların anıları"
+    ],
+    "body": []
+  },
+  {
+    "id": "etkinlikler",
+    "title": "Haberler ve etkinlikler",
+    "intro": "Anma günleri, sergiler ve yayın haberleri.",
+    "plan": [
+      "12 Mart ve 20–27 Aralık anma programları",
+      "Sergi ve söyleşi duyuruları"
+    ],
+    "body": []
+  },
+  {
+    "id": "iletisim",
+    "title": "İletişim",
+    "intro": "Katkı, düzeltme ve önerileriniz için.",
+    "plan": [
+      "İletişim bilgisi",
+      "Hata bildirme yolu",
+      "Siteyi hazırlayanlar"
+    ],
+    "body": []
+  }
+]

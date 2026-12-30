@@ -1,0 +1,121 @@
+{
+  "safahat": {
+    "sources": [
+      "tdv-akif",
+      "tdv-safahat",
+      "tbmm-akif",
+      "turkedebiyati"
+    ],
+    "total_poems": 108,
+    "total_lines": 11240,
+    "books": [
+      {
+        "no": 1,
+        "title": "Safahat",
+        "year": 1911,
+        "year_as_printed": "1329",
+        "poems": 44,
+        "lines": 3084,
+        "summary": "Toplumsal konuların ağır bastığı ilk ve en hacimli kitap."
+      },
+      {
+        "no": 2,
+        "title": "Süleymaniye Kürsüsünde",
+        "year": 1912,
+        "year_as_printed": "1330",
+        "poems": 1,
+        "lines": 1002,
+        "summary": "Süleymaniye'de konuşan bir vaizin ağzından İslam dünyasının durumu."
+      },
+      {
+        "no": 3,
+        "title": "Hakkın Sesleri",
+        "year": 1913,
+        "year_as_printed": "1331",
+        "poems": 10,
+        "lines": 482,
+        "summary": "Balkan Savaşı yıllarının acıları."
+      },
+      {
+        "no": 4,
+        "title": "Fatih Kürsüsünde",
+        "year": 1914,
+        "year_as_printed": "1332",
+        "poems": 1,
+        "lines": 1692,
+        "summary": "Fatih yolunda başlayan sohbet ve kürsüden toplumsal eleştiri."
+      },
+      {
+        "no": 5,
+        "title": "Hatıralar",
+        "year": 1917,
+        "year_as_printed": "1335",
+        "poems": 10,
+        "lines": 1314,
+        "summary": "Yolculuk şiirleri; “Necid Çöllerinden Medine'ye” bu kitaptadır."
+      },
+      {
+        "no": 6,
+        "title": "Âsım",
+        "year": 1924,
+        "year_as_printed": "1342",
+        "poems": 1,
+        "lines": 2292,
+        "summary": "Karşılıklı konuşma biçiminde tek bir uzun şiir."
+      },
+      {
+        "no": 7,
+        "title": "Gölgeler",
+        "year": 1933,
+        "year_as_printed": "1352",
+        "poems": 41,
+        "lines": 1374,
+        "summary": "Kahire'de basılan son kitap."
+      }
+    ]
+  },
+  "prose_and_translations": {
+    "sources": [
+      "tdv-akif"
+    ],
+    "note": "Yıllar kaynaktaki eski takvimle verilmiştir; miladi karşılıkları henüz doğrulanmadı.",
+    "items": [
+      {
+        "title": "Müslüman Kadını",
+        "year_as_printed": "1325",
+        "kind": "çeviri",
+        "author": "Ferid Vecdi"
+      },
+      {
+        "title": "Mevâiz-i Dîniyye (birinci kısım)",
+        "year_as_printed": "1328",
+        "kind": "vaaz"
+      },
+      {
+        "title": "Hanotaux'nun Hücumuna Karşı Muhammed Abduh'un Müdafaası",
+        "year_as_printed": "1331",
+        "kind": "çeviri",
+        "author": "Muhammed Abduh",
+        "check": "Tam başlık doğrulanacak"
+      },
+      {
+        "title": "İslâmlaşmak",
+        "year_as_printed": "1337",
+        "kind": "çeviri",
+        "author": "Said Halim Paşa"
+      },
+      {
+        "title": "İçkinin Hayât-ı Beşerde Açtığı Rahneler",
+        "year_as_printed": "1339",
+        "kind": "çeviri",
+        "author": "Abdülaziz Çâvîş"
+      },
+      {
+        "title": "Anglikan Kilisesine Cevap",
+        "year_as_printed": "1339/1341",
+        "kind": "çeviri",
+        "author": "Abdülaziz Çâvîş"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "date": "1873-12",
+    "title": "Doğum",
+    "place": "İstanbul",
+    "text": "Fatih'in Sarıgüzel semtinde doğdu. Babası, Fatih Medresesi müderrislerinden İpekli Mehmet Tahir Efendi; annesi, kökleri Buhara'ya uzanan bir aileden Emine Şerife Hanım'dır.",
+    "sources": [
+      "tdv-akif",
+      "meb"
+    ],
+    "media": [],
+    "period": "cocukluk"
+  },
+  {
+    "date": "1889",
+    "title": "Baytar Mektebi",
+    "place": "İstanbul",
+    "text": "Mülkiye Baytar Mektebi'ne girdi. Aynı yıl Fatih'teki büyük yangın ailesinin evini de yok etti.",
+    "sources": [
+      "tdv-akif"
+    ],
+    "media": [],
+    "period": "egitim"
+  },
+  {
+    "date": "1893",
+    "title": "Birincilikle mezuniyet",
+    "place": "İstanbul",
+    "text": "Baytar Mektebi'ni birincilikle bitirdi ve Ziraat Nezareti'nin baytarlık hizmetine girdi. Görevi onu Edirne, Rumeli ve Anadolu'ya götürdü.",
+    "sources": [
+      "tdv-akif"
+    ],
+    "media": [],
+    "period": "egitim"
+  },
+  {
+    "date": "1898-09-01",
+    "title": "Evlilik",
+    "place": "İstanbul",
+    "text": "Tophane-i Âmire veznedarı Mehmet Emin Bey'in kızı İsmet Hanım'la evlendi.",
+    "sources": [
+      "turkgun",
+      "ntv"
+    ],
+    "media": [],
+    "period": "aile"
+  },
+  {
+    "date": "1908-08-27",
+    "title": "Sırât-ı Müstakîm",
+    "place": "İstanbul",
+    "text": "İlk sayısı çıkan derginin başyazarı oldu. Birinci Safahat'ı oluşturan şiirler 1908–1910 arasında burada yayımlandı.",
+    "sources": [
+      "tdv-akif",
+      "tbmm-akif",
+      "tdv-safahat"
+    ],
+    "media": [
+      "eserleri"
+    ],
+    "period": "yayin"
+  },
+  {
+    "date": "1908-11-11",
+    "title": "Dârülfünun",
+    "place": "İstanbul",
+    "text": "Dârülfünun'da edebiyat dersleri vermeye başladı; 1913'e kadar sürdürdü.",
+    "sources": [
+      "tbmm-akif",
+      "meb"
+    ],
+    "media": [
+      "darulfunun-1911",
+      "darulfunun-1912"
+    ],
+    "period": "yayin"
+  },
+  {
+    "date": "1911",
+    "title": "Safahat'ın ilk kitabı",
+    "place": "İstanbul",
+    "text": "Bütün külliyata adını verecek ilk kitap yayımlandı.",
+    "sources": [
+      "tdv-safahat",
+      "tbmm-akif"
+    ],
+    "media": [
+      "eserleri"
+    ],
+    "period": "yayin"
+  },
+  {
+    "date": "1912-03-08",
+    "title": "Sebîlürreşâd",
+    "place": "İstanbul",
+    "text": "Dergi, Sebîlürreşâd adıyla yayımını sürdürdü.",
+    "sources": [
+      "tbmm-akif"
+    ],
+    "media": [],
+    "period": "yayin"
+  },
+  {
+    "date": "1914",
+    "title": "Mısır, Medine ve Berlin",
+    "place": "Kahire – Medine – Berlin",
+    "text": "Yılın başında Mısır ve Medine'yi gezdi. Yıl sonunda Müslüman savaş esirlerinin tutulduğu kamplar için Berlin'e gönderildi; “Berlin Hatıraları” bu yolculuktan doğdu.",
+    "sources": [
+      "tdv-akif",
+      "kahraman"
+    ],
+    "media": [
+      "misir"
+    ],
+    "period": "yolculuk"
+  },
+  {
+    "date": "1915-05",
+    "title": "Necid yolculuğu",
+    "place": "Necid",
+    "text": "Mayıs–Ekim arasında resmî görevle Necid'e gitti.",
+    "sources": [
+      "tdv-akif",
+      "kahraman"
+    ],
+    "media": [],
+    "period": "yolculuk"
+  },
+  {
+    "date": "1920-01-23",
+    "title": "Balıkesir vaazı",
+    "place": "Balıkesir",
+    "text": "Zağanos Paşa Camii'nde cuma namazının ardından Millî Mücadele'ye destek çağrısı yaptı.",
+    "sources": [
+      "kirmit",
+      "vaazlar"
+    ],
+    "media": [
+      "balikesir-vaazi"
+    ],
+    "period": "mucadele"
+  },
+  {
+    "date": "1920-04-24",
+    "title": "Ankara'ya varış",
+    "place": "Ankara",
+    "text": "10 Nisan'da gizlice ayrıldığı İstanbul'dan oğlu Emin'le birlikte Ankara'ya ulaştı.",
+    "sources": [
+      "tdv-akif",
+      "atam"
+    ],
+    "media": [],
+    "period": "mucadele"
+  },
+  {
+    "date": "1920-06-05",
+    "title": "Burdur mebusluğu",
+    "place": "Ankara",
+    "text": "Birinci Büyük Millet Meclisi'ne Burdur mebusu olarak katıldı.",
+    "sources": [
+      "tdv-akif"
+    ],
+    "media": [
+      "marsi-odasi"
+    ],
+    "period": "mucadele"
+  },
+  {
+    "date": "1920-11",
+    "title": "Nasrullah Camii vaazı",
+    "place": "Kastamonu",
+    "text": "Sevr Antlaşması'na karşı direniş çağrısı yaptığı vaaz Sebîlürreşâd'da basıldı ve cepheye dağıtıldı.",
+    "sources": [
+      "tdv-akif",
+      "vaazlar"
+    ],
+    "media": [
+      "kastamonu-vaazi",
+      "nasrullah",
+      "nasrullah-kursu"
+    ],
+    "period": "mucadele"
+  },
+  {
+    "date": "1921-02-17",
+    "title": "İstiklâl Marşı yayımlandı",
+    "place": "Ankara",
+    "text": "“Kahraman Ordumuza” ithaf edilen şiir Sebîlürreşâd ve Hâkimiyet-i Milliye'de çıktı.",
+    "sources": [
+      "tdv-mars"
+    ],
+    "media": [
+      "sebilurresad-1921",
+      "aciksoz-1921"
+    ],
+    "period": "mucadele"
+  },
+  {
+    "date": "1921-03-12",
+    "title": "Millî marş olarak kabul",
+    "place": "Ankara",
+    "text": "Meclis şiiri millî marş olarak kabul etti. Âkif para ödülünü Dârü'l-mesâî adlı hayır kurumuna bıraktı.",
+    "sources": [
+      "tdv-mars",
+      "tdv-akif"
+    ],
+    "media": [
+      "tutanak",
+      "ceride"
+    ],
+    "period": "mucadele"
+  },
+  {
+    "date": "1923-10",
+    "title": "Mısır'a gidiş",
+    "place": "Kahire",
+    "text": "Abbas Halim Paşa'nın davetiyle Mısır'a gitti; 1925 sonunda oraya yerleşti.",
+    "sources": [
+      "tdv-akif"
+    ],
+    "media": [
+      "misir"
+    ],
+    "period": "misir"
+  },
+  {
+    "date": "1925",
+    "title": "Kur'an meali",
+    "place": "Kahire",
+    "text": "Diyanet'le Kur'an meali için anlaştı. Çalışmasının Türkçe ibadette kullanılmasından kaygılanınca sözleşmeyi feshetti.",
+    "sources": [
+      "tdv-akif",
+      "eskin"
+    ],
+    "media": [],
+    "period": "misir"
+  },
+  {
+    "date": "1929",
+    "title": "Kahire'de öğretmenlik",
+    "place": "Kahire",
+    "text": "1936'ya kadar Mısır Üniversitesi'nde Türk dili ve edebiyatı okuttu.",
+    "sources": [
+      "tdv-akif",
+      "tbmm-akif"
+    ],
+    "media": [],
+    "period": "misir"
+  },
+  {
+    "date": "1933",
+    "title": "Gölgeler",
+    "place": "Kahire",
+    "text": "Safahat'ın yedinci ve son kitabı Kahire'de basıldı.",
+    "sources": [
+      "tdv-akif",
+      "tbmm-akif"
+    ],
+    "media": [],
+    "period": "misir"
+  },
+  {
+    "date": "1936-06-17",
+    "title": "İstanbul'a dönüş",
+    "place": "İstanbul",
+    "text": "Tedavi için yurda döndü ve Beyoğlu'ndaki Mısır Apartmanı'nda kaldı.",
+    "sources": [
+      "tdv-akif",
+      "ktb-ev"
+    ],
+    "media": [
+      "misir-apartmani"
+    ],
+    "period": "son"
+  },
+  {
+    "date": "1936-12-27",
+    "title": "Vefat",
+    "place": "İstanbul",
+    "text": "Mısır Apartmanı'nda hayatını kaybetti. Kabri Edirnekapı Şehitliği'ndedir.",
+    "sources": [
+      "tdv-akif",
+      "ktb-ev"
+    ],
+    "media": [
+      "cenaze",
+      "vefat-haberi",
+      "kabir"
+    ],
+    "period": "son"
+  }
+]

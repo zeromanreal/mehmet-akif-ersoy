@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tdv-akif",
+    "title": "M. Orhan Okay, M. Ertuğrul Düzdağ, \"Mehmed Âkif Ersoy\", TDV İslâm Ansiklopedisi (2003)",
+    "url": "https://islamansiklopedisi.org.tr/mehmed-akif-ersoy",
+    "type": "ansiklopedi"
+  },
+  {
+    "id": "tdv-mars",
+    "title": "M. Orhan Okay, \"İstiklâl Marşı\", TDV İslâm Ansiklopedisi",
+    "url": "https://islamansiklopedisi.org.tr/istiklal-marsi",
+    "type": "ansiklopedi"
+  },
+  {
+    "id": "tdv-safahat",
+    "title": "\"Safahat\", TDV İslâm Ansiklopedisi",
+    "url": "https://islamansiklopedisi.org.tr/safahat",
+    "type": "ansiklopedi"
+  },
+  {
+    "id": "tbmm-akif",
+    "title": "TBMM Yayınları, Mehmet Akif Ersoy kitabı (PDF)",
+    "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/c5277907-5874-4840-896e-fb46609e142a.pdf",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "tbmm-mektup",
+    "title": "TBMM Yayınları, Mehmet Akif'in mektupları (PDF)",
+    "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/dd40c039-8b6b-448e-b276-54a5ea002e16.pdf",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "meb",
+    "title": "Millî Eğitim Bakanlığı, İstiklal Marşı ve Mehmet Akif Ersoy sayfaları",
+    "url": "https://www.meb.gov.tr/istiklalmarsi/MehmetAkifErsoy/Hayati/Cocuklulugu",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "ktb-ev",
+    "title": "İstanbul İl Kültür ve Turizm Müdürlüğü, Mehmet Akif Ersoy Hatıra Evi",
+    "url": "https://istanbul.ktb.gov.tr/EN-307576/mehmet-akif-ersoy-hatira-evi.html",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "kahraman",
+    "title": "Âlim Kahraman, \"Mehmet Âkif Altmış Üç Yıllık Bir Ömür\", DEA Özel Sayı (2021)",
+    "url": "https://dergipark.org.tr/en/download/article-file/2160337",
+    "type": "akademik"
+  },
+  {
+    "id": "kirmit",
+    "title": "Ö. F. Kırmıt, \"Mehmet Akif Ersoy ve Milli Mücadele: Balıkesir Zağanos Paşa Cami Vaazı\", Anemon (2022)",
+    "url": "https://dergipark.org.tr/en/download/article-file/2473514",
+    "type": "akademik"
+  },
+  {
+    "id": "vaazlar",
+    "title": "Dokuz vaazın yer ve tarih listesi, DergiPark makalesi",
+    "url": "https://dergipark.org.tr/en/download/article-file/220941",
+    "type": "akademik"
+  },
+  {
+    "id": "atam",
+    "title": "Atatürk Araştırma Merkezi Dergisi, Mehmet Akif'in Millî Mücadele yılları",
+    "url": "https://atamdergi.gov.tr/tam-metin-pdf/14/tur",
+    "type": "akademik"
+  },
+  {
+    "id": "beste",
+    "title": "İstiklâl Marşı'nın bestelenme süreci, DergiPark makalesi",
+    "url": "https://dergipark.org.tr/tr/download/article-file/5142279",
+    "type": "akademik"
+  },
+  {
+    "id": "musabaka",
+    "title": "İstiklal Marşı müsabakası, DergiPark makalesi",
+    "url": "https://dergipark.org.tr/en/download/article-file/3173436",
+    "type": "akademik"
+  },
+  {
+    "id": "eskin",
+    "title": "Şerif Eskin, Kur'an Meali (Mahya, 2012) üzerine değerlendirme",
+    "url": "https://dergipark.org.tr/en/download/article-file/73005",
+    "type": "akademik"
+  },
+  {
+    "id": "kurtoglu",
+    "title": "Mehmet Kurtoğlu, \"Mehmet Âkif Ersoy Kültür Evi\", Vakıflar Dergisi 44 (2015)",
+    "url": "https://dergipark.org.tr/en/download/article-file/203025",
+    "type": "akademik"
+  },
+  {
+    "id": "emanetler",
+    "title": "E. İhsanoğlu, F. M. Şen, Âkif'ten Emanetler, YKY (2024)",
+    "url": "https://www.yapikrediyayinlari.com.tr/dosyalar/2024/08/Akiften-Emanetler.pdf",
+    "type": "kitap"
+  },
+  {
+    "id": "turkedebiyati",
+    "title": "Safahat baskı, şiir ve mısra sayıları",
+    "url": "https://www.turkedebiyati.org/?p=39131",
+    "type": "ikincil"
+  },
+  {
+    "id": "turkgun",
+    "title": "Mehmet Akif Ersoy'un Evliliği ve Ailesi (yazı dizisi)",
+    "url": "https://www.turkgun.com/kose-yazisi/114032/omru-hep-memleket-meseleleriyle-gecti",
+    "type": "ikincil"
+  },
+  {
+    "id": "ntv",
+    "title": "NTV, Mehmet Akif Ersoy biyografisi",
+    "url": "https://www.ntv.com.tr/sanat/turk-milletinin-bagimsizlik-mucadelesinin-simgesi-mehmet-akif-ersoy,4TGQrbyLVk-g_CnDBkiCdg",
+    "type": "ikincil"
+  },
+  {
+    "id": "commons",
+    "title": "Wikimedia Commons, Mehmet Âkif Ersoy kategorisi (belge künyeleri)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Mehmet_Âkif_Ersoy",
+    "type": "görsel arşivi"
+  }
+]

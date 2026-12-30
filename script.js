@@ -40,6 +40,7 @@
     const d = b.dataset;
     $("#k-ad").textContent = d.t; $("#k-metin").textContent = d.s;
     $("#k-yil").textContent = d.y; $("#k-siir").textContent = d.p; $("#k-misra").textContent = d.l;
+    $("#k-oku").href = d.h;
   }));
 
   // Harita
@@ -55,22 +56,4 @@
   duraklar.forEach((b) => b.addEventListener("click", () => git(b)));
   git(duraklar[0]);
 
-  // Büyütme
-  const pencere = $("#buyut");
-  $$("[data-zoom]").forEach((a) => {
-    const img = $("img", a);
-    const yok = () => { a.closest(".fig").classList.add("yok"); a.textContent = "Görsel yüklenemedi. Wikimedia Commons'ta aç"; };
-    if (img.complete && img.naturalWidth === 0 && img.currentSrc) yok(); else img.addEventListener("error", yok);
-    a.addEventListener("click", (ev) => {
-      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || !pencere.showModal || a.closest(".yok")) return;
-      ev.preventDefault();
-      const b = $("img", pencere);
-      b.src = a.dataset.zoom; b.alt = img.alt;
-      $("span", pencere).textContent = `${img.alt}.`;
-      $("a", pencere).href = a.href;
-      pencere.showModal();
-    });
-  });
-  $(".kapat").addEventListener("click", () => pencere.close());
-  pencere.addEventListener("click", (ev) => { if (ev.target === pencere) pencere.close(); });
 })();

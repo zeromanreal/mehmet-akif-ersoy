@@ -18,6 +18,12 @@
     "type": "ansiklopedi"
   },
   {
+    "id": "diyanet-safahat",
+    "title": "Dijital Safahat, Diyanet İşleri Başkanlığı",
+    "url": "https://safahat.diyanet.gov.tr/",
+    "type": "resmî yayın"
+  },
+  {
     "id": "tbmm-akif",
     "title": "TBMM Yayınları, Mehmet Akif Ersoy kitabı (PDF)",
     "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/c5277907-5874-4840-896e-fb46609e142a.pdf",

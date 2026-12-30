@@ -29,14 +29,14 @@ Bu dosya `tools/build_catalog.py` ile üretilir; değişiklikler JSON dosyaları
 | [Osman Zeki Üngör'ün bestesi](https://commons.wikimedia.org/wiki/File:Zeki_Bey'in_%C4%B0stikl%C3%A2l_Mar%C5%9F%C4%B1_bestesi.pdf) | Beste karşılaştırması | 1921 | 975x1443 | Osman Zeki Üngör | Public domain | uygun |
 | [Çağatay bestesinin plak kaydı](https://commons.wikimedia.org/wiki/File:Ali_Rifat_Istiklal_Marche.ogg) | Beste dinleme | tarihsiz | ses, 2 dk 54 sn | Ali Rıfat Çağatay (Polydor 43088) | Public domain | kontrol: Kaydın (yalnız bestenin değil) hak durumu doğrulanmalı. |
 | [İstiklal Marşı, enstrümantal](https://commons.wikimedia.org/wiki/File:Istikl%C3%A2l_Marsi_instrumetal.ogg) | Beste dinleme | 2000 dolayları | ses, 1 dk 16 sn | ABD Deniz Kuvvetleri Bandosu | Public domain | uygun |
-| [I. Meclis binası, İstiklal Marşı odası](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_(I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1),_2023_132.jpg) | Marş bölümü arka planı | 2023 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Birinci Meclis binası, bugünkü Kurtuluş Savaşı Müzesi](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi.jpg) | Ziyaret bölümü | 2015-07-12 | 3648x2736 | Hajo-Muc | CC BY-SA 4.0 | uygun |
 | [Nasrullah Camii, Kastamonu](https://commons.wikimedia.org/wiki/File:030_Kastamonu_Nasrullah_Complex.jpg) | Harita: Kastamonu | tarihsiz | 3008x2000 | Dosseman | CC BY-SA 4.0 | uygun |
 | [Nasrullah Camii'ndeki kürsü](https://commons.wikimedia.org/wiki/File:MehmetakifersoyNasrullahkad%C4%B1cami.JPG) | Millî Mücadele bölümü | 2012-04-21 | 1080x1920 | MEOGLOBAL | Public domain | uygun |
 | [Mehmet Akif Ersoy Müze Evi, Ankara](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_m%C3%BCze_evi.JPG) | Harita: Ankara | tarihsiz | 1200x800 | Nosferatü | Public domain | uygun |
 | [Mısır Apartmanı, İstiklal Caddesi](https://commons.wikimedia.org/wiki/File:Taksim_M%C4%B1s%C4%B1r_apartman%C4%B1.jpg) | Harita: Beyoğlu | tarihsiz | 3072x4080 | Elif rukiye ensaroğlu | CC0 | uygun |
 | [Cenaze töreni, 28 Aralık 1936](https://commons.wikimedia.org/wiki/File:Funeral_of_Mehmet_Akif_Ersoy.jpg) | Vefat bölümü | 1936-12-28 | 550x391 | Bilinmiyor | Public domain | uygun: Düşük çözünürlük. |
 | [Cumhuriyet, 28 Aralık 1936](https://commons.wikimedia.org/wiki/File:Mehmed_Akif_Vefat_Haberi.jpg) | Vefat bölümü | 1936-12-28 | 800x900 | Cumhuriyet Gazetesi | Public domain | uygun |
-| [Mehmet Âkif Ersoy'un kabri](https://commons.wikimedia.org/wiki/File:Grave_of_Mehmet_%C3%82kif_Ersoy_(2023-10-20)_01.jpg) | Harita: Edirnekapı | 2023-10-20 | 5152x3864 | Vyacheslav Kirillin | CC BY-SA 4.0 | uygun |
+| [Mehmet Âkif Ersoy'un kabri](https://commons.wikimedia.org/wiki/File:Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_04.jpg) | Ziyaret bölümü | 2023-10-20 | 3864x5152 | Vyacheslav Kirillin | CC BY-SA 4.0 | uygun |
 
 ## Zaman çizelgesi
 

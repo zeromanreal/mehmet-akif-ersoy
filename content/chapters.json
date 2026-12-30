@@ -1,0 +1,79 @@
+[
+  {
+    "id": "egitim",
+    "title": "Fatih'te başlayan hayat",
+    "years": "1873–1898",
+    "text": [
+      "Mehmet Âkif, İstanbul'un Fatih semtinde, medrese hocası bir babanın evinde büyüdü. Arapçayı ve din ilimlerini babası Tahir Efendi'den öğrendi.",
+      "Babasını kaybettikten sonra Baytar Mektebi'ne yazıldı. Veteriner hekim olarak Edirne'den Rumeli'ye, Anadolu'dan Şam'a uzanan görevleri, şiirine girecek hayatları yakından görmesini sağladı."
+    ],
+    "sources": [
+      "tdv-akif"
+    ]
+  },
+  {
+    "id": "yayin",
+    "title": "Dergi, kürsü ve ilk Safahat",
+    "years": "1908–1912",
+    "text": [
+      "İkinci Meşrutiyet'in ilanından haftalar sonra Sırât-ı Müstakîm çıkmaya başladı. Âkif başyazarıydı; şiirleri önce bu sayfalarda okundu, sonra kitaplaştı.",
+      "Aynı yıl Dârülfünun'da edebiyat dersleri vermeye başladı. Dergi 1912'de Sebîlürreşâd adını aldı ve onun asıl kürsüsü olarak kaldı."
+    ],
+    "sources": [
+      "tdv-akif",
+      "tbmm-akif",
+      "tdv-safahat"
+    ]
+  },
+  {
+    "id": "yolculuk",
+    "title": "Savaş yıllarında yollar",
+    "years": "1914–1915",
+    "text": [
+      "Birinci Dünya Savaşı'nın hemen öncesinde ve ilk yıllarında Âkif iki yıl içinde Mısır'ı, Medine'yi, Berlin'i ve Necid'i gördü.",
+      "Bu yolculuklar şiire dönüştü: “El-Uksur'da”, “Berlin Hatıraları” ve “Necid Çöllerinden Medine'ye”."
+    ],
+    "sources": [
+      "tdv-akif",
+      "kahraman"
+    ]
+  },
+  {
+    "id": "mucadele",
+    "title": "Millî Mücadele",
+    "years": "1920–1921",
+    "text": [
+      "İşgal altındaki İstanbul'dan önce Balıkesir'e, sonra gizlice Ankara'ya gitti. Şehir şehir dolaşıp halka ve askerlere konuştu.",
+      "Kastamonu'daki vaazı basılıp cepheye dağıtıldı. Birkaç ay sonra yazdığı şiir, Meclis'te millî marş olarak kabul edildi."
+    ],
+    "sources": [
+      "tdv-akif",
+      "kirmit"
+    ]
+  },
+  {
+    "id": "misir",
+    "title": "Mısır yılları",
+    "years": "1923–1936",
+    "text": [
+      "Abbas Halim Paşa'nın davetiyle gittiği Mısır'da on yıldan uzun yaşadı ve üniversitede Türk dili ve edebiyatı okuttu.",
+      "Kur'an mealine burada çalıştı. Safahat'ın son kitabı Gölgeler de Kahire'de basıldı."
+    ],
+    "sources": [
+      "tdv-akif",
+      "tbmm-akif"
+    ]
+  },
+  {
+    "id": "son",
+    "title": "Dönüş ve veda",
+    "years": "1936",
+    "text": [
+      "Hasta olarak döndüğü İstanbul'da altı ay yaşadı. Son günlerini geçirdiği Mısır Apartmanı'ndaki daire bugün hatıra evi."
+    ],
+    "sources": [
+      "tdv-akif",
+      "ktb-ev"
+    ]
+  }
+]

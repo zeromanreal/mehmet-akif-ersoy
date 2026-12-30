@@ -19,7 +19,7 @@ python3 tools/build_site.py      # index.html'i yazar
 
 ## Portre eklemek
 
-Hakları açık bir portreyi `assets/portre.jpg` (veya `.png`, `.webp`) olarak kaydedip `build_site.py` komutunu çalıştırın. Açılış ekranına kendiliğinden yerleşir.
+Hakları açık bir portreyi tam olarak `assets/portre.jpg` adıyla yükleyin. Açılış ekranında kendiliğinden görünür; başka bir işlem gerekmez. Dosya yoksa sayfa portresiz düzeni kullanır.
 
 ## Haklar
 

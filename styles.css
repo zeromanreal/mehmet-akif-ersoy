@@ -27,38 +27,22 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .atla{position:absolute;left:-99rem;z-index:9;background:var(--ak);padding:.6rem 1rem}
 .atla:focus{left:1rem;top:1rem}
 
-/* Açılış: geceden şafağa dört dize */
-.acilis{background:var(--gece);color:var(--ak);min-height:100svh;display:flex;flex-direction:column}
-.menu{display:flex;flex-wrap:wrap;gap:.3rem 1.8rem;padding:1.3rem var(--kenar);font:500 1rem/1.5 var(--sans)}
+/* Açılış: ad, portre, iki kıta */
+.acilis{--p:clamp(17rem,27vw,36rem);background:var(--gece);color:var(--ak);min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) var(--p);grid-template-rows:auto 1fr auto;column-gap:4vw;padding-right:var(--kenar)}
+.menu{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.3rem 1.8rem;padding:1.3rem 0 1.3rem var(--kenar);font:500 1rem/1.5 var(--sans)}
 .menu a{text-decoration:none;padding:.25rem 0}
 .menu a:hover{text-decoration:underline}
-.ad{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(17rem,24rem);gap:1.5rem 4rem;align-items:end;padding:1.5rem var(--kenar) 2.2rem}
-h1{font-size:clamp(3.4rem,9.6vw,9.5rem);line-height:.86;font-weight:600;letter-spacing:-.035em;margin-left:-.04em}
-.tanit p{font-size:1.15rem;line-height:1.5}
-.cal{display:inline-flex;align-items:center;gap:.8rem;margin-top:1.1rem;background:var(--safak);color:var(--gece);font:600 1.05rem/1 var(--sans);padding:.95rem 1.3rem}
-.cal[hidden]{display:none}
-.cal:hover{background:var(--ak)}
-.cal:focus-visible{outline-color:var(--ak)}
-.im{width:0;height:0;border:.45rem solid transparent;border-left:.75rem solid;border-right:0}
-.calyor .im{width:.75rem;height:.8rem;border:0;background:currentColor}
-.portreli .ad{grid-template-columns:minmax(0,1fr) minmax(15rem,20rem) clamp(10rem,18vw,17rem)}
-.portre{width:100%;margin-bottom:-2.2rem}
-
-.kita{--u:calc((100vw - 2*var(--kenar))/23.3)}
-.misra{position:relative;padding:clamp(.7rem,1.9svh,1.5rem) var(--kenar) clamp(.6rem,1.6svh,1.2rem)}
-.m1{background:var(--alaca)}.m2{background:#7c2a2b}.m3{background:var(--al)}.m4{background:var(--safak);color:var(--gece)}
-.olcu,.yarim,.ayak{display:flex}
-.h{display:block;flex:none;width:var(--u)}
-.uzun{width:calc(var(--u)*2)}
-.h i{display:block;height:clamp(6px,.62vw,11px);background:currentColor;opacity:.38;width:calc(100% - var(--u)*.22)}
-.kisa i{width:clamp(6px,.62vw,11px);border-radius:50%}
-.h b{display:block;font-weight:500;font-size:clamp(1.05rem,2.02vw,2.4rem);line-height:1.25;margin-top:.12em;white-space:nowrap}
-.h s{text-decoration:none;opacity:.5;margin-left:.04em}
-.h.vur i{opacity:1;transform:scaleY(2.1)}
-.h.vur.kisa i{transform:scale(1.9)}
-.h.oldu i{opacity:1}
-.vezin{padding:1.6rem var(--kenar);background:var(--ak)}
-.vezin p{font-size:1.08rem;max-width:66rem}
+.ad{grid-area:2/1;align-self:end;padding:1rem 0 2.6rem var(--kenar)}
+h1{font-size:clamp(3.4rem,8.6vw,9rem);line-height:.88;font-weight:600;letter-spacing:-.035em;margin-left:-.04em}
+.ad p{font-size:1.25rem;line-height:1.5;max-width:34em;margin-top:1.8rem}
+.portre{grid-area:2/2/4/3;z-index:1;align-self:end;width:100%;height:100%;max-height:calc(var(--p)*1.42);object-fit:cover;object-position:50% 20%}
+.kitalar{grid-row:3;grid-column:1/-1;margin-right:calc(var(--kenar)*-1);background:var(--al);padding:2.4rem calc(var(--p) + var(--kenar) + 4vw) 2.6rem var(--kenar);display:grid;gap:1.5rem 2.4vw}
+.kitalar p{font-size:1.2rem;line-height:1.5;font-weight:500;white-space:nowrap}
+.kitalar span{display:block}
+.portresiz{grid-template-columns:minmax(0,1fr)}
+.portresiz .kitalar{padding-right:var(--kenar)}
+@media(min-width:1400px){.kitalar{grid-template-columns:auto auto;justify-content:start}.kitalar p{font-size:1.22vw}}
+@media(min-width:900px){.portresiz .kitalar{grid-template-columns:auto auto;justify-content:start}.portresiz .kitalar p{font-size:1.8vw}}
 
 /* Hayat */
 .hayat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 5vw;padding:7rem var(--kenar) 5rem}
@@ -190,12 +174,14 @@ dialog img{max-height:78vh;width:auto;margin:.8rem auto}
   body{font-size:1.12rem}
   .menu{gap:.1rem 1.2rem;padding-top:1rem}
   .menu a{padding:.45rem 0}
-  .ad,.portreli .ad{grid-template-columns:1fr;gap:1.4rem}
-  .portre{max-width:14rem;margin:0}
+  .acilis{display:block;padding-right:0;min-height:0}
+  .menu{padding-right:var(--kenar)}
+  .ad{padding-right:var(--kenar);padding-bottom:1.8rem}
+  .ad p{margin-top:1.2rem;font-size:1.15rem}
+  .portre{display:block;height:auto;max-height:none;aspect-ratio:4/5;padding:0}
+  .kitalar,.portresiz .kitalar{margin-right:0;padding:1.8rem var(--kenar) 2rem}
+  .kitalar p{font-size:min(1.35rem,calc((100vw - 2*var(--kenar))/23.6))}
   h1{font-size:clamp(3.4rem,17vw,6.5rem)}
-  .kita{--u:calc((100vw - 2*var(--kenar))/13.2)}
-  .olcu{flex-direction:column;gap:.35rem}
-  .h b{font-size:clamp(.8rem,3.75vw,2rem);letter-spacing:-.01em}
   .hayat{display:block;padding-top:4rem}
   .yan{height:auto;display:grid;grid-template-columns:1fr auto;align-items:baseline;background:var(--sis);z-index:2;margin:0 calc(var(--kenar)*-1) 2.5rem;padding:.6rem var(--kenar);border-bottom:2px solid}
   .yan h2{font-size:1.7rem}

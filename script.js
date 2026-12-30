@@ -2,55 +2,6 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  // Ritim: uzun hece iki, kısa hece bir birim
-  const heceler = $$("#kita .h");
-  const cal = $("#cal");
-  const BIRIM = 210;
-  let saat = 0, ses = null, sira = 0;
-
-  const vurus = (uzun) => {
-    if (!ses) return;
-    const t = ses.currentTime, o = ses.createOscillator(), g = ses.createGain();
-    o.type = uzun ? "sine" : "triangle";
-    o.frequency.setValueAtTime(uzun ? 150 : 420, t);
-    o.frequency.exponentialRampToValueAtTime(uzun ? 62 : 300, t + 0.14);
-    g.gain.setValueAtTime(uzun ? 0.7 : 0.22, t);
-    g.gain.exponentialRampToValueAtTime(0.001, t + (uzun ? 0.36 : 0.1));
-    o.connect(g).connect(ses.destination);
-    o.start(t);
-    o.stop(t + 0.4);
-  };
-  const temizle = () => heceler.forEach((h) => h.classList.remove("vur", "oldu"));
-  const dur = () => {
-    clearTimeout(saat);
-    saat = 0;
-    heceler.forEach((h) => h.classList.remove("vur"));
-    cal.classList.remove("calyor");
-    $(".yazi", cal).textContent = "Ritmi dinle";
-  };
-  const adim = () => {
-    heceler[sira - 1]?.classList.remove("vur");
-    const h = heceler[sira];
-    if (!h) return dur();
-    const uzun = h.classList.contains("uzun");
-    h.classList.add("vur", "oldu");
-    vurus(uzun);
-    const satirSonu = h.closest(".misra") !== heceler[sira + 1]?.closest(".misra");
-    sira += 1;
-    saat = setTimeout(adim, BIRIM * (uzun ? 2 : 1) + (satirSonu ? BIRIM * 2 : 0));
-  };
-  cal.hidden = false;
-  cal.addEventListener("click", () => {
-    if (saat) return dur();
-    const Ses = window.AudioContext || window.webkitAudioContext;
-    if (Ses) { ses ??= new Ses(); ses.resume(); }
-    temizle();
-    sira = 0;
-    cal.classList.add("calyor");
-    $(".yazi", cal).textContent = "Durdur";
-    adim();
-  });
-
   // Hayat: yıl ve bölüm kaydırmayı izler
   const yil = $("#yil"), olaylar = $$(".bolum, .olaylar li"), baglar = $$(".bolumler a");
   let bekle = false;

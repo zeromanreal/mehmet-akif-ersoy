@@ -1,0 +1,159 @@
+[
+  {
+    "place": "İstanbul",
+    "lon": 28.95,
+    "lat": 41.01,
+    "date": "1873",
+    "text": "Fatih'in Sarıgüzel semtinde doğdu.",
+    "media": [],
+    "sources": [
+      "tdv-akif"
+    ],
+    "label": [
+      -10,
+      -12,
+      "end"
+    ]
+  },
+  {
+    "place": "Medine",
+    "lon": 39.61,
+    "lat": 24.47,
+    "date": "1914",
+    "text": "Yılın başındaki Mısır yolculuğunun devamında Medine'ye gitti.",
+    "media": [],
+    "sources": [
+      "tdv-akif"
+    ],
+    "label": [
+      -14,
+      5,
+      "end"
+    ]
+  },
+  {
+    "place": "Berlin",
+    "lon": 13.4,
+    "lat": 52.52,
+    "date": "1914",
+    "text": "Müslüman savaş esirlerinin tutulduğu kamplar için gönderildi. “Berlin Hatıraları” bu yolculuktan doğdu.",
+    "media": [],
+    "sources": [
+      "tdv-akif",
+      "kahraman"
+    ],
+    "label": [
+      14,
+      5,
+      "start"
+    ]
+  },
+  {
+    "place": "Necid",
+    "lon": 46.7,
+    "lat": 24.7,
+    "date": "1915",
+    "text": "Mayıs–Ekim arasında resmî görevle Riyad'a kadar gitti.",
+    "media": [],
+    "sources": [
+      "tdv-akif"
+    ],
+    "label": [
+      14,
+      5,
+      "start"
+    ]
+  },
+  {
+    "place": "Balıkesir",
+    "lon": 27.89,
+    "lat": 39.65,
+    "date": "23 Ocak 1920",
+    "text": "Zağanos Paşa Camii'nde halkı Millî Mücadele'ye destek olmaya çağırdı.",
+    "media": [
+      "balikesir-vaazi"
+    ],
+    "sources": [
+      "kirmit"
+    ],
+    "label": [
+      -14,
+      8,
+      "end"
+    ]
+  },
+  {
+    "place": "Ankara",
+    "lon": 32.86,
+    "lat": 39.93,
+    "date": "24 Nisan 1920",
+    "text": "Meclis'te Burdur mebusu oldu. İstiklâl Marşı'nı Taceddin Dergâhı'nda kaldığı dönemde yazdı.",
+    "media": [
+      "ankara-ev"
+    ],
+    "sources": [
+      "tdv-akif",
+      "atam",
+      "kurtoglu"
+    ],
+    "label": [
+      12,
+      18,
+      "start"
+    ]
+  },
+  {
+    "place": "Kastamonu",
+    "lon": 33.78,
+    "lat": 41.38,
+    "date": "Kasım 1920",
+    "text": "Nasrullah Camii'ndeki vaazı basılıp cepheye dağıtıldı.",
+    "media": [
+      "nasrullah"
+    ],
+    "sources": [
+      "tdv-akif",
+      "vaazlar"
+    ],
+    "label": [
+      12,
+      -6,
+      "start"
+    ]
+  },
+  {
+    "place": "Kahire",
+    "lon": 31.24,
+    "lat": 30.04,
+    "date": "1923–1936",
+    "text": "Üniversitede ders verdi, Kur'an mealine çalıştı ve Gölgeler'i bastırdı.",
+    "media": [],
+    "sources": [
+      "tdv-akif"
+    ],
+    "label": [
+      -14,
+      5,
+      "end"
+    ]
+  },
+  {
+    "place": "İstanbul",
+    "lon": 28.95,
+    "lat": 41.01,
+    "date": "1936",
+    "text": "Haziranda döndü, 27 Aralık'ta Mısır Apartmanı'nda vefat etti.",
+    "media": [
+      "misir-apartmani"
+    ],
+    "sources": [
+      "tdv-akif",
+      "ktb-ev"
+    ],
+    "label": [
+      -10,
+      -12,
+      "end"
+    ]
+  }
+]

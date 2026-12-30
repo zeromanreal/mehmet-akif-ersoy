@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehmet Âkif Ersoy: Hayatı, Safahat ve İstiklâl Marşı</title>
+<meta name="description" content="Mehmet Âkif Ersoy'un hayatı, Safahat'ın yedi kitabı ve İstiklâl Marşı'nın hikâyesi; dönemin belgeleri ve kaynaklarıyla.">
+<meta name="theme-color" content="#10262e">
+<meta property="og:title" content="Mehmet Âkif Ersoy">
+<meta property="og:description" content="Hayatı, Safahat ve İstiklâl Marşı'nın hikâyesi, belgeleriyle.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c5281c'/%3E%3Cpath d='M4 11h24v4H4zM4 20h15v4H4z' fill='%23fff'/%3E%3Ccircle cx='26' cy='22' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/brygada-1918-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="atla" href="#hayat">İçeriğe geç</a>
+<!-- index.html, tools/build_site.py ile üretilir. Metinleri content/ içinde değiştirin. -->
+
+<header class="acilis {{hero_class}}" id="basa">
+  <nav class="menu" aria-label="Bölümler">
+    <a href="#hayat">Hayatı</a><a href="#mars">İstiklâl Marşı</a><a href="#safahat">Safahat</a><a href="#yolculuklar">Yolculukları</a><a href="#ziyaret">Ziyaret</a>
+  </nav>
+  <div class="ad">
+    <h1>Mehmet Âkif Ersoy</h1>
+    <div class="tanit">
+      <p>Şair, veteriner hekim, öğretmen, mebus. 1873'te Fatih'te doğdu, 1936'da Beyoğlu'nda öldü. Aşağıdaki dört dizeyi 1921'de yazdı.</p>
+      <button type="button" id="cal" class="cal" hidden><span class="im" aria-hidden="true"></span><span class="yazi">Ritmi dinle</span></button>
+    </div>
+    {{portrait}}
+  </div>
+  <div class="kita" id="kita">{{verse}}</div>
+</header>
+
+<main>
+<aside class="vezin" aria-label="Dizelerin ölçüsü">
+  <p>İstiklâl Marşı aruzla yazıldı. Çizgi uzun, nokta kısa hecedir; uzun hece kısanın iki katı sürer. Dört dizenin kalıbı aynıdır: <i>fe‘ilâtün fe‘ilâtün fe‘ilâtün fe‘ilün</i>. “Yurdumun üstünde” ve “son ocak” okunurken birbirine bağlanır; bu yüzden heceleri mu-nüs ve so-no-cak diye bölünür.</p>
+</aside>
+
+<section class="hayat" id="hayat">
+  <div class="yan">
+    <h2>Hayatı</h2>
+    <p class="buyuk-yil" id="yil" aria-hidden="true">1873</p>
+    <ol class="bolumler">{{life_nav}}</ol>
+  </div>
+  <div class="akis">{{life}}</div>
+</section>
+
+<section class="mars" id="mars">
+  <div class="mars-bas">
+    <h2>Bir şiir nasıl millî marş oldu?</h2>
+    <p>Yarışmaya 724 şiir geldi, hiçbiri seçilmedi. Âkif ise para ödülü yüzünden katılmamıştı. Bir tarihe dokunun, o günün belgesini açın.</p>
+  </div>
+  <ol class="adimlar">{{steps}}</ol>
+  <div class="besteler">
+    <div><h3>İki beste, tek şiir</h3>
+      <p>Marş önce Ali Rıfat Çağatay'ın bestesiyle okundu. Bugün bildiğimiz melodi Osman Zeki Üngör'ündür ve 1930'dan beri kullanılıyor.</p>
+      <p class="ses-ad" id="ses-ad">Üngör bestesi, enstrümantal (1 dk 16 sn)</p>
+      <audio controls preload="none" src="{{audio}}" aria-labelledby="ses-ad"></audio></div>
+    {{fig_cagatay}}{{fig_ungor}}
+  </div>
+</section>
+
+<section class="safahat" id="safahat">
+  <div class="saf-bas">
+    <h2>Safahat: yedi kitap, {{total_lines}} mısra</h2>
+    <p>Raftaki her kitabın kalınlığı mısra sayısıyla orantılıdır. İstiklâl Marşı bu rafta yok: Âkif onu millete ait saydığı için kitabına almadı.</p>
+  </div>
+  <ol class="raf">{{books}}</ol>
+  <div class="kitap" aria-live="polite">
+    <h3 id="k-ad">{{b_title}}</h3>
+    <p id="k-metin">{{b_text}}</p>
+    <dl><div><dt>Yayımlandı</dt><dd id="k-yil">{{b_year}}</dd></div><div><dt>Şiir</dt><dd id="k-siir">{{b_poems}}</dd></div><div><dt>Mısra</dt><dd id="k-misra">{{b_lines}}</dd></div></dl>
+  </div>
+  <div class="baskilar">
+    <div><h3>Şiirler önce dergide okundu</h3>
+      <p>“Bülbül” ve “Çanakkale Şehitlerine” adıyla bilinen dizeler, Sebîlürreşâd sayfalarında eski harflerle böyle göründü.</p>
+      <h4>Düzyazıları ve çevirileri</h4><ul>{{prose}}</ul></div>
+    {{fig_bulbul}}{{fig_canakkale}}
+  </div>
+</section>
+
+<section class="yolculuk" id="yolculuklar">
+  <div class="yol-bas"><h2>Yolculukları</h2><p>Berlin'den Riyad'a, Kastamonu'dan Kahire'ye. Bir durak seçin. Çizgiler izlenen rotayı değil, durakların sırasını gösterir.</p></div>
+  <svg class="harita" viewBox="0 0 1000 870" role="img" aria-label="Âkif'in duraklarını gösteren harita"><path class="kara" d="{{land}}"/>{{arcs}}{{dots}}</svg>
+  <ol class="duraklar">{{stops}}</ol>
+</section>
+
+<section class="ziyaret" id="ziyaret">
+  <h2>Bugün izini sürebileceğiniz yerler</h2>
+  <div class="yerler">
+    <article>{{fig_ev}}<h3>Mehmet Akif Ersoy Hatıra Evi</h3><p>Son günlerini geçirdiği daire, 12 Mart 2021'den beri ziyarete açık. Mısır Apartmanı, İstiklal Caddesi 163, Beyoğlu.</p><a href="https://istanbul.ktb.gov.tr/EN-307576/mehmet-akif-ersoy-hatira-evi.html">Ziyaret bilgileri</a></article>
+    <article>{{fig_ankara}}<h3>Taceddin Dergâhı</h3><p>Ankara yıllarında kaldığı ve İstiklâl Marşı'yla anılan ev, Hamamönü'nde. Restorasyon görmüştür; gitmeden önce açık olup olmadığını sorun.</p></article>
+    <article>{{fig_kabir}}<h3>Edirnekapı Şehitliği</h3><p>Kabri İstanbul'da, Edirnekapı Şehitliği'ndedir.</p></article>
+    <article>{{fig_oda}}<h3>Birinci Meclis binası</h3><p>Marşın kabul edildiği bina bugün Kurtuluş Savaşı Müzesi. İçinde İstiklal Marşı'na ayrılmış bir oda var. Ulus, Ankara.</p></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="son-not">Kaynaklar bazı tarihlerde ayrışıyor. Hangi bilgiyi neden seçtiğimizi <a href="https://github.com/zeromanreal/mehmet-akif-ersoy/blob/main/content/KATALOG.md">kaynak kataloğunda</a> açıkladık.</p>
+  <details><summary>Kaynaklar</summary><ul>{{sources}}</ul></details>
+  <details><summary>Görsel ve ses künyeleri</summary><ul>{{credits}}<li>Harita: Natural Earth, kamu malı</li><li>Yazı tipleri: Brygada 1918 ve Instrument Sans, SIL Open Font License</li></ul></details>
+  <a href="#basa">Başa dön</a>
+</footer>
+
+<dialog id="buyut" aria-label="Büyütülmüş görsel"><button type="button" class="kapat">Kapat</button><img alt=""><p><span></span> <a target="_blank" rel="noopener">Wikimedia Commons'ta aç</a></p></dialog>
+<script src="script.js" defer></script>
+</body>
+</html>

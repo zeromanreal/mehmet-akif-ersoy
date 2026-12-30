@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Sarıgüzel, Fatih",
+    "city": "İstanbul",
+    "text": "Doğduğu semt",
+    "media": [],
+    "sources": [
+      "tdv-akif"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Zağanos Paşa Camii",
+    "city": "Balıkesir",
+    "text": "23 Ocak 1920 vaazı",
+    "media": [
+      "balikesir-vaazi"
+    ],
+    "sources": [
+      "kirmit"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Nasrullah Camii",
+    "city": "Kastamonu",
+    "text": "Kasım 1920 vaazı",
+    "media": [
+      "nasrullah"
+    ],
+    "sources": [
+      "tdv-akif",
+      "vaazlar"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Taceddin Dergâhı",
+    "city": "Ankara",
+    "text": "Ankara yıllarında kaldığı, İstiklâl Marşı'yla anılan ev; bugün müze/kültür evi",
+    "media": [
+      "ankara-ev"
+    ],
+    "sources": [
+      "kurtoglu"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Birinci Meclis",
+    "city": "Ankara",
+    "text": "Mebusluk yaptığı ve marşın kabul edildiği bina",
+    "media": [
+      "marsi-odasi"
+    ],
+    "sources": [
+      "tdv-mars"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Kahire",
+    "city": "Mısır",
+    "text": "Öğretmenlik yaptığı ve Gölgeler'i bastırdığı şehir",
+    "media": [
+      "misir"
+    ],
+    "sources": [
+      "tdv-akif"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Mısır Apartmanı",
+    "city": "İstanbul",
+    "text": "Vefat ettiği daire; 12 Mart 2021'den beri hatıra evi",
+    "media": [
+      "misir-apartmani"
+    ],
+    "sources": [
+      "ktb-ev"
+    ],
+    "coordinates": null
+  },
+  {
+    "name": "Edirnekapı Şehitliği",
+    "city": "İstanbul",
+    "text": "Kabri",
+    "media": [
+      "kabir"
+    ],
+    "sources": [
+      "tdv-akif"
+    ],
+    "coordinates": null
+  }
+]

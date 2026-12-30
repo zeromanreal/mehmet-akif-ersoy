@@ -1,0 +1,116 @@
+{
+  "facts": {
+    "poet": "Mehmet Akif Ersoy",
+    "adopted": "1921-03-12",
+    "stanzas": 10,
+    "lines": 41,
+    "meter": "aruz",
+    "music": "Osman Zeki Üngör (1930'dan beri)"
+  },
+  "sources": [
+    "tdv-mars",
+    "beste"
+  ],
+  "steps": [
+    {
+      "date": "1920-09-18",
+      "text": "Maarif Vekâleti güfte yarışmasını duyurdu; ödül 500 liraydı.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": [
+        "yarisma-ilani"
+      ]
+    },
+    {
+      "date": "1920-12",
+      "text": "Gelen 724 şiirden hiçbiri yeterli bulunmadı.",
+      "sources": [
+        "tdv-mars",
+        "musabaka"
+      ],
+      "media": []
+    },
+    {
+      "date": "1921-02",
+      "text": "Âkif ödül nedeniyle katılmamıştı. Hamdullah Suphi'nin ödül şartını kaldırma güvencesi üzerine şiirini yazdı.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": []
+    },
+    {
+      "date": "1921-02-17",
+      "text": "Şiir Sebîlürreşâd'ın 468. sayısında ve Hâkimiyet-i Milliye'de yayımlandı.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": [
+        "sebilurresad-1921"
+      ]
+    },
+    {
+      "date": "1921-02-21",
+      "text": "Kastamonu'da çıkan Açıksöz şiiri bastı.",
+      "sources": [
+        "tdv-mars",
+        "commons"
+      ],
+      "media": [
+        "aciksoz-1921"
+      ]
+    },
+    {
+      "date": "1921-03-01",
+      "text": "Hamdullah Suphi şiiri Meclis kürsüsünden okudu.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": []
+    },
+    {
+      "date": "1921-03-12",
+      "text": "Meclis şiiri büyük çoğunlukla millî marş olarak kabul etti.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": [
+        "tutanak"
+      ]
+    },
+    {
+      "date": "1921-03-21",
+      "text": "Marş Cerîde-i Resmiyye'de yayımlandı.",
+      "sources": [
+        "tdv-mars"
+      ],
+      "media": [
+        "ceride"
+      ]
+    },
+    {
+      "date": "1923-07",
+      "text": "Ali Rıfat Çağatay'ın bestesi seçildi.",
+      "sources": [
+        "tdv-mars",
+        "beste"
+      ],
+      "media": [
+        "beste-cagatay",
+        "ses-cagatay"
+      ]
+    },
+    {
+      "date": "1930",
+      "text": "Osman Zeki Üngör'ün bestesi resmî beste oldu.",
+      "sources": [
+        "tdv-mars",
+        "beste"
+      ],
+      "media": [
+        "beste-ungor"
+      ]
+    }
+  ],
+  "note": "Âkif marşı milletine ait gördüğü için Safahat'a almadı."
+}

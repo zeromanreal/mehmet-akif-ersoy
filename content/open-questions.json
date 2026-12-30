@@ -1,0 +1,84 @@
+[
+  {
+    "topic": "Doğum yeri kaydı",
+    "finding": "Biyografiler Sarıgüzel/Fatih der; Osmanlı nüfus tezkeresinde Bayramiç yazdığı aktarılıyor.",
+    "decision": "Sarıgüzel kullanıldı; nüfus kaydı ayrı bir not olabilir.",
+    "sources": [
+      "tdv-akif",
+      "meb"
+    ]
+  },
+  {
+    "topic": "Doğum günü",
+    "finding": "Pek çok kaynak 20 Aralık 1873 der; TDV yalnız Aralık 1873 verir.",
+    "decision": "Çizelgede ay ve yıl kullanıldı.",
+    "sources": [
+      "tdv-akif"
+    ]
+  },
+  {
+    "topic": "Babasının memleketi",
+    "finding": "Kaynakların çoğu İpek der; TDV maddesinin okuduğumuz özetinde İşkodra geçiyor.",
+    "decision": "İpek kullanıldı; TDV metninden elle bakılmalı.",
+    "sources": [
+      "meb",
+      "tdv-akif"
+    ]
+  },
+  {
+    "topic": "Evlilik yılı",
+    "finding": "1898 yaygın; MEB 1893 verir.",
+    "decision": "1898 kullanıldı.",
+    "sources": [
+      "turkgun",
+      "meb"
+    ]
+  },
+  {
+    "topic": "Çocuk sayısı",
+    "finding": "Kaynaklarda beş veya altı; altıncının bebekken öldüğü belirtiliyor.",
+    "decision": "Metne sayı yazılmadı.",
+    "sources": [
+      "ntv",
+      "turkgun"
+    ]
+  },
+  {
+    "topic": "Balıkesir vaazı",
+    "finding": "Akademik makaleler 23 Ocak 1920 der; TDV özeti Şubat 1920 verir.",
+    "decision": "23 Ocak 1920 kullanıldı.",
+    "sources": [
+      "kirmit",
+      "vaazlar",
+      "tdv-akif"
+    ]
+  },
+  {
+    "topic": "Kastamonu vaazının günü",
+    "finding": "Commons künyesi 19 Kasım 1920; makale yalnız Kasım 1920 verir.",
+    "decision": "Yalnız ay kullanıldı.",
+    "sources": [
+      "commons",
+      "vaazlar"
+    ]
+  },
+  {
+    "topic": "Çağatay bestesinin seçimi",
+    "finding": "12 Temmuz 1923, 19 Temmuz 1923 ve 1924 tarihleri var.",
+    "decision": "Temmuz 1923 kullanıldı.",
+    "sources": [
+      "tdv-mars",
+      "beste"
+    ]
+  },
+  {
+    "topic": "Kur'an mealinin akıbeti",
+    "finding": "1961'de Kahire'de yakıldığı aktarılıyor; bir bölümü 2012'de yayımlandı. Yakılma öyküsü tartışmalı.",
+    "decision": "Çizelgede yakılmadan söz edilmedi; ayrı bölümde iki görüş verilebilir.",
+    "sources": [
+      "eskin",
+      "emanetler",
+      "tdv-akif"
+    ]
+  }
+]

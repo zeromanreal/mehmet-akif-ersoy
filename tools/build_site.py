@@ -1,6 +1,6 @@
 """Build index.html from content/*.json. Run: python3 tools/build_site.py
 
-If assets/portre.jpg, .png or .webp exists, it is shown as the portrait in the opening.
+The opening shows assets/portre.jpg (or .png/.webp). Without the file, the page uses a layout with no portrait.
 """
 import html
 import json
@@ -40,38 +40,17 @@ def figure(mid, cls=""):
             f'<figcaption>{e(m["caption"])}</figcaption></figure>')
 
 
-# (hece, uzun mu, kelime devam ediyor mu); "|" ayak sonu, "/" yarım dize sonu
-MISRALAR = [
-    ("Korkma, sönmez bu şafaklarda yüzen al sancak;",
-     "Kork_- ma,. sön_- mez_ | bu. şa.- fak_- lar_- / da. yü.- zen_ al_ | san_- cak;_"),
-    ("Sönmeden yurdumun üstünde tüten en son ocak.",
-     "Sön_- me.- den_ yur_- | du.- mu. nüs_- tün_- / de. tü.- ten_ en_ | so. no.- cak._"),
-    ("O benim milletimin yıldızıdır, parlayacak;",
-     "O. be.- nim_ mil_- | le.- ti.- min_ yıl_- / dı.- zı.- dır,_ par_- | la.- ya.- cak;_"),
-    ("O benimdir, o benim milletimindir ancak.",
-     "O. be.- nim_- dir,_ | o. be.- nim_ mil_- / le.- ti.- min_- dir_ | an_- cak._"),
+KITALAR = [
+    ["Korkma, sönmez bu şafaklarda yüzen al sancak;", "Sönmeden yurdumun üstünde tüten en son ocak.",
+     "O benim milletimin yıldızıdır, parlayacak;", "O benimdir, o benim milletimindir ancak."],
+    ["Çatma, kurban olayım, çehreni ey nazlı hilâl!", "Kahraman ırkıma bir gül! Ne bu şiddet, bu celâl?",
+     "Sana olmaz dökülen kanlarımız sonra helâl;", "Hakkıdır, Hakk'a tapan, milletimin istiklâl!"],
 ]
-
-
-def hece(tok):
-    cont = tok.endswith("-")
-    tok = tok[:-1] if cont else tok
-    uzun = tok[-1] == "_"
-    return (f'<span class="h {"uzun" if uzun else "kisa"}"><i></i><b>{tok[:-1]}'
-            f'{"<s>-</s>" if cont else ""}</b></span>')
-
-
-def misra(i, plain, scan):
-    halves = "".join(
-        '<span class="yarim">' + "".join(
-            '<span class="ayak">' + "".join(hece(t) for t in foot.split()) + "</span>" for foot in half.split("|"))
-        + "</span>" for half in scan.split("/"))
-    return f'<div class="misra m{i}"><p class="gizli">{plain}</p><div class="olcu" aria-hidden="true">{halves}</div></div>'
-
-
-verse = "".join(misra(i, *m) for i, m in enumerate(MISRALAR, 1))
-portre = next((p for x in ("jpg", "png", "webp") if (p := ROOT / f"assets/portre.{x}").exists()), None)
-portrait = f'<img class="portre" src="assets/{portre.name}" alt="Mehmet Âkif Ersoy\'un portresi">' if portre else ""
+verse = "".join("<p>" + "".join(f"<span>{e(d)}</span>" for d in k) + "</p>" for k in KITALAR)
+# Dosya yoksa sayfa portresiz düzene geçer; böylece assets/portre.jpg sonradan eklenebilir.
+portre = next((p.name for x in ("jpg", "png", "webp") if (p := ROOT / f"assets/portre.{x}").exists()), None)
+portrait = (f'<img class="portre" src="assets/{portre or "portre.jpg"}" alt="Mehmet Âkif Ersoy\'un portresi" '
+            "onerror=\"this.closest('header').classList.add('portresiz');this.remove()\">")
 
 # Hayat
 life, SHOW = "", {"mucadele": ["kastamonu-vaazi"], "son": []}
@@ -128,7 +107,7 @@ stops = "".join(
     + "".join(figure(m) for m in j["media"]) + "</div></li>" for i, j in enumerate(journey))
 
 fields = dict(
-    verse=verse, portrait=portrait, hero_class="portreli" if portre else "", life=life, life_nav=life_nav, steps=steps,
+    verse=verse, portrait=portrait, life=life, life_nav=life_nav, steps=steps,
     fig_oda=figure("birinci-meclis"), fig_cagatay=figure("beste-cagatay"), fig_ungor=figure("beste-ungor"),
     audio=e(media["ses-ungor"]["web"]), books=books, b_title=b1["title"], b_year=b1["year"], b_poems=b1["poems"],
     b_lines=sayi(b1["lines"]), b_text=b1["summary"], total_lines=sayi(saf["total_lines"]), total_poems=saf["total_poems"],

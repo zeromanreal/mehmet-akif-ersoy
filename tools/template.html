@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#10262e">
 <meta property="og:title" content="Mehmet Âkif Ersoy">
 <meta property="og:description" content="Hayatı, Safahat ve İstiklâl Marşı'nın hikâyesi, belgeleriyle.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c5281c'/%3E%3Cpath d='M4 11h24v4H4zM4 20h15v4H4z' fill='%23fff'/%3E%3Ccircle cx='26' cy='22' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c5281c'/%3E%3Ctext x='16' y='26' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='24' fill='%23fff'%3EÂ%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/brygada-1918-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add("js")</script>
@@ -17,26 +17,19 @@
 <a class="atla" href="#hayat">İçeriğe geç</a>
 <!-- index.html, tools/build_site.py ile üretilir. Metinleri content/ içinde değiştirin. -->
 
-<header class="acilis {{hero_class}}" id="basa">
+<header class="acilis" id="basa">
   <nav class="menu" aria-label="Bölümler">
     <a href="#hayat">Hayatı</a><a href="#mars">İstiklâl Marşı</a><a href="#safahat">Safahat</a><a href="#yolculuklar">Yolculukları</a><a href="#ziyaret">Ziyaret</a>
   </nav>
   <div class="ad">
     <h1>Mehmet Âkif Ersoy</h1>
-    <div class="tanit">
-      <p>Şair, veteriner hekim, öğretmen, mebus. 1873'te Fatih'te doğdu, 1936'da Beyoğlu'nda öldü. Aşağıdaki dört dizeyi 1921'de yazdı.</p>
-      <button type="button" id="cal" class="cal" hidden><span class="im" aria-hidden="true"></span><span class="yazi">Ritmi dinle</span></button>
-    </div>
-    {{portrait}}
+    <p>Şair, veteriner hekim, öğretmen, mebus. 1873'te Fatih'te doğdu, 1936'da Beyoğlu'nda öldü. İstiklâl Marşı'nı 1921'de yazdı.</p>
   </div>
-  <div class="kita" id="kita">{{verse}}</div>
+  {{portrait}}
+  <div class="kitalar" role="group" aria-label="İstiklâl Marşı'nın ilk iki kıtası">{{verse}}</div>
 </header>
 
 <main>
-<aside class="vezin" aria-label="Dizelerin ölçüsü">
-  <p>İstiklâl Marşı aruzla yazıldı. Çizgi uzun, nokta kısa hecedir; uzun hece kısanın iki katı sürer. Dört dizenin kalıbı aynıdır: <i>fe‘ilâtün fe‘ilâtün fe‘ilâtün fe‘ilün</i>. “Yurdumun üstünde” ve “son ocak” okunurken birbirine bağlanır; bu yüzden heceleri mu-nüs ve so-no-cak diye bölünür.</p>
-</aside>
-
 <section class="hayat" id="hayat">
   <div class="yan">
     <h2>Hayatı</h2>

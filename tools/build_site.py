@@ -1,7 +1,4 @@
-"""Build index.html from content/*.json. Run: python3 tools/build_site.py
-
-The opening shows assets/portre.jpg (or .png/.webp). Without the file, the page uses a layout with no portrait.
-"""
+"""Build index.html from content/*.json. Run: python3 tools/build_site.py"""
 import html
 import json
 import math
@@ -47,11 +44,6 @@ KITALAR = [
      "Sana olmaz dökülen kanlarımız sonra helâl;", "Hakkıdır, Hakk'a tapan, milletimin istiklâl!"],
 ]
 verse = "".join("<p>" + "".join(f"<span>{e(d)}</span>" for d in k) + "</p>" for k in KITALAR)
-# Dosya yoksa sayfa portresiz düzene geçer; böylece assets/portre.jpg sonradan eklenebilir.
-portre = next((p.name for x in ("jpg", "png", "webp") if (p := ROOT / f"assets/portre.{x}").exists()), None)
-portrait = (f'<img class="portre" src="assets/{portre or "portre.jpg"}" alt="Mehmet Âkif Ersoy\'un portresi" '
-            "onerror=\"this.closest('header').classList.add('portresiz');this.remove()\">")
-
 # Hayat
 life, SHOW = "", {"mucadele": ["kastamonu-vaazi"], "son": []}
 for c in chapters:
@@ -107,7 +99,7 @@ stops = "".join(
     + "".join(figure(m) for m in j["media"]) + "</div></li>" for i, j in enumerate(journey))
 
 fields = dict(
-    verse=verse, portrait=portrait, life=life, life_nav=life_nav, steps=steps,
+    verse=verse, life=life, life_nav=life_nav, steps=steps,
     fig_oda=figure("birinci-meclis"), fig_cagatay=figure("beste-cagatay"), fig_ungor=figure("beste-ungor"),
     audio=e(media["ses-ungor"]["web"]), books=books, b_title=b1["title"], b_year=b1["year"], b_poems=b1["poems"],
     b_lines=sayi(b1["lines"]), b_text=b1["summary"], total_lines=sayi(saf["total_lines"]), total_poems=saf["total_poems"],
@@ -122,4 +114,4 @@ for k, v in fields.items():
     page = page.replace("{{" + k + "}}", str(v))
 assert "{{" not in page, "unfilled field in template"
 (ROOT / "index.html").write_text(page, "utf-8")
-print(f"OK: index.html, {len(page) // 1024} KB, {len(used)} media, portrait: {'yes' if portre else 'no'}")
+print(f"OK: index.html, {len(page) // 1024} KB, {len(used)} media")

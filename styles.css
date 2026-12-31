@@ -351,3 +351,10 @@ html:has(.okuma){scroll-behavior:auto}
 @container(min-width:1000px){.album.dort{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @container(max-width:560px){.album.dort{grid-template-columns:minmax(0,1fr)}}
 .alt-menu + h2{margin-top:2.4rem}
+.kisaca{padding:5rem var(--kenar) 0}
+.kisaca h2{margin-bottom:2rem}
+.kisaca .dizi{max-width:72rem}
+.siir.tek{margin-top:1.6rem;padding-bottom:1rem}
+.dizi+p{margin-top:1.4rem}
+.ic .on+.boy{margin-top:1.4rem}
+.siir.tek~p{margin-top:1.4rem}

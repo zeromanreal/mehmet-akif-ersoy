@@ -30,3 +30,13 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 ```
 
 Siteyi kapatırsanız önce DNS kayıtlarını silin, sonra Pages'i kapatın.
+
+## Google'a tanıtma
+
+1. [Search Console](https://search.google.com/search-console) → **Mülk ekle** → **Alan adı** → `mehmetakifersoy.org`.
+2. Verilen `google-site-verification=…` değerini Spaceship'te yeni bir TXT kaydı olarak ekleyin (ana makine `@`). Mevcut `v=spf1` ve `_github-pages-challenge-…` kayıtlarını silmeyin.
+   DNS'e dokunmadan: **URL öneki** ile `https://mehmetakifersoy.org/` ekleyin, **HTML etiketi** yöntemini seçin ve `content="…"` içindeki kodu `content/site.json` dosyasındaki `google_dogrulama` alanına yazın. Kod sitede kaldığı sürece doğrulama geçerlidir.
+3. **Site Haritaları** bölümüne `https://mehmetakifersoy.org/sitemap.xml` yazıp gönderin.
+4. **URL denetleme** ile önce ana sayfa ve `istiklal-marsi.html` için dizine ekleme isteyin.
+
+Başlıklar, açıklamalar ve hedef aramalar `content/seo.json` içindedir. `hedef` yalnızca bizim için not; sayfalara yazılmaz. `tools/check_site.py` başlık ve açıklama uzunluklarını, tekrarları ve site haritasını denetler.

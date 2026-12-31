@@ -98,11 +98,19 @@
     "date": "2024-11-13",
     "size": "11840x5328",
     "use": "Eserler bölümü",
-    "caption": "Mehmed Âkif'in eserleri",
-    "alt": "Mehmed Âkif'in eserleri",
+    "caption": "Mehmed Âkif Külliyatı ciltleri",
+    "alt": "Kütüphane rafında on ciltlik Mehmed Âkif Külliyatı",
     "rights": "uygun",
     "note": "",
-    "downloaded": false
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mehmed_Akif_eserleri.jpg/960px-Mehmed_Akif_eserleri.jpg",
+    "width": 11840,
+    "height": 5328,
+    "foto": {
+      "no": "MAE-F-016",
+      "yer": "Yer kaydı yok",
+      "metin": "İsmail Hakkı Şengüler'in hazırladığı on ciltlik derleme, 1990–1992."
+    }
   },
   {
     "id": "imza",
@@ -364,7 +372,12 @@
     "downloaded": false,
     "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi.jpg",
     "width": 3648,
-    "height": 2736
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-007",
+      "yer": "Ulus, Ankara",
+      "metin": "Burdur mebusu olarak görev yaptığı ve marşın kabul edildiği yapı."
+    }
   },
   {
     "id": "nasrullah",
@@ -382,7 +395,12 @@
     "downloaded": false,
     "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/030_Kastamonu_Nasrullah_Complex.jpg/1280px-030_Kastamonu_Nasrullah_Complex.jpg",
     "width": 3008,
-    "height": 2000
+    "height": 2000,
+    "foto": {
+      "no": "MAE-F-005",
+      "yer": "Kastamonu",
+      "metin": "19 Kasım 1920'deki vaazın verildiği cami."
+    }
   },
   {
     "id": "nasrullah-kursu",
@@ -397,7 +415,15 @@
     "alt": "Nasrullah Camii'ndeki kürsü",
     "rights": "uygun",
     "note": "",
-    "downloaded": false
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/MehmetakifersoyNasrullahkad%C4%B1cami.JPG/960px-MehmetakifersoyNasrullahkad%C4%B1cami.JPG",
+    "width": 1080,
+    "height": 1920,
+    "foto": {
+      "no": "MAE-F-006",
+      "yer": "Kastamonu",
+      "metin": "Nasrullah Camii'nin içinde, Âkif'in vaaz verdiği yer olarak gösterilen kürsü."
+    }
   },
   {
     "id": "ankara-ev",
@@ -405,7 +431,7 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_m%C3%BCze_evi.JPG",
     "license": "Public domain",
     "author": "Nosferatü",
-    "date": "tarihsiz",
+    "date": "2010-08-21",
     "size": "1200x800",
     "use": "Harita: Ankara",
     "caption": "Mehmet Akif Ersoy Müze Evi, Ankara",
@@ -415,7 +441,12 @@
     "downloaded": false,
     "web": "https://upload.wikimedia.org/wikipedia/commons/2/21/Mehmet_Akif_Ersoy_m%C3%BCze_evi.JPG",
     "width": 1200,
-    "height": 800
+    "height": 800,
+    "foto": {
+      "no": "MAE-F-003",
+      "yer": "Hamamönü, Ankara",
+      "metin": "Ankara yıllarında kaldığı ve İstiklâl Marşı'yla anılan Taceddin Dergâhı."
+    }
   },
   {
     "id": "misir-apartmani",
@@ -433,7 +464,12 @@
     "downloaded": false,
     "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Taksim_M%C4%B1s%C4%B1r_apartman%C4%B1.jpg/960px-Taksim_M%C4%B1s%C4%B1r_apartman%C4%B1.jpg",
     "width": 3072,
-    "height": 4080
+    "height": 4080,
+    "foto": {
+      "no": "MAE-F-004",
+      "yer": "Beyoğlu, İstanbul",
+      "metin": "Son aylarını geçirdiği yapı."
+    }
   },
   {
     "id": "cenaze",
@@ -481,6 +517,264 @@
     "downloaded": false,
     "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_04.jpg/960px-Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_04.jpg",
     "width": 3864,
-    "height": 5152
+    "height": 5152,
+    "foto": {
+      "no": "MAE-F-017",
+      "yer": "Edirnekapı, İstanbul",
+      "metin": "Edirnekapı Şehitliği'ndeki mezarı."
+    }
+  },
+  {
+    "id": "bayramic-kapi",
+    "file": "Mehmet Akif Ersoy Evi, Bayramiç (28072023) - 53077090165.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53077090165.jpg",
+    "license": "CC BY 2.0",
+    "author": "Kadı Kadı",
+    "date": "2023-07-28",
+    "size": "3024x4032",
+    "use": "Fotoğraflar",
+    "caption": "Bayramiç'teki evin girişi",
+    "alt": "Mehmet Akif Ersoy Evi'nin ahşap giriş kapısı, Bayramiç",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53077090165.jpg/960px-Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53077090165.jpg",
+    "width": 3024,
+    "height": 4032,
+    "foto": {
+      "no": "MAE-F-001",
+      "yer": "Bayramiç, Çanakkale",
+      "metin": "Babası Tahir Efendi Bayramiç'te imamlık yaptı. Âkif'in çocukluğunun bir bölümü burada geçti."
+    }
+  },
+  {
+    "id": "bayramic-oda",
+    "file": "Mehmet Akif Ersoy Evi, Bayramiç (28072023) - 53076680861.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53076680861.jpg",
+    "license": "CC BY 2.0",
+    "author": "Kadı Kadı",
+    "date": "2023-07-28",
+    "size": "4032x3024",
+    "use": "Fotoğraflar",
+    "caption": "Bayramiç'teki evde bir oda",
+    "alt": "Ocaklı bir odada babası Tahir Efendi'yi ve çocuk Âkif'i canlandıran balmumu heykeller",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53076680861.jpg/960px-Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53076680861.jpg",
+    "width": 4032,
+    "height": 3024,
+    "foto": {
+      "no": "MAE-F-002",
+      "yer": "Bayramiç, Çanakkale",
+      "metin": "Tahir Efendi ile çocuk Âkif, müzede balmumu heykellerle canlandırılıyor. Dönem fotoğrafı değildir."
+    }
+  },
+  {
+    "id": "ani-odasi",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 132.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_132.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "İstiklal Marşı Anı Odası",
+    "alt": "Müze duvarında İstiklâl Marşı'nın ilk iki kıtası",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_132.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_132.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-008",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Birinci Meclis'in başkâtip odası, bugün marşa ayrılmış."
+    }
+  },
+  {
+    "id": "tufek",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 133.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_133.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "Meclis'in armağan ettiği tüfek",
+    "alt": "Dipçiğinde yazılı metal plaka bulunan tüfek",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_133.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_133.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-009",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Meclis'in, 30 Ağustos zaferinin hatırası olarak milletvekillerine verdiği tüfeklerden. Plakasında 1338 (1922) yazar."
+    }
+  },
+  {
+    "id": "tespih",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 134.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_134.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "Tespihi",
+    "alt": "Açık renk taneli, püsküllü tespih",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_134.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_134.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-010",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Âkif'in kişisel eşyaları arasında kayıtlı."
+    }
+  },
+  {
+    "id": "lamba-sahan",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 127.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_127.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "Gaz lambaları ve kapaklı sahan",
+    "alt": "Vitrinde iki gaz lambası, ortada kapaklı metal sahan",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_127.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_127.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-011",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Âkif'in kişisel eşyaları arasında kayıtlı."
+    }
+  },
+  {
+    "id": "tabak",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 128.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_128.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "Gül desenli tabak ve gaz lambası",
+    "alt": "Vitrinde gül desenli tabak ve pirinç gaz lambası",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_128.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_128.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-012",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Âkif'in kişisel eşyaları arasında kayıtlı."
+    }
+  },
+  {
+    "id": "saksi",
+    "file": "Kurtuluş Savaşı Müzesi (I. Türkiye Büyük Millet Meclisi Binası), 2023 129.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_129.jpg",
+    "license": "CC BY 4.0",
+    "author": "Gargarapalvin",
+    "date": "2023-01-03",
+    "size": "3648x2736",
+    "use": "Fotoğraflar",
+    "caption": "Gaz lambası ve çiçek desenli saksı",
+    "alt": "Vitrinde gaz lambası ile mavi yeşil çiçekli seramik saksı",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_129.jpg/960px-Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_129.jpg",
+    "width": 3648,
+    "height": 2736,
+    "foto": {
+      "no": "MAE-F-013",
+      "yer": "Kurtuluş Savaşı Müzesi, Ankara",
+      "metin": "Âkif'in kişisel eşyaları arasında kayıtlı."
+    }
+  },
+  {
+    "id": "sirat-baslik",
+    "file": "Headline of the magazine Sırât-ı Müstakîm.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Headline_of_the_magazine_S%C4%B1r%C3%A2t-%C4%B1_M%C3%BCstak%C3%AEm.jpg",
+    "license": "Public domain",
+    "author": "Sırât-ı Müstakîm",
+    "date": "1908-08-27",
+    "size": "1063x628",
+    "use": "Fotoğraflar",
+    "caption": "Sırât-ı Müstakîm, ilk sayının başlığı",
+    "alt": "Sırât-ı Müstakîm dergisinin eski harfli başlığı",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Headline_of_the_magazine_S%C4%B1r%C3%A2t-%C4%B1_M%C3%BCstak%C3%AEm.jpg/960px-Headline_of_the_magazine_S%C4%B1r%C3%A2t-%C4%B1_M%C3%BCstak%C3%AEm.jpg",
+    "width": 1063,
+    "height": 628,
+    "foto": {
+      "no": "MAE-F-014",
+      "yer": "İstanbul",
+      "metin": "Âkif'in başyazarı olduğu dergi 27 Ağustos 1908'de çıktı."
+    }
+  },
+  {
+    "id": "sebil-baslik",
+    "file": "Sebilürreşad serlevha.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sebil%C3%BCrre%C5%9Fad_serlevha.jpg",
+    "license": "Public domain",
+    "author": "Sebîlürreşâd",
+    "date": "1920-11",
+    "size": "1045x706",
+    "use": "Fotoğraflar",
+    "caption": "Sebîlürreşâd'ın başlık yazısı",
+    "alt": "Sebîlürreşâd yazısı, altında 1330 tarihi",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sebil%C3%BCrre%C5%9Fad_serlevha.jpg/960px-Sebil%C3%BCrre%C5%9Fad_serlevha.jpg",
+    "width": 1045,
+    "height": 706,
+    "foto": {
+      "no": "MAE-F-015",
+      "yer": "Kastamonu",
+      "metin": "Dergi 1912'de bu adı aldı; başlıktaki 1330 o yılı gösterir. Görüntü, Kasım 1920'deki Kastamonu baskısından."
+    }
+  },
+  {
+    "id": "kabir-genel",
+    "file": "Grave of Mehmet Âkif Ersoy (2023-10-20) 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Vyacheslav Kirillin",
+    "date": "2023-10-20",
+    "size": "5152x3864",
+    "use": "Fotoğraflar",
+    "caption": "Edirnekapı Şehitliği'nden görünüm",
+    "alt": "Serviler arasında mermer mezarlar ve Türk bayrağı",
+    "rights": "uygun",
+    "note": "",
+    "downloaded": false,
+    "web": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_01.jpg/960px-Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_01.jpg",
+    "width": 5152,
+    "height": 3864,
+    "foto": {
+      "no": "MAE-F-018",
+      "yer": "Edirnekapı, İstanbul",
+      "metin": "Âkif'in kabri ve solunda dostu Ahmed Naim Bey'in mezarı."
+    }
   }
 ]

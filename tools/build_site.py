@@ -298,10 +298,12 @@ yaz("istiklal-marsi.html", "İstiklâl Marşı: tam metin", "İstiklâl Marşı'
     '<main class="ic">' + BOY + siir(m, "h1") + f'<p><a href="index.html#mars">Marşın hikâyesini ve belgelerini görün</a></p><p class="kaynak-not">Metin: <a href="{e(m["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></main>', ["safahat.js"])
 
 # Arşiv ve kaynakça
-belgeler = [i for i, x in media.items() if x.get("web") and "width" in x and x["height"] > x["width"] * 1.2 and i not in ("misir-apartmani", "kabir")]
+belgeler = [i for i, x in media.items() if x.get("web") and "width" in x and x["height"] > x["width"] * 1.2 and "foto" not in x]
 yaz("belgeler.html", "Belgeler", "Mehmet Âkif Ersoy ve İstiklâl Marşı ile ilgili dönem belgeleri.",
     ic("Belgeler", "Dönemin gazete ve dergi sayfaları, Meclis tutanağı ve nota kapakları. Büyütmek için bir belgeye dokunun.",
        '<h2>Koleksiyon</h2><div class="galeri">' + "".join(map(figure, belgeler)) + "</div>"))
+sayfa_foto = [i for p in sayfalar.values() for x in p["body"] if isinstance(x, dict) for i in x.get("foto", [])]
+used += [i for i in sayfa_foto if i not in used]
 TUR = [("ansiklopedi", "Ansiklopedi maddeleri"), ("resmî yayın", "Resmî yayınlar"), ("akademik", "Akademik makaleler"),
        ("kitap", "Kitaplar"), ("görsel arşivi", "Görsel arşivi"), ("ikincil", "Diğer")]
 if not {s["type"] for s in sources.values()} <= {t for t, _ in TUR}:
@@ -331,12 +333,33 @@ for v in vaazlar:
         '“Bu metinde” listesindeki başlıklar bize aittir.</p><p><a href="../vaazlar.html">Bütün vaazlar</a></p></div></div></main>', ["safahat.js"])
 
 
+LISANS = {"CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+          "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "Public domain": None}
+
+
+def foto(mid):
+    m, f = media[mid], media[mid]["foto"]
+    lisans = LISANS[m["license"]]
+    ad = m["license"] if lisans else "Kamu malı"
+    satir = [("Kayıt no", e(f["no"])), ("Tarih", tarih(m["date"]) if m["date"][0].isdigit() else "Kayıtta yok"), ("Yer", e(f["yer"], quote=False)),
+             ("Yayın" if mid in ("sirat-baslik", "sebil-baslik") else "Fotoğraf", e(m["author"], quote=False)),
+             ("Hak", f'<a href="{lisans}">{ad}</a>' if lisans else ad), ("Kaynak", f'<a href="{e(m["page"])}">Wikimedia Commons</a>')]
+    return (f'<figure class="fig" id="{f["no"].lower()}"><a href="{e(m["page"])}" data-zoom="{e(m["web"])}"><img src="{e(m["web"])}" width="{m["width"]}" height="{m["height"]}"'
+            f' loading="lazy" alt="{e(m["alt"])}"></a><figcaption><h3>{e(m["caption"], quote=False)}</h3><p>{e(f["metin"], quote=False)}</p><details><summary>Künye</summary><dl>'
+            + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in satir) + "</dl></details></figcaption></figure>")
+
+
 # content/pages.json: "body" doldurulunca "Yakında" etiketi kalkar
 def parca(x):
     if isinstance(x, str):
         return f'<p class="metin">{e(x, quote=False)}</p>'
     if "h" in x:
         return f'<h2>{e(x["h"], quote=False)}</h2>'
+    if "atla" in x:
+        return ""
+    if "foto" in x:
+        return f'<h2 id="{x["id"]}">{e(x["ad"], quote=False)}</h2>' + (f'<div class="album{" dort" if len(x["foto"]) == 4 else ""}">' + "".join(map(foto, x["foto"])) + "</div>" if x["foto"] else "")
     if "eposta" in x:
         return f'<p class="eposta"><a href="mailto:{e(EPOSTA)}">{e(EPOSTA).replace("@", "<wbr>@")}</a></p>'
     if "vaaz" in x:
@@ -356,6 +379,9 @@ def parca(x):
 for p in sayfalar.values():
     if p["body"]:
         icerik = "".join(map(parca, p["body"]))
+        if {"atla": True} in p["body"]:
+            icerik = '<nav class="alt-menu" aria-label="Fotoğraf bölümleri"><ul>' + "".join(
+                f'<li><a href="#{x["id"]}">{e(x["ad"], quote=False)}</a></li>' for x in p["body"] if isinstance(x, dict) and "foto" in x) + "</ul></nav>" + icerik
         if p["sources"]:
             icerik += '<h2>Kaynaklar</h2><ul class="kayit">' + "".join(
             f'<li><a href="{e(sources[s]["url"])}">{e(sources[s]["title"])}</a></li>' for s in p["sources"]) + "</ul>"

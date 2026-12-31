@@ -335,3 +335,19 @@ html:has(.okuma){scroll-behavior:auto}
 .eposta a{text-decoration-thickness:2px;text-underline-offset:.22em}
 .eposta a:hover{color:var(--al)}
 .yazin{display:block;width:fit-content;margin-top:.45rem;padding:.2rem 0;font:500 1rem/1.4 var(--sans)}
+.alt-menu ul{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin-top:2rem}
+.alt-menu a{display:block;padding:.55rem 1rem;background:var(--alaca);color:#fff;font:500 1rem/1.4 var(--sans);text-decoration:none}
+.alt-menu a:hover{background:var(--al)}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:2.4rem 1.6rem}
+.album .fig a[data-zoom]{aspect-ratio:4/3}
+.album .fig a[data-zoom] img{height:100%;object-fit:cover}
+.album .fig figcaption a{display:inline;background:none;cursor:pointer}
+.album h3{font:600 1.3rem/1.25 var(--serif,inherit)}
+.album figcaption p{margin:.3rem 0 .4rem;font-size:1rem;line-height:1.5}
+.album summary{cursor:pointer;padding:.35rem 0;font-weight:500}
+.album dl div{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:.6rem;padding:.3rem 0;border-top:1px solid #a9bfbf}
+.album dt{font-weight:600}
+.album.dort{grid-template-columns:repeat(2,minmax(0,1fr))}
+@container(min-width:1000px){.album.dort{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container(max-width:560px){.album.dort{grid-template-columns:minmax(0,1fr)}}
+.alt-menu + h2{margin-top:2.4rem}

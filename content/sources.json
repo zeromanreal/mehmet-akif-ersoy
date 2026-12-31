@@ -202,5 +202,41 @@
     "title": "TBMM, Safahat ses dosyaları",
     "url": "https://www.tbmm.gov.tr/safahat-ses-dosyalari",
     "type": "resmî yayın"
+  },
+  {
+    "id": "tbmm-belgeler",
+    "title": "TBMM, Kabulünün 100. Yılında İstiklâl Marşı ve Mehmet Âkif Ersoy: Belgeler (2021)",
+    "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/e5d15802-b732-4491-830d-90386450550d.pdf",
+    "type": "resmî yayın"
+  },
+  {
+    "id": "isam-portre",
+    "title": "İSAM Kütüphanesi Arşivi, İKA KB-MB-5868: Mehmet Akif Ersoy'un portre fotoğrafı",
+    "url": "https://arsiv.isam.org.tr/index.php/mehmet-akif-ersoyun-portre-fotografi",
+    "type": "görsel arşivi"
+  },
+  {
+    "id": "ia-safahat",
+    "title": "Internet Archive, Toronto Üniversitesi Robarts Kütüphanesi: Safahat, 1–6. kitaplar",
+    "url": "https://archive.org/details/safahatmehm16mehmuoft",
+    "type": "görsel arşivi"
+  },
+  {
+    "id": "maku-merkez",
+    "title": "Burdur Mehmet Akif Ersoy Üniversitesi, Mehmet Akif Ersoy Uygulama ve Araştırma Merkezi",
+    "url": "https://mae.mehmetakif.edu.tr/",
+    "type": "akademik"
+  },
+  {
+    "id": "turkgun-esya",
+    "title": "Türkgün, \"Mehmet Akif Ersoy'a ait eşyalar gün yüzüne çıkıyor\"",
+    "url": "https://www.turkgun.com/kose-yazisi/117616/mehmet-akif-ersoya-ait-esyalar-gun-yuzune-cikiyor",
+    "type": "ikincil"
+  },
+  {
+    "id": "bayramic-ev",
+    "title": "KÜRE Ansiklopedi, Mehmet Akif Ersoy Evi",
+    "url": "https://kureansiklopedi.com/detay/mehmet-akif-ersoy-evi-ad087",
+    "type": "ansiklopedi"
   }
 ]

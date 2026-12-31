@@ -1,12 +1,56 @@
-"""Build every page from content/. Run: python3 tools/build_site.py"""
+"""Build the site into _site/. Run: python3 tools/build_site.py
+
+Only the files listed in STATIC and the generated pages are published. Links in content/
+must be https, and media may only come from MEDIA_HOSTS.
+"""
 import html
 import json
 import math
 import pathlib
+import re
+import shutil
+from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "_site"
 load = lambda n: json.loads((ROOT / "content" / f"{n}.json").read_text("utf-8"))
 e = html.escape
+STATIC = ["ortak.js", "script.js", "safahat.js", "basla.js", "assets/bayrak.webp", "assets/bayrak-dik.webp",
+          "assets/portre-kesik.webp", "assets/paylasim.jpg"]
+MEDIA_HOSTS = {"thumb.wikimedia.org", "upload.wikimedia.org"}
+
+
+def dogrula(x, yer="content"):
+    """Reject unsafe links and identifiers before they reach a page."""
+    if isinstance(x, list):
+        for n, y in enumerate(x):
+            dogrula(y, f"{yer}[{n}]")
+    elif isinstance(x, dict):
+        for k, y in x.items():
+            if k in ("url", "u", "page", "web", "source") and isinstance(y, str):
+                p = urlsplit(y)
+                if p.scheme != "https" or not p.hostname or p.username or p.password or re.search(r"[\s<>\"\\\\]", y):
+                    raise ValueError(f"{yer}.{k}: unsafe link {y!r}")
+                if k == "web" and p.hostname not in MEDIA_HOSTS:
+                    raise ValueError(f"{yer}.{k}: media host not allowed: {p.hostname}")
+            elif k in ("id", "slug") and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", str(y)):
+                raise ValueError(f"{yer}.{k}: unsafe identifier {y!r}")
+            else:
+                dogrula(y, f"{yer}.{k}")
+
+
+for dosya in sorted((ROOT / "content").rglob("*.json")):
+    dogrula(json.loads(dosya.read_text("utf-8")), dosya.name)
+site = load("site")
+SITE = site["url"]
+if not SITE.endswith("/"):
+    raise ValueError("site.json: url must end with /")
+if OUT.exists():
+    shutil.rmtree(OUT)
+OUT.mkdir()
+for s in STATIC + [str(p.relative_to(ROOT)) for p in sorted((ROOT / "assets/fonts").iterdir()) if p.suffix in (".woff2", ".txt")]:
+    (OUT / s).parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(ROOT / s, OUT / s)
 media = {m["id"]: m for m in load("media")}
 sources = {s["id"]: s for s in load("sources")}
 timeline, chapters, anthem, works, journey = map(load, ["timeline", "chapters", "anthem", "works", "journey"])
@@ -70,7 +114,7 @@ saf = works["safahat"]
 kitaplar = {int(p.name[0]): json.loads(p.read_text("utf-8")) for p in sorted((ROOT / "content/safahat").glob("*.json"))}
 SLUG = {n: k["slug"] for n, k in kitaplar.items()}
 books = "".join(
-    f'<li style="--w:{b["lines"]}"><button type="button" class="sirt s{b["no"]}" aria-pressed="{"true" if b["no"] == 1 else "false"}" '
+    f'<li><button type="button" class="sirt s{b["no"]}" aria-pressed="{"true" if b["no"] == 1 else "false"}" '
     f'data-t="{e(b["title"])}" data-y="{b["year"]}" data-p="{b["poems"]}" data-l="{sayi(b["lines"])}" data-s="{e(b["summary"])}" data-h="safahat/{SLUG[b["no"]]}.html">'
     f'<span>{e(b["title"])}</span><small>{b["year"]}</small></button></li>' for b in saf["books"])
 b1 = saf["books"][0]
@@ -108,7 +152,6 @@ fields = dict(
     prose=prose, fig_canakkale=figure("canakkale"), fig_bulbul=figure("bulbul"), land=land, arcs=arcs, dots=dots, stops=stops,
     fig_ev=figure("misir-apartmani"), fig_ankara=figure("ankara-ev"), fig_kabir=figure("kabir"))
 RENK = {1: "#b9261b", 2: "#28535c", 3: "#10262e", 4: "#f3a98b", 5: "#7c2a2b", 6: "#3d7078", 7: "#10262e"}
-renk = lambda n: f"--r:{RENK[n]}" + (";--y:#10262e" if n == 4 else "")
 # Menüde koyu zemin üstünde görünmesi için iki kitabın rengi açılır
 MENU_RENK = {**RENK, 2: "#5f98a3", 3: "#dfe8e7", 7: "#9fbcc0", 5: "#b5565a"}
 
@@ -153,7 +196,7 @@ def sidebar(root, here):
             if ikon == "kitap":
                 acik = here.startswith("safahat/")
                 alt = "".join(
-                    f'<li><a href="{root}safahat/{SLUG[b["no"]]}.html" style="--r:{MENU_RENK[b["no"]]}"'
+                    f'<li><a href="{root}safahat/{SLUG[b["no"]]}.html" class="m{b["no"]}"'
                     f'{" aria-current=page" if here == f"safahat/{SLUG[b["no"]]}.html" else ""}>{e(b["title"])}</a></li>' for b in saf["books"])
                 a = (f'<div class="safahat-ac">{a}<button type="button" class="ok" aria-expanded="{str(acik).lower()}" '
                      f'aria-label="Safahat\'ın yedi kitabı"></button></div><ul class="kitaplar"{"" if acik else " hidden"}>{alt}</ul>')
@@ -166,15 +209,17 @@ layout = (ROOT / "tools/layout.html").read_text("utf-8")
 yazilan = []
 
 
-def yaz(path, title, description, body, scripts=()):
-    root = "../" * path.count("/")
+def yaz(path, title, description, body, scripts=(), root=None):
+    root = "../" * path.count("/") if root is None else root
     page = layout
     for k, v in dict(sidebar=sidebar(root, path), body=body, title=e(title), description=e(description),
-                     scripts="".join(f'<script src="{root}{s}" defer></script>' for s in scripts), root=root).items():
+                     scripts="".join(f'<script src="{root}{s}" defer></script>' for s in scripts), root=root,
+                     canonical=e(SITE + ("" if path == "index.html" else path)), site=e(SITE)).items():
         page = page.replace("{{" + k + "}}", v)
-    assert "{{" not in page, f"unfilled field in {path}"
-    (ROOT / path).parent.mkdir(exist_ok=True)
-    (ROOT / path).write_text(page, "utf-8")
+    if "{{" in page:
+        raise ValueError(f"unfilled field in {path}")
+    (OUT / path).parent.mkdir(exist_ok=True)
+    (OUT / path).write_text(page, "utf-8")
     yazilan.append(path)
 
 
@@ -227,12 +272,12 @@ for n, b in enumerate(saf["books"], 1):
     gecis = (f'<a href="{SLUG[n - 1]}.html">Önceki: {e(onceki["title"])}</a>' if onceki else "<span></span>") + \
             (f'<a href="{SLUG[n + 1]}.html">Sonraki: {e(sonraki["title"])}</a>' if sonraki else '<a href="index.html">Safahat kataloğu</a>')
     yaz(f"safahat/{dosya}", f"{b['title']} ({b['year']}), Safahat {n}. kitap", b["summary"],
-        f'<main><header class="kitap-bas" style="{renk(n)}"><h1>{e(b["title"])}</h1><p>{e(b["summary"])}</p>'
+        f'<main><header class="kitap-bas r{n}"><h1>{e(b["title"])}</h1><p>{e(b["summary"])}</p>'
         f'<p>Safahat\'ın {n}. kitabı. {b["year"]}, {b["poems"]} şiir, {sayi(b["lines"])} mısra.</p></header>'
         f'<div class="okuma"><details class="icindekiler" open><summary>İçindekiler</summary><ol>{icindekiler}</ol></details>'
         f'<div>{BOY}{metin}<nav class="sayfala" aria-label="Kitaplar arasında">{gecis}</nav>'
         f'<p class="kaynak-not">Metin: <a href="{e(k["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></div></div></main>', ["safahat.js"])
-    raf += (f'<section style="{renk(n)}"><h2><a href="{dosya}">{e(b["title"])}</a></h2><p>{b["year"]}. {e(b["summary"])}</p><ol>'
+    raf += (f'<section class="r{n}"><h2><a href="{dosya}">{e(b["title"])}</a></h2><p>{b["year"]}. {e(b["summary"])}</p><ol>'
             + "".join(f'<li><a href="{dosya}#{p["id"]}">{e(p["title"])}</a></li>' for p in k["poems"])
             + (f'<li><a href="{dosya}#diger-siirler">{len(dis)} şiir daha</a></li>' if dis else "") + "</ol></section>")
     dizin += [[b["title"], f'{dosya}#{p["id"]}', p["title"],
@@ -243,7 +288,7 @@ yaz("safahat/index.html", "Safahat: yedi kitap, bütün şiirler", "Mehmet Âkif
        '<form class="ara" role="search"><label class="gizli" for="soru">Dizelerde ara</label><input id="soru" type="search" placeholder="Örneğin: ümid" autocomplete="off">'
        f'<button>Ara</button></form><p id="ara-durum" role="status"></p><ol class="sonuclar"></ol><div class="kitaplik">{raf}</div>'
        '<p class="kaynak-not">Metinlerin kaynağı: <a href="https://safahat.diyanet.gov.tr/">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p>'), ["safahat.js"])
-(ROOT / "safahat/dizin.json").write_text(json.dumps(dizin, ensure_ascii=False, separators=(",", ":")), "utf-8")
+(OUT / "safahat/dizin.json").write_text(json.dumps(dizin, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
 m = kitaplar[0]["poems"][0]
 yaz("istiklal-marsi.html", "İstiklâl Marşı: tam metin", "İstiklâl Marşı'nın on kıtası.",
@@ -256,7 +301,8 @@ yaz("belgeler.html", "Belgeler", "Mehmet Âkif Ersoy ve İstiklâl Marşı ile i
        '<h2>Koleksiyon</h2><div class="galeri">' + "".join(map(figure, belgeler)) + "</div>"))
 TUR = [("ansiklopedi", "Ansiklopedi maddeleri"), ("resmî yayın", "Resmî yayınlar"), ("akademik", "Akademik makaleler"),
        ("kitap", "Kitaplar"), ("görsel arşivi", "Görsel arşivi"), ("ikincil", "Diğer")]
-assert {s["type"] for s in sources.values()} <= {t for t, _ in TUR}
+if not {s["type"] for s in sources.values()} <= {t for t, _ in TUR}:
+    raise ValueError("sources.json: unknown type")
 yaz("kaynakca.html", "Kaynakça ve künyeler", "Bu sitede kullanılan kaynaklar ve görsel künyeleri.",
     ic("Kaynakça", "Sitedeki bilgilerin dayandığı kaynaklar ve görsellerin künyeleri.",
        "".join(f'<h2>{ad}</h2><ul class="kayit">' + "".join(f'<li><a href="{e(s["url"])}">{e(s["title"])}</a></li>' for s in sources.values() if s["type"] == t) + "</ul>" for t, ad in TUR)
@@ -275,7 +321,7 @@ for v in vaazlar:
             metin += f'<div class="siir" id="p{n}">' if "siir" not in metin else f'</div><div class="siir" id="p{n}">'
         metin += blok(z) if z["k"] == "kita" else f'<p class="duz">{e(z["l"][0], quote=False)}</p>'
     yaz(f"vaazlar/{v['id']}.html", f"{v['title']}: tam metin", v["lead"],
-        f'<main><header class="kitap-bas" style="--r:#28535c"><h1>{e(v["title"])}</h1><p>{e(v["lead"], quote=False)}</p><p>{e(v["place"])}, {tarih(v["date"])}</p></header>'
+        f'<main><header class="kitap-bas r2"><h1>{e(v["title"])}</h1><p>{e(v["lead"], quote=False)}</p><p>{e(v["place"])}, {tarih(v["date"])}</p></header>'
         f'<div class="okuma"><details class="icindekiler" open><summary>Bu metinde</summary><ol>{icindekiler}</ol></details>'
         f'<div>{BOY}<p class="uyari">{e(v["note"], quote=False)}</p><div class="siir-ust">{metin}</div></div>{figure(v["media"], "vaaz-belge")}'
         f'<p class="kaynak-not">Metin: <a href="{e(v["source"])}">Vikikaynak</a>. Dayanağı, TBMM Basımevi\'nin 2021 tarihli belge kitabındaki Sebîlürreşâd sayfalarıdır. {e(v["check"], quote=False)} '
@@ -309,4 +355,23 @@ for p in sayfalar.values():
         icerik = ('<div class="hazir"><h3>Bu bölüm hazırlanıyor</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["plan"])
                   + '</ul><a href="safahat/index.html">Bu arada Safahat\'ı okuyun</a></div>')
     yaz(f"{p['id']}.html", f"{p['title']} | Mehmet Âkif Ersoy", p["intro"], ic(p["title"], e(p["intro"], quote=False), icerik))
+yaz("404.html", "Sayfa bulunamadı | Mehmet Âkif Ersoy", "Aradığınız sayfa bulunamadı.",
+    ic("Sayfa bulunamadı", "Adres değişmiş ya da yanlış yazılmış olabilir. Soldaki menüden devam edebilirsiniz."), root=urlsplit(SITE).path)
+
+# Kitap renkleri ve kalınlıkları: satır içi stil kullanmamak için stil dosyasına yazılır
+css = (ROOT / "styles.css").read_text("utf-8") + "\n/* build_site.py */\n"
+for s in saf["books"]:
+    n = s["no"]
+    css += (f".raf li:nth-child({n}){{--w:{int(s['lines'])}}}.r{n}{{--r:{RENK[n]}{';--y:#10262e' if n == 4 else ''}}}"
+            f".kitaplar .m{n}{{--r:{MENU_RENK[n]}}}\n")
+(OUT / "styles.css").write_text(css, "utf-8")
+
+acik = [p for p in yazilan if p != "404.html"]
+(OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", "utf-8")
+(OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                 + "".join(f"<url><loc>{e(SITE + ('' if p == 'index.html' else p))}</loc></url>" for p in acik) + "</urlset>\n", "utf-8")
+(OUT / ".well-known").mkdir()
+(OUT / ".well-known/security.txt").write_text(
+    "Contact: https://github.com/zeromanreal/mehmet-akif-ersoy/security/advisories/new\n"
+    f"Expires: {site['security_txt_expires']}\nPreferred-Languages: tr, en\nCanonical: {SITE}.well-known/security.txt\n", "utf-8")
 print(f"OK: {len(yazilan)} pages, {sum(len(k['poems']) for k in kitaplar.values())} poems, {len(vaazlar)} sermons, {len(used)} media")

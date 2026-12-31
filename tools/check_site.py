@@ -1,0 +1,104 @@
+"""Security and link checks on the built site. Run after build_site.py: python3 tools/check_site.py"""
+import datetime
+import pathlib
+import re
+import sys
+from html.parser import HTMLParser
+from urllib.parse import unquote, urlsplit
+
+OUT = pathlib.Path(__file__).resolve().parent.parent / "_site"
+MEDIA_HOSTS = {"thumb.wikimedia.org", "upload.wikimedia.org"}
+SUFFIXES = {".html", ".css", ".js", ".json", ".webp", ".jpg", ".woff2", ".txt", ".xml"}
+CSP_REQUIRED = {"default-src 'none'", "script-src 'self'", "style-src 'self'", "base-uri 'none'", "form-action 'self'",
+                "require-trusted-types-for 'script'"}
+SINKS = re.compile(r"innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\(|new Function|javascript:")
+errors, pages = [], {}
+
+
+class Page(HTMLParser):
+    def __init__(self, name):
+        super().__init__()
+        self.name, self.ids, self.links, self.csp, self.inline, self.seen = name, [], [], None, False, False
+
+    def err(self, msg):
+        errors.append(f"{self.name}:{self.getpos()[0]}: {msg}")
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "meta" and a.get("http-equiv", "").lower() == "content-security-policy":
+            self.csp = a["content"]
+            if self.seen:
+                self.err("CSP must come before scripts and styles")
+        if tag in ("script", "link"):
+            self.seen = True
+        if tag in ("iframe", "object", "embed", "base", "style"):
+            self.err(f"<{tag}> is not allowed")
+        for k in a:
+            if k.startswith("on") or k in ("style", "srcdoc"):
+                self.err(f"inline {k} attribute")
+        if tag == "script":
+            self.inline = True
+            if not a.get("src") or urlsplit(a["src"]).netloc:
+                self.err("scripts must be local files")
+        if tag == "link" and a.get("rel") == "stylesheet" and urlsplit(a["href"]).netloc:
+            self.err("stylesheets must be local files")
+        if tag == "a" and a.get("target") == "_blank" and "noopener" not in (a.get("rel") or ""):
+            self.err("target=_blank without noopener")
+        if a.get("id"):
+            self.ids.append(a["id"])
+        for k in ("href", "src", "srcset", "data-zoom", "data-h", "action"):
+            if a.get(k):
+                u = urlsplit(a[k])
+                if u.scheme == "data" and tag == "link" and a[k].startswith("data:image/svg+xml,"):
+                    continue
+                if u.scheme or u.netloc:
+                    if u.scheme != "https":
+                        self.err(f"link is not https: {a[k][:80]}")
+                    if (k in ("src", "srcset", "data-zoom")) and u.hostname not in MEDIA_HOSTS:
+                        self.err(f"resource host not allowed: {u.hostname}")
+                else:
+                    self.links.append(a[k])
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.inline = False
+
+    def handle_data(self, data):
+        if self.inline and data.strip():
+            self.err("inline script")
+
+
+for f in sorted(p for p in OUT.rglob("*") if p.is_file()):
+    rel = f.relative_to(OUT).as_posix()
+    if f.is_symlink() or f.suffix not in SUFFIXES or (rel.startswith(".") and rel != ".well-known/security.txt"):
+        errors.append(f"unexpected file: {rel}")
+    if f.suffix == ".js" and SINKS.search(f.read_text("utf-8")):
+        errors.append(f"{rel}: unsafe DOM or code sink")
+    if f.suffix == ".css" and re.search(r"@import|url\((?!assets/)", f.read_text("utf-8")):
+        errors.append(f"{rel}: external resource in stylesheet")
+    if f.suffix == ".html":
+        pages[rel] = p = Page(rel)
+        p.feed(f.read_text("utf-8"))
+        if not p.csp or not CSP_REQUIRED <= {d.strip() for d in p.csp.split(";")} or "unsafe" in p.csp:
+            errors.append(f"{rel}: CSP missing or weakened")
+        if len(p.ids) != len(set(p.ids)):
+            errors.append(f"{rel}: duplicate id")
+if "index.html" not in pages:
+    errors.append("index.html is missing")
+for rel, p in pages.items():
+    if rel == "404.html":
+        continue  # its links start at the site address
+    for link in p.links:
+        path, _, anchor = link.partition("#")
+        target = (OUT / rel).parent / unquote(path) if path else OUT / rel
+        target = target.resolve()
+        if not target.is_relative_to(OUT) or not target.is_file():
+            errors.append(f"{rel}: broken link {link}")
+        elif anchor and unquote(anchor) not in pages[target.relative_to(OUT).as_posix()].ids:
+            errors.append(f"{rel}: broken anchor {link}")
+expires = re.search(r"^Expires: (\S+)$", (OUT / ".well-known/security.txt").read_text("utf-8"), re.M)
+if datetime.datetime.fromisoformat(expires[1].replace("Z", "+00:00")) < datetime.datetime.now(datetime.timezone.utc):
+    errors.append("security.txt has expired: update security_txt_expires in content/site.json")
+if errors:
+    sys.exit("\n".join(errors[:60]) + f"\n{len(errors)} problem(s)")
+print(f"OK: {len(pages)} pages, {sum(len(p.links) for p in pages.values())} internal links")

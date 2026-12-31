@@ -427,12 +427,43 @@
  {
   "id": "iletisim",
   "title": "İletişim",
-  "intro": "Katkı, düzeltme ve önerileriniz için.",
+  "intro": "Düzeltme, katkı ve sorularınızı e-postayla iletebilirsiniz.",
   "plan": [
    "İletişim bilgisi",
-   "Hata bildirme yolu",
-   "Siteyi hazırlayanlar"
+   "Hata bildirme yolu"
   ],
-  "body": []
+  "body": [
+   {
+    "eposta": true
+   },
+   {
+    "h": "Hangi konuda yazıyorsunuz?"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Metin veya bilgi düzeltmesi",
+      "t": "Sayfanın adresini, yanlış olan bölümü ve varsa dayandığınız kaynağı ekleyin.",
+      "konu": "Düzeltme"
+     },
+     {
+      "b": "Belge ve fotoğraf",
+      "t": "Belgenin kime ait olduğunu, nereden geldiğini ve yayımlama izninin bulunup bulunmadığını yazın.",
+      "konu": "Belge ve fotoğraf"
+     },
+     {
+      "b": "Kullanım hakları",
+      "t": "Hak sahibi olduğunuz bir içerik için sayfanın adresini ve talebinizi belirtin.",
+      "konu": "Kullanım hakları"
+     },
+     {
+      "b": "Soru ve öneri",
+      "t": "Araştırma, eğitim ve anma çalışmalarıyla ilgili soru ve önerileriniz için.",
+      "konu": "Soru ve öneri"
+     }
+    ]
+   }
+  ],
+  "sources": []
  }
 ]

@@ -1,5 +1,6 @@
 """Security and link checks on the built site. Run after build_site.py: python3 tools/check_site.py"""
 import datetime
+import json
 import pathlib
 import re
 import sys
@@ -8,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "_site"
 MEDIA_HOSTS = {"thumb.wikimedia.org", "upload.wikimedia.org"}
+EMAIL = json.loads((OUT.parent / "content/site.json").read_text("utf-8"))["email"]
 SUFFIXES = {".html", ".css", ".js", ".json", ".webp", ".jpg", ".woff2", ".txt", ".xml"}
 CSP_REQUIRED = {"default-src 'none'", "script-src 'self'", "style-src 'self'", "base-uri 'none'", "form-action 'self'",
                 "require-trusted-types-for 'script'"}
@@ -50,6 +52,8 @@ class Page(HTMLParser):
             if a.get(k):
                 u = urlsplit(a[k])
                 if u.scheme == "data" and tag == "link" and a[k].startswith("data:image/svg+xml,"):
+                    continue
+                if u.scheme == "mailto" and tag == "a" and u.path == EMAIL and re.fullmatch(r"(subject=[^&]+)?", u.query):
                     continue
                 if u.scheme or u.netloc:
                     if u.scheme != "https":

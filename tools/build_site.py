@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 load = lambda n: json.loads((ROOT / "content" / f"{n}.json").read_text("utf-8"))
 e = html.escape
-STATIC = ["ortak.js", "script.js", "safahat.js", "basla.js", "assets/bayrak.webp", "assets/bayrak-dik.webp",
+STATIC = ["favicon.ico", "favicon.svg", "assets/simge-180.png", "ortak.js", "script.js", "safahat.js", "basla.js", "assets/bayrak.webp", "assets/bayrak-dik.webp",
           "assets/portre-kesik.webp", "assets/paylasim.jpg"]
 MEDIA_HOSTS = {"thumb.wikimedia.org", "upload.wikimedia.org"}
 
@@ -212,13 +212,50 @@ layout = (ROOT / "tools/layout.html").read_text("utf-8")
 yazilan = []
 
 
-def yaz(path, title, description, body, scripts=(), root=None):
+# Arama motorları: başlık ve açıklamalar content/seo.json, yapısal veri aşağıda
+seo = load("seo")
+adres = lambda p: SITE + (p[:-10] if p.endswith("index.html") else p)
+KISI = {"@type": "Person", "@id": SITE + "#mehmet-akif-ersoy", "name": "Mehmet Âkif Ersoy",
+        "alternateName": ["Mehmet Akif Ersoy", "Mehmed Âkif", "Mehmed Ragîf"], "birthDate": "1873-12", "deathDate": "1936-12-27",
+        "birthPlace": "Fatih, İstanbul", "deathPlace": "Beyoğlu, İstanbul", "jobTitle": ["Şair", "Veteriner hekim", "Öğretmen", "Milletvekili"],
+        "description": "İstiklâl Marşı ve Safahat şairi", "image": SITE + "assets/paylasim.jpg", "url": SITE,
+        "sameAs": ["https://tr.wikipedia.org/wiki/Mehmet_%C3%82kif_Ersoy", "https://islamansiklopedisi.org.tr/mehmed-akif-ersoy"]}
+YAZAR = {"@id": KISI["@id"], "@type": "Person", "name": KISI["name"], "url": SITE}
+
+
+def yapisal(path, ad, ek):
+    """JSON-LD: site and poet on the home page, breadcrumbs elsewhere, plus the work on text pages."""
+    if path == "404.html":
+        return ""
+    if path == "index.html":
+        g = [{"@type": "WebSite", "@id": SITE + "#site", "url": SITE, "name": "Mehmet Âkif Ersoy",
+              "alternateName": ["Mehmet Akif Ersoy", "mehmetakifersoy.org"], "inLanguage": "tr"}, KISI]
+    else:
+        yol = [("Ana sayfa", SITE)]
+        if path.startswith("safahat/") and path != "safahat/index.html":
+            yol.append(("Safahat", SITE + "safahat/"))
+        if path.startswith("vaazlar/"):
+            yol.append(("Vaazları", SITE + "vaazlar.html"))
+        yol.append((ad, adres(path)))
+        g = [{"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": a, "item": u} for i, (a, u) in enumerate(yol, 1)]}]
+        if ek:
+            g.append({"name": ad, "author": YAZAR, "inLanguage": "tr", "url": adres(path), **ek})
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
+
+
+def yaz(path, title, description, body, scripts=(), root=None, ek=None):
+    ad = title
+    if path != "404.html":
+        title, description = seo[path]["title"], seo[path]["description"]
     root = "../" * path.count("/") if root is None else root
     page = layout
     for k, v in dict(sidebar=sidebar(root, path), body=body, title=e(title), description=e(description),
                      scripts="".join(f'<script src="{root}{s}" defer></script>' for s in scripts), root=root,
-                     canonical=e(SITE + ("" if path == "index.html" else path)), site=e(SITE)).items():
+                     canonical=e(adres(path)), site=e(SITE),
+                     og="website" if path == "index.html" else "article", veri=yapisal(path, ad, ek)).items():
         page = page.replace("{{" + k + "}}", v)
+    page = re.sub(r'href="((?:/|(?:\.\./)+)?(?:safahat/)?)index\.html', lambda m: f'href="{m[1] or "./"}', page)
     if "{{" in page:
         raise ValueError(f"unfilled field in {path}")
     (OUT / path).parent.mkdir(exist_ok=True)
@@ -234,8 +271,7 @@ def ic(baslik, giris, icerik=""):
 home = (ROOT / "tools/home.html").read_text("utf-8")
 for k, v in fields.items():
     home = home.replace("{{" + k + "}}", str(v))
-yaz("index.html", "Mehmet Âkif Ersoy: Hayatı, Safahat ve İstiklâl Marşı",
-    "Mehmet Âkif Ersoy'un hayatı, Safahat'ın metni ve İstiklâl Marşı'nın hikâyesi; dönemin belgeleri ve kaynaklarıyla.", home, ["script.js"])
+yaz("index.html", "Mehmet Âkif Ersoy", "", home, ["script.js"])
 
 
 # Safahat
@@ -274,28 +310,57 @@ for n, b in enumerate(saf["books"], 1):
                   + "".join(f'<li><a href="{e(x["url"])}">{e(x["title"])}</a></li>' for x in dis) + "</ul></section>")
     gecis = (f'<a href="{SLUG[n - 1]}.html">Önceki: {e(onceki["title"])}</a>' if onceki else "<span></span>") + \
             (f'<a href="{SLUG[n + 1]}.html">Sonraki: {e(sonraki["title"])}</a>' if sonraki else '<a href="index.html">Safahat kataloğu</a>')
-    yaz(f"safahat/{dosya}", f"{b['title']} ({b['year']}), Safahat {n}. kitap", b["summary"],
+    yaz(f"safahat/{dosya}", b["title"], b["summary"],
         f'<main><header class="kitap-bas r{n}"><h1>{e(b["title"])}</h1><p>{e(b["summary"])}</p>'
         f'<p>Safahat\'ın {n}. kitabı. {b["year"]}, {b["poems"]} şiir, {sayi(b["lines"])} mısra.</p></header>'
         f'<div class="okuma"><details class="icindekiler" open><summary>İçindekiler</summary><ol>{icindekiler}</ol></details>'
         f'<div>{BOY}{metin}<nav class="sayfala" aria-label="Kitaplar arasında">{gecis}</nav>'
-        f'<p class="kaynak-not">Metin: <a href="{e(k["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></div></div></main>', ["safahat.js"])
+        f'<p class="kaynak-not">Metin: <a href="{e(k["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></div></div></main>', ["safahat.js"],
+        ek={"@type": "Book", "datePublished": str(b["year"]), "isPartOf": {"@type": "BookSeries", "name": "Safahat", "url": SITE + "safahat/"}})
     raf += (f'<section class="r{n}"><h2><a href="{dosya}">{e(b["title"])}</a></h2><p>{b["year"]}. {e(b["summary"])}</p><ol>'
             + "".join(f'<li><a href="{dosya}#{p["id"]}">{e(p["title"])}</a></li>' for p in k["poems"])
             + (f'<li><a href="{dosya}#diger-siirler">{len(dis)} şiir daha</a></li>' if dis else "") + "</ol></section>")
     dizin += [[b["title"], f'{dosya}#{p["id"]}', p["title"],
                [l if isinstance(l, str) else l[0] for z in p["blocks"] if z["k"] in ("kita", "epigraf") for l in z["l"]]]
               for p in k["poems"] if p["id"] != "canakkale-sehitlerine"]
-yaz("safahat/index.html", "Safahat: yedi kitap, bütün şiirler", "Mehmet Âkif Ersoy'un Safahat'ı: yedi kitabın kataloğu ve dizelerde arama.",
+yaz("safahat/index.html", "Safahat", "Mehmet Âkif Ersoy'un Safahat'ı: yedi kitabın kataloğu ve dizelerde arama.",
     ic("Safahat", "Yedi kitabın şiirleri, yayımlanış sırasıyla. Bir şiir seçin ya da dizelerde kelime arayın.",
        '<form class="ara" role="search"><label class="gizli" for="soru">Dizelerde ara</label><input id="soru" type="search" placeholder="Örneğin: ümid" autocomplete="off">'
-       f'<button>Ara</button></form><p id="ara-durum" role="status"></p><ol class="sonuclar"></ol><div class="kitaplik">{raf}</div>'
+       f'<button>Ara</button></form><p id="ara-durum" role="status"></p><ol class="sonuclar"></ol><p>En çok arananlar: <a href="canakkale-sehitlerine.html">Çanakkale Şehitlerine</a>, <a href="bulbul.html">Bülbül</a>, <a href="../istiklal-marsi.html">İstiklâl Marşı</a></p><div class="kitaplik">{raf}</div>'
        '<p class="kaynak-not">Metinlerin kaynağı: <a href="https://safahat.diyanet.gov.tr/">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p>'), ["safahat.js"])
 (OUT / "safahat/dizin.json").write_text(json.dumps(dizin, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
+# Tek başına aranan şiirler
+def bul(no, kimlik):
+    return next(p for p in kitaplar[no]["poems"] if p["id"] == kimlik)
+
+
+for no, kimlik, gorsel, yil, giris in (
+        (6, "canakkale-sehitlerine", "canakkale", "1924", "Âkif'in Çanakkale'de savaşanlar için yazdığı dizeler. Bağımsız bir şiir değil, Safahat'ın altıncı kitabı Âsım'ın bir bölümü; "
+         "zamanla bu adla anılır oldu."),
+        (7, "bulbul", "bulbul", "1921", "Millî Mücadele yıllarında yazılan şiir 1921'de Sebîlürreşâd'da yayımlandı, sonra Safahat'ın yedinci kitabı Gölgeler'e girdi.")):
+    p = bul(no, kimlik)
+    kitap = saf["books"][no - 1]
+    yaz(f"safahat/{kimlik}.html", p["title"], giris,
+        f'<main class="ic"><h1>{e(p["title"])}</h1><p class="on">{e(giris, quote=False)}</p>{BOY}<article class="siir tek">' + "".join(map(blok, p["blocks"]))
+        + f'</article><h2>Dergideki ilk hâli</h2>{figure(gorsel, "vaaz-belge")}<p><a href="{SLUG[no]}.html">{e(kitap["title"])} kitabının tamamını okuyun</a></p>'
+        f'<p class="kaynak-not">Metin: <a href="{e(p["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></main>', ["safahat.js"],
+        ek={"@type": "CreativeWork", "genre": "Şiir", "datePublished": yil, "isPartOf": {"@type": "Book", "name": kitap["title"], "url": f"{SITE}safahat/{SLUG[no]}.html"}})
+
 m = kitaplar[0]["poems"][0]
-yaz("istiklal-marsi.html", "İstiklâl Marşı: tam metin", "İstiklâl Marşı'nın on kıtası.",
-    '<main class="ic">' + BOY + siir(m, "h1") + f'<p><a href="index.html#mars">Marşın hikâyesini ve belgelerini görün</a></p><p class="kaynak-not">Metin: <a href="{e(m["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a></p></main>', ["safahat.js"])
+satirlar = lambda r: '<dl class="dizi">' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in r) + "</dl>"
+yaz("istiklal-marsi.html", "İstiklâl Marşı", "",
+    '<main class="ic">' + BOY + siir(m, "h1")
+    + '<h2 id="bilgi">İstiklâl Marşı\'nı kim, ne zaman yazdı?</h2>'
+    + satirlar([("Şairi", '<a href="index.html">Mehmet Âkif Ersoy</a>'), ("Yazılışı", "Şubat 1921, Ankara"), ("İlk yayımı", "17 Şubat 1921, Sebîlürreşâd ve Hâkimiyet-i Milliye"),
+                ("Kabulü", "12 Mart 1921, Türkiye Büyük Millet Meclisi"), ("Bestesi", "Osman Zeki Üngör, 1930'dan beri"),
+                ("Uzunluğu", f'{anthem["facts"]["stanzas"]} kıta, {anthem["facts"]["lines"]} mısra'), ("Ölçüsü", "Aruz"), ("İthafı", "Kahraman Ordumuza")])
+    + '<p class="metin">Âkif marşı kendisine değil millete ait gördüğü için Safahat\'a almadı.</p>'
+    + '<h2 id="tarihce">İstiklâl Marşı\'nın tarihçesi</h2>' + satirlar([(tarih(s["date"]), e(s["text"], quote=False)) for s in anthem["steps"]])
+    + '<p><a href="belgeler.html">Dönemin gazetelerini ve Meclis tutanağını görün</a></p><p><a href="ses-video.html">Marşı enstrümantal dinleyin</a></p>'
+    + f'<p class="kaynak-not">Metin: <a href="{e(m["source"])}">Dijital Safahat, Diyanet İşleri Başkanlığı</a>. Bilgiler: ' + ", ".join(
+        f'<a href="{e(sources[k]["url"])}">{e(sources[k]["title"], quote=False)}</a>' for k in anthem["sources"]) + "</p></main>", ["safahat.js"],
+    ek={"@type": "CreativeWork", "genre": "Millî marş", "datePublished": "1921-02-17", "alternateName": "İstiklal Marşı"})
 
 # Arşiv ve kaynakça
 belgeler = [i for i, x in media.items() if x.get("web") and "width" in x and x["height"] > x["width"] * 1.2 and "foto" not in x]
@@ -308,7 +373,7 @@ TUR = [("ansiklopedi", "Ansiklopedi maddeleri"), ("resmî yayın", "Resmî yayı
        ("kitap", "Kitaplar"), ("görsel arşivi", "Görsel arşivi"), ("ikincil", "Diğer")]
 if not {s["type"] for s in sources.values()} <= {t for t, _ in TUR}:
     raise ValueError("sources.json: unknown type")
-yaz("kaynakca.html", "Kaynakça ve künyeler", "Bu sitede kullanılan kaynaklar ve görsel künyeleri.",
+yaz("kaynakca.html", "Kaynakça", "Bu sitede kullanılan kaynaklar ve görsel künyeleri.",
     ic("Kaynakça", "Sitedeki bilgilerin dayandığı kaynaklar ve görsellerin künyeleri.",
        "".join(f'<h2>{ad}</h2><ul class="kayit">' + "".join(f'<li><a href="{e(s["url"])}">{e(s["title"])}</a></li>' for s in sources.values() if s["type"] == t) + "</ul>" for t, ad in TUR)
        + '<h2 id="kunyeler">Görsel ve ses künyeleri</h2><ul class="kayit">'
@@ -325,7 +390,7 @@ for v in vaazlar:
             icindekiler += f'<li><a href="#p{n}">{e(z["ad"], quote=False)}</a></li>'
             metin += f'<div class="siir" id="p{n}">' if "siir" not in metin else f'</div><div class="siir" id="p{n}">'
         metin += blok(z) if z["k"] == "kita" else f'<p class="duz">{e(z["l"][0], quote=False)}</p>'
-    yaz(f"vaazlar/{v['id']}.html", f"{v['title']}: tam metin", v["lead"],
+    yaz(f"vaazlar/{v['id']}.html", v["title"], v["lead"],
         f'<main><header class="kitap-bas r2"><h1>{e(v["title"])}</h1><p>{e(v["lead"], quote=False)}</p><p>{e(v["place"])}, {tarih(v["date"])}</p></header>'
         f'<div class="okuma"><details class="icindekiler" open><summary>Bu metinde</summary><ol>{icindekiler}</ol></details>'
         f'<div>{BOY}<p class="uyari">{e(v["note"], quote=False)}</p><div class="siir-ust">{metin}</div></div>{figure(v["media"], "vaaz-belge")}'
@@ -388,7 +453,7 @@ for p in sayfalar.values():
     else:
         icerik = ('<div class="hazir"><h3>Bu bölüm hazırlanıyor</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["plan"])
                   + '</ul><a href="safahat/index.html">Bu arada Safahat\'ı okuyun</a></div>')
-    yaz(f"{p['id']}.html", f"{p['title']} | Mehmet Âkif Ersoy", p["intro"], ic(p["title"], e(p["intro"], quote=False), icerik))
+    yaz(f"{p['id']}.html", p["title"], p["intro"], ic(p["title"], e(p["intro"], quote=False), icerik))
 yaz("404.html", "Sayfa bulunamadı | Mehmet Âkif Ersoy", "Aradığınız sayfa bulunamadı.",
     ic("Sayfa bulunamadı", "Adres değişmiş ya da yanlış yazılmış olabilir. Soldaki menüden devam edebilirsiniz."), root=urlsplit(SITE).path)
 
@@ -400,10 +465,12 @@ for s in saf["books"]:
             f".kitaplar .m{n}{{--r:{MENU_RENK[n]}}}\n")
 (OUT / "styles.css").write_text(css, "utf-8")
 
+if set(seo) != set(yazilan) - {"404.html"}:
+    raise ValueError(f"seo.json does not match the pages: {set(seo) ^ (set(yazilan) - {'404.html'})}")
 acik = [p for p in yazilan if p != "404.html"]
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", "utf-8")
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                 + "".join(f"<url><loc>{e(SITE + ('' if p == 'index.html' else p))}</loc></url>" for p in acik) + "</urlset>\n", "utf-8")
+                                 + "".join(f"<url><loc>{e(adres(p))}</loc></url>" for p in acik) + "</urlset>\n", "utf-8")
 (OUT / ".well-known").mkdir()
 (OUT / ".well-known/security.txt").write_text(
     "Contact: https://github.com/zeromanreal/mehmet-akif-ersoy/security/advisories/new\n"

@@ -7,6 +7,7 @@ Mehmet Âkif Ersoy'un hayatını, Safahat'ı ve İstiklâl Marşı'nın hikâyes
 - `content/`: metinler, kaynaklar ve görsel künyeleri (JSON). Okunabilir özeti `content/KATALOG.md`.
 - `content/safahat/`: Safahat'ın kitapları ve İstiklâl Marşı.
 - `content/vaazlar.json`: Kastamonu ve Balıkesir vaazlarının tam metni.
+- `content/seo.json`: her sayfanın arama başlığı, açıklaması ve hedef aramaları.
 - `content/pages.json`: arşiv ve eser bölümleri. `body` içinde paragraf (düz yazı), `h` (başlık) ve `kayit` (liste) kullanılır; `foto` (fotoğraf kümesi; kayıt numarası, yer ve açıklama `media.json` içindeki `foto` alanından gelir) ve `eposta` (`content/site.json` içindeki adres) da vardır; kayıttaki `konu`, o konu satırıyla e-posta bağlantısı ekler; `sources` kaynak kimlikleridir.
 - `tools/layout.html`: bütün sayfaların çerçevesi. `tools/home.html`: ana sayfa. Soldaki menü `tools/build_site.py` içindeki `KATALOG` listesidir.
 - `_site/`: yayımlanan sayfalar. Depoya konmaz, her yayında yeniden üretilir.

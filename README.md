@@ -1,6 +1,6 @@
 # Mehmet Âkif Ersoy
 
-Mehmet Âkif Ersoy'un hayatını, Safahat'ı ve İstiklâl Marşı'nın hikâyesini belgeleriyle anlatan site. GitHub Pages'te yayımlanır: <https://zeromanreal.github.io/mehmet-akif-ersoy/>
+Mehmet Âkif Ersoy'un hayatını, Safahat'ı ve İstiklâl Marşı'nın hikâyesini belgeleriyle anlatan site. GitHub Pages'te yayımlanır: <https://mehmetakifersoy.org/>
 
 ## Düzen
 

@@ -3,12 +3,13 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
   // Yazı boyutu
+  const sinirla = (o) => Math.min(1.6, Math.max(0.8, Number(o) || 1));
   const olcekle = (o) => document.documentElement.style.setProperty("--olcek", o);
   let olcek = 1;
-  try { olcek = Number(localStorage.getItem("olcek")) || 1; } catch {}
+  try { olcek = sinirla(localStorage.getItem("olcek")); } catch {}
   olcekle(olcek);
   $$("[data-boy]").forEach((b) => b.addEventListener("click", () => {
-    olcek = Math.min(1.6, Math.max(0.8, olcek + Number(b.dataset.boy)));
+    olcek = sinirla(olcek + Number(b.dataset.boy));
     olcekle(olcek);
     try { localStorage.setItem("olcek", olcek); } catch {}
   }));

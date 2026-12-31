@@ -230,14 +230,125 @@
  {
   "id": "fotograflar",
   "title": "Fotoğraflar",
-  "intro": "Farklı dönemlerinden fotoğraflar.",
+  "intro": "Yaşadığı yerler, kullandığı eşyalar, dergileri ve kabri. Her karenin kayıt numarası, tarihi, yeri ve kullanım hakkı künyesinde yazar.",
   "plan": [
-   "Portreler",
-   "Dârülfünun ve Meclis yılları",
-   "Mısır yılları",
-   "Her karenin tarihi, kaynağı ve hak bilgisi"
+   "Mekânlar",
+   "Eşyalar",
+   "Yayınlar"
   ],
-  "body": []
+  "body": [
+   {
+    "atla": true
+   },
+   {
+    "foto": [
+     "bayramic-kapi",
+     "bayramic-oda",
+     "ankara-ev",
+     "misir-apartmani"
+    ],
+    "id": "mekan",
+    "ad": "Yaşadığı yerler"
+   },
+   {
+    "foto": [
+     "nasrullah",
+     "nasrullah-kursu",
+     "birinci-meclis",
+     "ani-odasi"
+    ],
+    "id": "mucadele",
+    "ad": "Millî Mücadele"
+   },
+   {
+    "foto": [
+     "tufek",
+     "tespih",
+     "lamba-sahan",
+     "tabak",
+     "saksi"
+    ],
+    "id": "esya",
+    "ad": "Eşyaları"
+   },
+   {
+    "foto": [
+     "sirat-baslik",
+     "sebil-baslik",
+     "eserleri"
+    ],
+    "id": "yayin",
+    "ad": "Dergileri ve kitapları"
+   },
+   {
+    "foto": [
+     "kabir",
+     "kabir-genel"
+    ],
+    "id": "kabir",
+    "ad": "Kabri"
+   },
+   {
+    "foto": [],
+    "id": "arsiv",
+    "ad": "Portreleri hangi arşivlerde?"
+   },
+   "Âkif'in ve ailesinin dönem fotoğraflarını burada yayımlamıyoruz, çünkü çoğunun çekeni ve kullanım hakkı belirsiz. Aşağıdaki kayıtlar sizi doğrudan arşivdeki yerine götürür.",
+   {
+    "kayit": [
+     {
+      "b": "İSAM Kütüphanesi Arşivi",
+      "t": "Portre, Yavru Türk gazetesinin 152. sayısının eki. Kemal Batanay evrakı, İKA KB-MB-5868",
+      "u": "https://arsiv.isam.org.tr/index.php/mehmet-akif-ersoyun-portre-fotografi"
+     },
+     {
+      "b": "TBMM Yayınları",
+      "t": "Belgeler kitabı, s. 298–313: gençliği, eşi ve çocukları, Meclis albümü, Hilvan yılları, Nişantaşı Sağlık Yurdu",
+      "u": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/e5d15802-b732-4491-830d-90386450550d.pdf"
+     },
+     {
+      "b": "Internet Archive",
+      "t": "Safahat'ın eski harfli baskıları, Toronto Üniversitesi nüshası. Kayıttaki 1888 tarihi hatalıdır; ilk kitap 1911'de basıldı",
+      "u": "https://archive.org/details/safahatmehm16mehmuoft"
+     },
+     {
+      "b": "Internet Archive",
+      "t": "Safahat, 1–6. kitaplar, Sebîlürreşâd Kütüphanesi baskısı. Kayıt tarihi 1916",
+      "u": "https://archive.org/details/afataki1v6mehm"
+     },
+     {
+      "b": "Burdur Mehmet Akif Ersoy Üniversitesi",
+      "t": "Uygulama ve Araştırma Merkezi. Âkif üzerine yayın, ses ve görüntü arşivi kurmayı amaçlar",
+      "u": "https://mae.mehmetakif.edu.tr/"
+     }
+    ]
+   },
+   {
+    "h": "Fotoğraf göndermek veya kaldırılmasını istemek"
+   },
+   {
+    "kayit": [
+     {
+      "b": "Elinizde fotoğraf mı var?",
+      "t": "Kime ait olduğunu, yaklaşık tarihini ve yayımlama iznini yazın.",
+      "konu": "Belge ve fotoğraf"
+     },
+     {
+      "b": "Hak sahibi misiniz?",
+      "t": "Kayıt numarasını (örneğin MAE-F-001) ve talebinizi yazın.",
+      "konu": "Kullanım hakları"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "tbmm-belgeler",
+   "isam-portre",
+   "ia-safahat",
+   "maku-merkez",
+   "turkgun-esya",
+   "bayramic-ev"
+  ]
  },
  {
   "id": "ses-video",

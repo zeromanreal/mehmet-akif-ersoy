@@ -14,7 +14,7 @@ Bu dosya `tools/build_catalog.py` ile üretilir; değişiklikler JSON dosyaları
 | [Dârülfünun Edebiyat Şubesi, 1911](https://commons.wikimedia.org/wiki/File:Dar%C3%BClf%C3%BCnun_Edebiyat_%C5%9Eubesi_mezunlar%C4%B1_ve_hocalar%C4%B1,_1911.jpg) | Zaman çizelgesi 1908 | 1911-06-28 | 2586x1380 | Bilinmiyor (Şehbâl) | Public domain | uygun |
 | [Dârülfünun Edebiyat Şubesi, 1912](https://commons.wikimedia.org/wiki/File:D%C3%A2r%C3%BClf%C3%BCn%C3%BBn_Edebiyat_%C5%9Eubesi_mezunlar%C4%B1_ve_heyet-i_talimiye,_1912.jpg) | Zaman çizelgesi 1908 | 1912-06-28 | 2716x1748 | Resne Fotoğrafhanesi (Bahaettin Rahmi Bediz) | Public domain | uygun |
 | [Abbas Halim Paşa, Mehmet Âkif ve dostları, Keops Piramidi ve Sfenks önünde](https://commons.wikimedia.org/wiki/File:Abbas_Halim_Pasha_and_Mehmed_%C3%82kif_Ersoy.jpg) | Mısır bölümü ana görseli | 1923 öncesi (Commons kaydı) | 4096x3133 | Bilinmiyor | Public domain | kontrol: Kaynağı bir sosyal medya paylaşımı; tarih ve özgün arşivi doğrulanmalı. |
-| [Mehmed Âkif'in eserleri](https://commons.wikimedia.org/wiki/File:Mehmed_Akif_eserleri.jpg) | Eserler bölümü | 2024-11-13 | 11840x5328 | Satirdan kahraman | CC BY-SA 4.0 | uygun |
+| [Mehmed Âkif Külliyatı ciltleri](https://commons.wikimedia.org/wiki/File:Mehmed_Akif_eserleri.jpg) | Eserler bölümü | 2024-11-13 | 11840x5328 | Satirdan kahraman | CC BY-SA 4.0 | uygun |
 | [Mehmet Âkif'in imzası](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_imzas%C4%B1.png) | Bölüm ayracı, alt bilgi | tarihsiz | 844x334 | Mehmet Âkif Ersoy | Public domain | uygun |
 | [Balıkesir vaazının Sebîlürreşâd metni](https://commons.wikimedia.org/wiki/File:Bal%C4%B1kesir_Vaaz%C4%B1.pdf) | Belge görüntüleyici | 1920-01-23 | 922x1306, 4 sayfa | Mehmet Âkif Ersoy | Public domain | uygun |
 | [Kastamonu vaazının Sebîlürreşâd metni](https://commons.wikimedia.org/wiki/File:Kastamonu_Vaaz%C4%B1.pdf) | Belge görüntüleyici | 1920-11-19 | 922x1183, 11 sayfa | Mehmet Âkif Ersoy | Public domain | uygun |
@@ -32,11 +32,22 @@ Bu dosya `tools/build_catalog.py` ile üretilir; değişiklikler JSON dosyaları
 | [Birinci Meclis binası, bugünkü Kurtuluş Savaşı Müzesi](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi.jpg) | Ziyaret bölümü | 2015-07-12 | 3648x2736 | Hajo-Muc | CC BY-SA 4.0 | uygun |
 | [Nasrullah Camii, Kastamonu](https://commons.wikimedia.org/wiki/File:030_Kastamonu_Nasrullah_Complex.jpg) | Harita: Kastamonu | tarihsiz | 3008x2000 | Dosseman | CC BY-SA 4.0 | uygun |
 | [Nasrullah Camii'ndeki kürsü](https://commons.wikimedia.org/wiki/File:MehmetakifersoyNasrullahkad%C4%B1cami.JPG) | Millî Mücadele bölümü | 2012-04-21 | 1080x1920 | MEOGLOBAL | Public domain | uygun |
-| [Mehmet Akif Ersoy Müze Evi, Ankara](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_m%C3%BCze_evi.JPG) | Harita: Ankara | tarihsiz | 1200x800 | Nosferatü | Public domain | uygun |
+| [Mehmet Akif Ersoy Müze Evi, Ankara](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_m%C3%BCze_evi.JPG) | Harita: Ankara | 2010-08-21 | 1200x800 | Nosferatü | Public domain | uygun |
 | [Mısır Apartmanı, İstiklal Caddesi](https://commons.wikimedia.org/wiki/File:Taksim_M%C4%B1s%C4%B1r_apartman%C4%B1.jpg) | Harita: Beyoğlu | tarihsiz | 3072x4080 | Elif rukiye ensaroğlu | CC0 | uygun |
 | [Cenaze töreni, 28 Aralık 1936](https://commons.wikimedia.org/wiki/File:Funeral_of_Mehmet_Akif_Ersoy.jpg) | Vefat bölümü | 1936-12-28 | 550x391 | Bilinmiyor | Public domain | uygun: Düşük çözünürlük. |
 | [Cumhuriyet, 28 Aralık 1936](https://commons.wikimedia.org/wiki/File:Mehmed_Akif_Vefat_Haberi.jpg) | Vefat bölümü | 1936-12-28 | 800x900 | Cumhuriyet Gazetesi | Public domain | uygun |
 | [Mehmet Âkif Ersoy'un kabri](https://commons.wikimedia.org/wiki/File:Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_04.jpg) | Ziyaret bölümü | 2023-10-20 | 3864x5152 | Vyacheslav Kirillin | CC BY-SA 4.0 | uygun |
+| [Bayramiç'teki evin girişi](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53077090165.jpg) | Fotoğraflar | 2023-07-28 | 3024x4032 | Kadı Kadı | CC BY 2.0 | uygun |
+| [Bayramiç'teki evde bir oda](https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy_Evi%2C_Bayrami%C3%A7_%2828072023%29_-_53076680861.jpg) | Fotoğraflar | 2023-07-28 | 4032x3024 | Kadı Kadı | CC BY 2.0 | uygun |
+| [İstiklal Marşı Anı Odası](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_132.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Meclis'in armağan ettiği tüfek](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_133.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Tespihi](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_134.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Gaz lambaları ve kapaklı sahan](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_127.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Gül desenli tabak ve gaz lambası](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_128.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Gaz lambası ve çiçek desenli saksı](https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_Sava%C5%9F%C4%B1_M%C3%BCzesi_%28I._T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi_Binas%C4%B1%29%2C_2023_129.jpg) | Fotoğraflar | 2023-01-03 | 3648x2736 | Gargarapalvin | CC BY 4.0 | uygun |
+| [Sırât-ı Müstakîm, ilk sayının başlığı](https://commons.wikimedia.org/wiki/File:Headline_of_the_magazine_S%C4%B1r%C3%A2t-%C4%B1_M%C3%BCstak%C3%AEm.jpg) | Fotoğraflar | 1908-08-27 | 1063x628 | Sırât-ı Müstakîm | Public domain | uygun |
+| [Sebîlürreşâd'ın başlık yazısı](https://commons.wikimedia.org/wiki/File:Sebil%C3%BCrre%C5%9Fad_serlevha.jpg) | Fotoğraflar | 1920-11 | 1045x706 | Sebîlürreşâd | Public domain | uygun |
+| [Edirnekapı Şehitliği'nden görünüm](https://commons.wikimedia.org/wiki/File:Grave_of_Mehmet_%C3%82kif_Ersoy_%282023-10-20%29_01.jpg) | Fotoğraflar | 2023-10-20 | 5152x3864 | Vyacheslav Kirillin | CC BY-SA 4.0 | uygun |
 
 ## Zaman çizelgesi
 
@@ -160,3 +171,9 @@ Kaynak: tdv-akif, tdv-safahat, tbmm-akif, turkedebiyati
 - `biyografya` (ikincil): [Biyografya, Mehmet Akif Ersoy maddesi](https://biyografya.com/en/biographies/mehmet-akif-ersoy-d5b4ad45)
 - `vefat-basin` (akademik): [Salim Gökçen, "Mehmet Akif Ersoy'un Vefat Haberinin Türk Basınında Yansımaları", Türkiz 59 (2021)](https://dergipark.org.tr/en/download/article-file/3174306)
 - `tbmm-ses` (resmî yayın): [TBMM, Safahat ses dosyaları](https://www.tbmm.gov.tr/safahat-ses-dosyalari)
+- `tbmm-belgeler` (resmî yayın): [TBMM, Kabulünün 100. Yılında İstiklâl Marşı ve Mehmet Âkif Ersoy: Belgeler (2021)](https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/e5d15802-b732-4491-830d-90386450550d.pdf)
+- `isam-portre` (görsel arşivi): [İSAM Kütüphanesi Arşivi, İKA KB-MB-5868: Mehmet Akif Ersoy'un portre fotoğrafı](https://arsiv.isam.org.tr/index.php/mehmet-akif-ersoyun-portre-fotografi)
+- `ia-safahat` (görsel arşivi): [Internet Archive, Toronto Üniversitesi Robarts Kütüphanesi: Safahat, 1–6. kitaplar](https://archive.org/details/safahatmehm16mehmuoft)
+- `maku-merkez` (akademik): [Burdur Mehmet Akif Ersoy Üniversitesi, Mehmet Akif Ersoy Uygulama ve Araştırma Merkezi](https://mae.mehmetakif.edu.tr/)
+- `turkgun-esya` (ikincil): [Türkgün, "Mehmet Akif Ersoy'a ait eşyalar gün yüzüne çıkıyor"](https://www.turkgun.com/kose-yazisi/117616/mehmet-akif-ersoya-ait-esyalar-gun-yuzune-cikiyor)
+- `bayramic-ev` (ansiklopedi): [KÜRE Ansiklopedi, Mehmet Akif Ersoy Evi](https://kureansiklopedi.com/detay/mehmet-akif-ersoy-evi-ad087)

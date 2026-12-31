@@ -9,7 +9,7 @@ import math
 import pathlib
 import re
 import shutil
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
@@ -45,6 +45,9 @@ site = load("site")
 SITE = site["url"]
 if not SITE.endswith("/"):
     raise ValueError("site.json: url must end with /")
+EPOSTA = site["email"]
+if not re.fullmatch(r"[a-z0-9.-]+@[a-z0-9-]+(\.[a-z0-9-]+)+", EPOSTA):
+    raise ValueError("site.json: email is not valid")
 if OUT.exists():
     shutil.rmtree(OUT)
 OUT.mkdir()
@@ -334,6 +337,8 @@ def parca(x):
         return f'<p class="metin">{e(x, quote=False)}</p>'
     if "h" in x:
         return f'<h2>{e(x["h"], quote=False)}</h2>'
+    if "eposta" in x:
+        return f'<p class="eposta"><a href="mailto:{e(EPOSTA)}">{e(EPOSTA).replace("@", "<wbr>@")}</a></p>'
     if "vaaz" in x:
         return '<div class="vaaz-kart">' + "".join(
             f'<a href="vaazlar/{v["id"]}.html"><b>{e(v["title"])}</b><span>{e(v["place"])}, {tarih(v["date"])}</span><span>{e(v["lead"], quote=False)}</span></a>' for v in vaazlar) + "</div>"
@@ -343,13 +348,16 @@ def parca(x):
     if "ses" in x:
         return f'<audio controls preload="none" src="{e(media["ses-ungor"]["web"])}" aria-label="İstiklâl Marşı, enstrümantal"></audio>'
     return '<dl class="dizi">' + "".join(
-        f'<div><dt>{e(r["b"], quote=False)}</dt><dd>' + (f'<a href="{e(r["u"])}">{e(r["t"], quote=False)}</a>' if r.get("u") else e(r["t"], quote=False)) + "</dd></div>"
+        f'<div><dt>{e(r["b"], quote=False)}</dt><dd>' + (f'<a href="{e(r["u"])}">{e(r["t"], quote=False)}</a>' if r.get("u") else e(r["t"], quote=False))
+        + (f' <a class="yazin" href="mailto:{e(EPOSTA)}?subject={quote(r["konu"])}" aria-label="{e(r["b"])} için e-posta yazın">E-posta yazın</a>' if r.get("konu") else "") + "</dd></div>"
         for r in x["kayit"]) + "</dl>"
 
 
 for p in sayfalar.values():
     if p["body"]:
-        icerik = "".join(map(parca, p["body"])) + '<h2>Kaynaklar</h2><ul class="kayit">' + "".join(
+        icerik = "".join(map(parca, p["body"]))
+        if p["sources"]:
+            icerik += '<h2>Kaynaklar</h2><ul class="kayit">' + "".join(
             f'<li><a href="{e(sources[s]["url"])}">{e(sources[s]["title"])}</a></li>' for s in p["sources"]) + "</ul>"
     else:
         icerik = ('<div class="hazir"><h3>Bu bölüm hazırlanıyor</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in p["plan"])

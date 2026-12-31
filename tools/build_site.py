@@ -48,6 +48,9 @@ if not SITE.endswith("/"):
 EPOSTA = site["email"]
 if not re.fullmatch(r"[a-z0-9.-]+@[a-z0-9-]+(\.[a-z0-9-]+)+", EPOSTA):
     raise ValueError("site.json: email is not valid")
+GOOGLE = site["google_dogrulama"]
+if not re.fullmatch(r"[A-Za-z0-9_-]*", GOOGLE):
+    raise ValueError("site.json: google_dogrulama must be only the code inside content=\"...\"")
 if OUT.exists():
     shutil.rmtree(OUT)
 OUT.mkdir()
@@ -253,7 +256,7 @@ def yaz(path, title, description, body, scripts=(), root=None, ek=None):
     for k, v in dict(sidebar=sidebar(root, path), body=body, title=e(title), description=e(description),
                      scripts="".join(f'<script src="{root}{s}" defer></script>' for s in scripts), root=root,
                      canonical=e(adres(path)), site=e(SITE),
-                     og="website" if path == "index.html" else "article", veri=yapisal(path, ad, ek)).items():
+                     og="website" if path == "index.html" else "article", veri=(f'<meta name="google-site-verification" content="{GOOGLE}">\n' if GOOGLE and path == "index.html" else "") + yapisal(path, ad, ek)).items():
         page = page.replace("{{" + k + "}}", v)
     page = re.sub(r'href="((?:/|(?:\.\./)+)?(?:safahat/)?)index\.html', lambda m: f'href="{m[1] or "./"}', page)
     if "{{" in page:
